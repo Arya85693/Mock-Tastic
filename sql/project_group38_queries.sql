@@ -1,4 +1,4 @@
--- Mock-Tastic | queries.sql
+-- Mock-Tastic | project_group38_queries.sql
 -- Prerequisites: scripts 01-06 and committed data import.
 -- MySQL 8.0.16+. Run in one connection; the delete example rolls back.
 USE mocktastic;

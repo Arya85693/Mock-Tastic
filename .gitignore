@@ -20,3 +20,7 @@ etl/data/raw_downloads/
 
 # Claude Code's local session files
 .claude/
+
+# MySQL Workbench model files (kept locally)
+*.mwb
+*.mwb.bak

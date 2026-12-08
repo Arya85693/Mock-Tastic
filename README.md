@@ -20,7 +20,7 @@ mock-tastic/
 |---|---|---|
 | [website/](website/) | [website/README.md](website/README.md) | The app: browse, filter, recipes, reviews, favorites, inventory, "what can I make", compare |
 | [etl/](etl/) | [etl/README.md](etl/README.md) | `fetch_*.py` download from each source, then `build_mysql_csvs.py` cleans and combines everything into `etl/data/csv_for_mysql/` |
-| [sql/](sql/) | [sql/README.md](sql/README.md) | The numbered scripts that build and fill the `mocktastic` database, run in order 01 → 07, plus `queries.sql` |
+| [sql/](sql/) | [sql/README.md](sql/README.md) | The numbered scripts that build and fill the `mocktastic` database, run in order 01 → 07, plus the graded queries and the backup |
 
 ## Data sources
 

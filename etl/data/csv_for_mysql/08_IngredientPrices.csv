@@ -1,0 +1,259 @@
+price_id,ingredient_id,source_id,store_name,package_price,package_amount,currency,recorded_at
+1,70,5,Safeway,8.49,368.0,USD,2026-10-18 00:00:00
+2,70,5,Safeway,8.49,368.0,USD,2026-07-24 00:00:00
+3,70,5,Safeway,7.99,368.0,USD,2026-04-26 00:00:00
+4,70,5,Mollie Stone's,8.99,368.0,USD,2025-12-28 00:00:00
+5,70,5,Sprouts Farmers Market,8.99,368.0,USD,2025-12-19 00:00:00
+6,104,5,Draeger's,11.99,10.0,USD,2026-08-20 00:00:00
+7,104,5,Draeger's,11.99,10.0,USD,2026-08-20 00:00:00
+8,104,5,Safeway,11.99,10.0,USD,2026-08-11 00:00:00
+9,104,5,Nob Hill Foods,12.99,10.0,USD,2026-01-25 00:00:00
+10,104,5,Lucky,13.49,10.0,USD,2026-01-04 00:00:00
+11,191,5,Safeway,19.99,946.0,USD,2026-10-18 00:00:00
+12,191,5,Safeway,15.99,946.0,USD,2025-10-30 00:00:00
+13,211,5,Whole Foods Market,6.79,453.0,USD,2026-09-26 00:00:00
+14,211,5,Food Garden Market,7.59,453.0,USD,2025-05-10 00:00:00
+15,233,5,Safeway,0.99,170.0,USD,2026-02-12 00:00:00
+16,233,5,Giant,0.99,170.0,USD,2024-08-04 00:00:00
+17,247,5,Safeway,7.99,2998.0,USD,2026-10-18 00:00:00
+18,247,5,Walgreens,6.99,2998.0,USD,2026-07-27 00:00:00
+19,247,5,Walgreens,6.99,2998.0,USD,2026-07-27 00:00:00
+20,247,5,ShopRite,7.79,2998.0,USD,2026-03-28 00:00:00
+21,338,5,Safeway,3.99,18.9,USD,2026-06-11 00:00:00
+22,338,5,Safeway,4.29,18.9,USD,2025-10-19 00:00:00
+23,432,5,Safeway,6.49,295.0,USD,2026-10-18 00:00:00
+24,432,5,FoodMaxx,5.49,295.0,USD,2026-08-04 00:00:00
+25,432,5,Safeway,5.99,295.0,USD,2026-06-11 00:00:00
+26,432,5,Ava's Market and Deli,7.49,295.0,USD,2026-01-10 00:00:00
+27,432,5,Safeway,5.99,295.0,USD,2025-10-19 00:00:00
+28,5,12,Kroger - Kroger On the Rhine Cincinnati,5.49,666.21,USD,2026-12-07 21:01:02
+29,6,12,Kroger - Kroger On the Rhine Cincinnati,10.99,750.0,USD,2026-12-07 21:01:03
+30,7,12,Kroger - Kroger On the Rhine Cincinnati,0.99,334.18,USD,2026-12-07 22:55:22
+31,9,12,Kroger - Kroger On the Rhine Cincinnati,14.99,2129.29,USD,2026-12-07 22:55:24
+32,12,12,Kroger - Kroger On the Rhine Cincinnati,12.49,750.0,USD,2026-12-07 21:01:05
+33,13,12,Kroger - Kroger On the Rhine Cincinnati,45.99,750.0,USD,2026-12-07 22:55:26
+34,22,12,Kroger - Kroger On the Rhine Cincinnati,13.49,750.0,USD,2026-12-07 22:55:33
+35,23,12,Kroger - Kroger On the Rhine Cincinnati,56.99,750.0,USD,2026-12-07 22:55:34
+36,24,12,Kroger - Kroger On the Rhine Cincinnati,11.49,118.29,USD,2026-12-07 22:55:35
+37,25,12,Kroger - Kroger On the Rhine Cincinnati,29.99,750.0,USD,2026-12-07 22:55:36
+38,27,12,Kroger - Kroger On the Rhine Cincinnati,9.99,750.0,USD,2026-12-07 22:55:38
+39,28,12,Kroger - Kroger On the Rhine Cincinnati,6.99,3785.41,USD,2026-12-07 22:55:39
+40,29,12,Kroger - Kroger On the Rhine Cincinnati,2.99,1892.7,USD,2026-12-07 22:55:39
+41,30,12,Kroger - Kroger On the Rhine Cincinnati,1.99,50.0,USD,2026-12-07 22:55:41
+42,33,12,Kroger - Kroger On the Rhine Cincinnati,24.99,750.0,USD,2026-12-07 22:55:42
+43,37,12,Kroger - Kroger On the Rhine Cincinnati,7.49,368.54,USD,2026-12-07 23:15:28
+44,43,12,Kroger - Kroger On the Rhine Cincinnati,36.99,1000.0,USD,2026-12-07 22:55:50
+45,45,12,Kroger - Kroger On the Rhine Cincinnati,24.99,720.08,USD,2026-12-07 22:55:50
+46,46,12,Kroger - Kroger On the Rhine Cincinnati,2.49,28.34,USD,2026-12-07 22:55:51
+47,48,12,Kroger - Kroger On the Rhine Cincinnati,2.49,7.08,USD,2026-12-07 23:58:09
+48,51,12,Kroger - Kroger On the Rhine Cincinnati,19.99,4258.58,USD,2026-12-07 22:55:55
+49,60,12,Kroger - Kroger On the Rhine Cincinnati,1.25,63.79,USD,2026-12-07 22:56:02
+50,61,12,Kroger - Kroger On the Rhine Cincinnati,4.99,68.04,USD,2026-12-07 22:56:03
+51,65,12,Kroger - Kroger On the Rhine Cincinnati,18.99,1750.0,USD,2026-12-07 22:56:07
+52,66,12,Kroger - Kroger On the Rhine Cincinnati,18.99,1750.0,USD,2026-12-07 22:56:08
+53,69,12,Kroger - Kroger On the Rhine Cincinnati,10.88,750.0,USD,2026-12-07 22:56:10
+54,70,12,Kroger - Kroger On the Rhine Cincinnati,5.29,368.54,USD,2026-12-07 22:56:10
+55,72,12,Kroger - Kroger On the Rhine Cincinnati,26.99,750.0,USD,2026-12-07 22:56:13
+56,75,12,Kroger - Kroger On the Rhine Cincinnati,20.99,750.0,USD,2026-12-07 22:56:16
+57,76,12,Kroger - Kroger On the Rhine Cincinnati,2.39,907.18,USD,2026-12-07 23:15:33
+58,80,12,Kroger - Kroger On the Rhine Cincinnati,31.99,750.0,USD,2026-12-07 22:56:43
+59,81,12,Kroger - Kroger On the Rhine Cincinnati,4.99,45.36,USD,2026-12-07 23:15:34
+60,89,12,Kroger - Kroger On the Rhine Cincinnati,1.49,1.0,USD,2026-12-07 22:56:51
+61,94,12,Kroger - Kroger On the Rhine Cincinnati,16.99,750.0,USD,2026-12-07 22:56:55
+62,98,12,Kroger - Kroger On the Rhine Cincinnati,1.0,50.0,USD,2026-12-07 22:56:58
+63,101,12,Kroger - Kroger On the Rhine Cincinnati,6.99,3785.41,USD,2026-12-07 22:56:59
+64,103,12,Kroger - Kroger On the Rhine Cincinnati,3.49,67.19,USD,2026-12-07 22:57:00
+65,107,12,Kroger - Kroger On the Rhine Cincinnati,13.99,1750.0,USD,2026-12-07 22:57:03
+66,109,12,Kroger - Kroger On the Rhine Cincinnati,4.99,354.4,USD,2026-12-07 22:57:06
+67,110,12,Kroger - Kroger On the Rhine Cincinnati,5.99,226.8,USD,2026-12-07 23:15:39
+68,111,12,Kroger - Kroger On the Rhine Cincinnati,6.79,403.97,USD,2026-12-07 22:57:07
+69,114,12,Kroger - Kroger On the Rhine Cincinnati,5.49,473.18,USD,2026-12-07 22:57:09
+70,115,12,Kroger - Kroger On the Rhine Cincinnati,5.99,1419.53,USD,2026-12-07 23:58:09
+71,117,12,Kroger - Kroger On the Rhine Cincinnati,12.88,750.0,USD,2026-12-07 22:57:12
+72,118,12,Kroger - Kroger On the Rhine Cincinnati,29.99,750.0,USD,2026-12-07 22:57:13
+73,119,12,Kroger - Kroger On the Rhine Cincinnati,44.99,750.0,USD,2026-12-07 22:57:14
+74,120,12,Kroger - Kroger On the Rhine Cincinnati,11.99,4258.58,USD,2026-12-07 22:57:15
+75,123,12,Kroger - Kroger On the Rhine Cincinnati,2.99,283.49,USD,2026-12-07 22:57:16
+76,125,12,Kroger - Kroger On the Rhine Cincinnati,4.29,1892.7,USD,2026-12-07 22:57:17
+77,127,12,Kroger - Kroger On the Rhine Cincinnati,3.29,473.18,USD,2026-12-07 22:57:19
+78,133,12,Kroger - Kroger On the Rhine Cincinnati,12.99,750.0,USD,2026-12-07 22:57:24
+79,140,12,Kroger - Kroger On the Rhine Cincinnati,0.79,20.0,USD,2026-12-07 23:58:09
+80,147,12,Kroger - Kroger On the Rhine Cincinnati,11.49,750.0,USD,2026-12-07 22:57:35
+81,153,12,Kroger - Kroger On the Rhine Cincinnati,32.99,750.0,USD,2026-12-07 22:57:39
+82,155,12,Kroger - Kroger On the Rhine Cincinnati,39.99,750.0,USD,2026-12-07 22:57:50
+83,158,12,Kroger - Kroger On the Rhine Cincinnati,7.99,750.0,USD,2026-12-07 22:57:53
+84,159,12,Kroger - Kroger On the Rhine Cincinnati,12.99,750.0,USD,2026-12-07 22:57:53
+85,162,12,Kroger - Kroger On the Rhine Cincinnati,1.79,12.0,USD,2026-12-07 22:58:22
+86,163,12,Kroger - Kroger On the Rhine Cincinnati,1.79,12.0,USD,2026-12-07 22:58:23
+87,164,12,Kroger - Kroger On the Rhine Cincinnati,1.79,12.0,USD,2026-12-07 23:58:09
+88,167,12,Kroger - Kroger On the Rhine Cincinnati,23.99,375.0,USD,2026-12-07 22:58:26
+89,169,12,Kroger - Kroger On the Rhine Cincinnati,31.99,750.0,USD,2026-12-07 22:58:27
+90,172,12,Kroger - Kroger On the Rhine Cincinnati,37.99,750.0,USD,2026-12-07 22:58:30
+91,173,12,Kroger - Kroger On the Rhine Cincinnati,2.99,1814.37,USD,2026-12-07 23:58:09
+92,178,12,Kroger - Kroger On the Rhine Cincinnati,19.99,1750.0,USD,2026-12-07 22:58:33
+93,180,12,Kroger - Kroger On the Rhine Cincinnati,36.99,750.0,USD,2026-12-07 22:58:35
+94,181,12,Kroger - Kroger On the Rhine Cincinnati,3.49,90.72,USD,2026-12-07 22:58:37
+95,182,12,Kroger - Kroger On the Rhine Cincinnati,3.49,2000.0,USD,2026-12-07 22:58:38
+96,183,12,Kroger - Kroger On the Rhine Cincinnati,4.49,2839.06,USD,2026-12-07 22:58:39
+97,187,12,Kroger - Kroger On the Rhine Cincinnati,3.49,90.72,USD,2026-12-07 23:58:09
+98,190,12,Kroger - Kroger On the Rhine Cincinnati,14.99,750.0,USD,2026-12-07 22:58:43
+99,197,12,Kroger - Kroger On the Rhine Cincinnati,5.49,1537.82,USD,2026-12-07 22:58:47
+100,199,12,Kroger - Kroger On the Rhine Cincinnati,1.5,6.0,USD,2026-12-07 23:58:09
+101,205,12,Kroger - Kroger On the Rhine Cincinnati,5.49,354.88,USD,2026-12-07 22:58:52
+102,207,12,Kroger - Kroger On the Rhine Cincinnati,2.99,999.58,USD,2026-12-07 22:58:54
+103,208,12,Kroger - Kroger On the Rhine Cincinnati,2.79,946.35,USD,2026-12-07 22:58:55
+104,211,12,Kroger - Kroger On the Rhine Cincinnati,7.49,473.18,USD,2026-12-07 22:58:56
+105,213,12,Kroger - Kroger On the Rhine Cincinnati,13.99,375.0,USD,2026-12-07 22:58:57
+106,218,12,Kroger - Kroger On the Rhine Cincinnati,5.49,340.19,USD,2026-12-07 22:59:01
+107,219,12,Kroger - Kroger On the Rhine Cincinnati,11.99,360.04,USD,2026-12-07 22:59:02
+108,222,12,Kroger - Kroger On the Rhine Cincinnati,4.29,3785.41,USD,2026-12-07 22:59:05
+109,224,12,Kroger - Kroger On the Rhine Cincinnati,24.99,750.0,USD,2026-12-07 22:59:06
+110,225,12,Kroger - Kroger On the Rhine Cincinnati,54.99,750.0,USD,2026-12-07 22:59:07
+111,226,12,Kroger - Kroger On the Rhine Cincinnati,24.99,750.0,USD,2026-12-07 23:15:56
+112,227,12,Kroger - Kroger On the Rhine Cincinnati,24.99,750.0,USD,2026-12-07 22:59:08
+113,230,12,Kroger - Kroger On the Rhine Cincinnati,26.99,750.0,USD,2026-12-07 22:59:09
+114,231,12,Kroger - Kroger On the Rhine Cincinnati,39.99,750.0,USD,2026-12-07 22:59:10
+115,233,12,Kroger - Kroger On the Rhine Cincinnati,3.29,473.18,USD,2026-12-07 23:15:58
+116,241,12,Kroger - Kroger On the Rhine Cincinnati,0.85,1.0,USD,2026-12-07 22:59:18
+117,244,12,Kroger - Kroger On the Rhine Cincinnati,1.79,443.6,USD,2026-12-07 22:59:20
+118,248,12,Kroger - Kroger On the Rhine Cincinnati,0.85,4.0,USD,2026-12-07 23:58:09
+119,249,12,Kroger - Kroger On the Rhine Cincinnati,3.99,453.59,USD,2026-12-07 23:16:02
+120,251,12,Kroger - Kroger On the Rhine Cincinnati,0.85,8.0,USD,2026-12-07 23:58:09
+121,252,12,Kroger - Kroger On the Rhine Cincinnati,4.99,3785.41,USD,2026-12-07 22:59:25
+122,257,12,Kroger - Kroger On the Rhine Cincinnati,0.99,1.0,USD,2026-12-07 22:59:40
+123,260,12,Kroger - Kroger On the Rhine Cincinnati,1.79,443.6,USD,2026-12-07 22:59:42
+124,261,12,Kroger - Kroger On the Rhine Cincinnati,0.99,4.0,USD,2026-12-07 23:58:09
+125,262,12,Kroger - Kroger On the Rhine Cincinnati,0.99,8.0,USD,2026-12-07 23:58:09
+126,269,12,Kroger - Kroger On the Rhine Cincinnati,18.99,946.35,USD,2026-12-07 22:59:49
+127,270,12,Kroger - Kroger On the Rhine Cincinnati,5.79,90.72,USD,2026-12-07 22:59:51
+128,272,12,Kroger - Kroger On the Rhine Cincinnati,2.89,510.29,USD,2026-12-07 23:16:05
+129,278,12,Kroger - Kroger On the Rhine Cincinnati,39.99,750.0,USD,2026-12-07 22:59:59
+130,279,12,Kroger - Kroger On the Rhine Cincinnati,3.29,3785.41,USD,2026-12-07 23:00:01
+131,280,12,Kroger - Kroger On the Rhine Cincinnati,2.49,28.34,USD,2026-12-07 23:00:01
+132,284,12,Kroger - Kroger On the Rhine Cincinnati,11.49,59.53,USD,2026-12-07 23:00:08
+133,286,12,Kroger - Kroger On the Rhine Cincinnati,4.49,99.22,USD,2026-12-07 23:16:06
+134,289,12,Kroger - Kroger On the Rhine Cincinnati,1.69,1.0,USD,2026-12-07 23:00:16
+135,290,12,Kroger - Kroger On the Rhine Cincinnati,11.49,118.29,USD,2026-12-07 23:00:17
+136,294,12,Kroger - Kroger On the Rhine Cincinnati,5.99,1360.38,USD,2026-12-07 23:00:19
+137,295,12,Kroger - Kroger On the Rhine Cincinnati,2.89,510.29,USD,2026-12-07 23:16:08
+138,296,12,Kroger - Kroger On the Rhine Cincinnati,1.69,4.0,USD,2026-12-07 23:58:09
+139,297,12,Kroger - Kroger On the Rhine Cincinnati,1.69,8.0,USD,2026-12-07 23:58:09
+140,298,12,Kroger - Kroger On the Rhine Cincinnati,1.69,8.0,USD,2026-12-07 23:58:09
+141,302,12,Kroger - Kroger On the Rhine Cincinnati,26.99,750.0,USD,2026-12-07 23:00:26
+142,303,12,Kroger - Kroger On the Rhine Cincinnati,12.99,2129.29,USD,2026-12-07 23:00:27
+143,313,12,Kroger - Kroger On the Rhine Cincinnati,34.99,750.0,USD,2026-12-07 23:16:09
+144,316,12,Kroger - Kroger On the Rhine Cincinnati,6.56,750.0,USD,2026-12-07 23:00:37
+145,317,12,Kroger - Kroger On the Rhine Cincinnati,10.88,750.0,USD,2026-12-07 23:00:38
+146,318,12,Kroger - Kroger On the Rhine Cincinnati,0.99,334.18,USD,2026-12-07 23:00:39
+147,320,12,Kroger - Kroger On the Rhine Cincinnati,10.88,750.0,USD,2026-12-07 23:00:41
+148,330,12,Kroger - Kroger On the Rhine Cincinnati,14.99,4258.58,USD,2026-12-07 23:00:47
+149,332,12,Kroger - Kroger On the Rhine Cincinnati,4.79,1892.7,USD,2026-12-07 23:00:49
+150,333,12,Kroger - Kroger On the Rhine Cincinnati,2.49,37.8,USD,2026-12-07 23:00:50
+151,335,12,Kroger - Kroger On the Rhine Cincinnati,4.79,1892.7,USD,2026-12-07 23:00:51
+152,337,12,Kroger - Kroger On the Rhine Cincinnati,15.99,750.0,USD,2026-12-07 23:00:52
+153,341,12,Kroger - Kroger On the Rhine Cincinnati,2.99,16.0,USD,2026-12-07 23:58:09
+154,346,12,Kroger - Kroger On the Rhine Cincinnati,3.99,6.87,USD,2026-12-07 23:01:00
+155,349,12,Kroger - Kroger On the Rhine Cincinnati,10.99,750.0,USD,2026-12-07 23:01:10
+156,350,12,Kroger - Kroger On the Rhine Cincinnati,10.99,750.0,USD,2026-12-07 23:01:11
+157,351,12,Kroger - Kroger On the Rhine Cincinnati,12.99,750.0,USD,2026-12-07 23:01:11
+158,354,12,Kroger - Kroger On the Rhine Cincinnati,3.49,42.52,USD,2026-12-07 23:01:17
+159,355,12,Kroger - Kroger On the Rhine Cincinnati,16.99,375.0,USD,2026-12-07 23:01:18
+160,359,12,Kroger - Kroger On the Rhine Cincinnati,22.99,750.0,USD,2026-12-07 23:01:23
+161,360,12,Kroger - Kroger On the Rhine Cincinnati,19.99,750.0,USD,2026-12-07 23:01:23
+162,367,12,Kroger - Kroger On the Rhine Cincinnati,2.49,9.45,USD,2026-12-07 23:58:09
+163,368,12,Kroger - Kroger On the Rhine Cincinnati,29.99,750.0,USD,2026-12-07 23:01:36
+164,371,12,Kroger - Kroger On the Rhine Cincinnati,12.99,750.0,USD,2026-12-07 23:01:37
+165,372,12,Kroger - Kroger On the Rhine Cincinnati,1.0,737.09,USD,2026-12-07 23:01:38
+166,373,12,Kroger - Kroger On the Rhine Cincinnati,18.99,1750.0,USD,2026-12-07 23:01:39
+167,375,12,Kroger - Kroger On the Rhine Cincinnati,10.99,750.0,USD,2026-12-07 23:01:40
+168,378,12,Kroger - Kroger On the Rhine Cincinnati,4.69,739.34,USD,2026-12-07 23:01:42
+169,380,12,Kroger - Kroger On the Rhine Cincinnati,1.0,999.58,USD,2026-12-07 23:01:53
+170,383,12,Kroger - Kroger On the Rhine Cincinnati,3.99,999.58,USD,2026-12-07 23:01:56
+171,386,12,Kroger - Kroger On the Rhine Cincinnati,14.99,750.0,USD,2026-12-07 23:02:04
+172,389,12,Kroger - Kroger On the Rhine Cincinnati,5.99,23.62,USD,2026-12-07 23:02:13
+173,390,12,Kroger - Kroger On the Rhine Cincinnati,2.89,510.29,USD,2026-12-07 23:16:22
+174,393,12,Kroger - Kroger On the Rhine Cincinnati,2.99,1814.37,USD,2026-12-07 23:02:16
+175,400,12,Kroger - Kroger On the Rhine Cincinnati,7.99,750.0,USD,2026-12-07 23:02:22
+176,401,12,Kroger - Kroger On the Rhine Cincinnati,5.49,354.88,USD,2026-12-07 23:02:23
+177,404,12,Kroger - Kroger On the Rhine Cincinnati,4.29,3785.41,USD,2026-12-07 23:58:09
+178,405,12,Kroger - Kroger On the Rhine Cincinnati,29.99,750.0,USD,2026-12-07 23:02:56
+179,406,12,Kroger - Kroger On the Rhine Cincinnati,19.99,750.0,USD,2026-12-07 23:02:57
+180,409,12,Kroger - Kroger On the Rhine Cincinnati,2.79,1360.38,USD,2026-12-07 23:02:59
+181,410,12,Kroger - Kroger On the Rhine Cincinnati,1.0,999.58,USD,2026-12-07 23:03:00
+182,412,12,Kroger - Kroger On the Rhine Cincinnati,10.88,750.0,USD,2026-12-07 23:03:01
+183,415,12,Kroger - Kroger On the Rhine Cincinnati,9.49,59.15,USD,2026-12-07 23:03:11
+184,416,12,Kroger - Kroger On the Rhine Cincinnati,3.19,1360.78,USD,2026-12-07 23:03:12
+185,418,12,Kroger - Kroger On the Rhine Cincinnati,4.49,375.58,USD,2026-12-07 23:03:14
+186,419,12,Kroger - Kroger On the Rhine Cincinnati,11.99,750.0,USD,2026-12-07 23:03:15
+187,421,12,Kroger - Kroger On the Rhine Cincinnati,17.99,1750.0,USD,2026-12-07 23:03:16
+188,423,12,Kroger - Kroger On the Rhine Cincinnati,3.99,11995.01,USD,2026-12-07 23:03:18
+189,424,12,Kroger - Kroger On the Rhine Cincinnati,3.29,1537.82,USD,2026-12-07 23:03:19
+190,425,12,Kroger - Kroger On the Rhine Cincinnati,24.99,750.0,USD,2026-12-07 23:03:25
+191,427,12,Kroger - Kroger On the Rhine Cincinnati,6.49,946.35,USD,2026-12-07 23:03:26
+192,429,12,Kroger - Kroger On the Rhine Cincinnati,12.99,750.0,USD,2026-12-07 23:03:29
+193,430,12,Kroger - Kroger On the Rhine Cincinnati,4.49,500.0,USD,2026-12-07 23:03:29
+194,432,12,Kroger - Kroger On the Rhine Cincinnati,1.49,283.5,USD,2026-12-07 23:03:31
+195,271,6,Caskers,37.99,750.0,USD,2026-12-07 00:00:00
+196,1,6,Caskers,57.99,750.0,USD,2026-12-07 00:00:00
+197,285,6,Marketview Liquor,28.99,750.0,USD,2026-12-07 00:00:00
+198,143,6,Marketview Liquor,30.99,1000.0,USD,2026-12-07 00:00:00
+199,52,6,Caskers,37.99,750.0,USD,2026-12-07 00:00:00
+200,329,6,WebstaurantStore,12.49,300.0,USD,2026-12-07 00:00:00
+201,171,6,Marketview Liquor,20.99,750.0,USD,2026-12-07 00:00:00
+202,130,6,Caskers,20.99,750.0,USD,2026-12-07 00:00:00
+203,345,6,Caskers,34.99,750.0,USD,2026-12-07 00:00:00
+204,149,6,Caskers,29.99,750.0,USD,2026-12-07 00:00:00
+205,40,6,Caskers,27.99,750.0,USD,2026-12-07 00:00:00
+206,10,6,Caskers,28.99,375.0,USD,2026-12-07 00:00:00
+207,21,6,ABC Fine Wine & Spirits,17.99,750.0,USD,2026-12-07 00:00:00
+208,433,6,ReserveBar,47.99,750.0,USD,2026-12-07 00:00:00
+209,396,6,Caskers,39.99,700.0,USD,2026-12-07 00:00:00
+210,41,6,ReserveBar,32.99,750.0,USD,2026-12-07 00:00:00
+211,34,6,Hi-Time Wine,35.99,750.0,USD,2026-12-07 00:00:00
+212,379,6,ReserveBar,32.99,750.0,USD,2026-12-07 00:00:00
+213,100,6,WebstaurantStore,13.49,150.0,USD,2026-12-07 00:00:00
+214,135,6,ReserveBar,22.99,750.0,USD,2026-12-07 00:00:00
+215,131,6,Caskers,35.99,750.0,USD,2026-12-07 00:00:00
+216,87,6,Caskers,35.99,750.0,USD,2026-12-07 00:00:00
+217,78,6,ReserveBar,21.99,750.0,USD,2026-12-07 00:00:00
+218,129,6,Hi-Time Wine,37.99,750.0,USD,2026-12-07 00:00:00
+219,186,6,Caskers,50.99,1000.0,USD,2026-12-07 00:00:00
+220,36,6,ReserveBar,23.99,750.0,USD,2026-12-07 00:00:00
+221,328,6,Hi-Time Wine,29.98,750.0,USD,2026-12-07 00:00:00
+222,79,6,ReserveBar,41.99,750.0,USD,2026-12-07 00:00:00
+223,193,6,Caskers,43.99,750.0,USD,2026-12-07 00:00:00
+224,203,6,ReserveBar,47.99,750.0,USD,2026-12-07 00:00:00
+225,256,6,ReserveBar,20.94,750.0,USD,2026-12-07 00:00:00
+226,255,6,ReserveBar,20.94,750.0,USD,2026-12-07 00:00:00
+227,19,6,ReserveBar,44.99,750.0,USD,2026-12-07 00:00:00
+228,363,6,ReserveBar,38.67,750.0,USD,2026-12-07 00:00:00
+229,274,6,ReserveBar,38.67,750.0,USD,2026-12-07 00:00:00
+230,364,6,ReserveBar,38.67,750.0,USD,2026-12-07 00:00:00
+231,195,6,WebstaurantStore,22.49,150.0,USD,2026-12-07 00:00:00
+232,287,6,Marketview Liquor,31.99,750.0,USD,2026-12-07 00:00:00
+233,268,6,Saratoga Wine Exchange,18.25,750.0,USD,2026-12-07 00:00:00
+234,17,6,San Francisco Wine Trading Co.,44.94,750.0,USD,2026-12-07 00:00:00
+235,73,6,Rare Reserve,43.99,750.0,USD,2026-12-07 00:00:00
+236,38,6,San Francisco Wine Trading Co.,29.94,750.0,USD,2026-12-07 00:00:00
+237,160,6,ReserveBar,15.46,750.0,USD,2026-12-07 00:00:00
+238,56,6,San Francisco Wine Trading Co.,19.94,750.0,USD,2026-12-07 00:00:00
+239,177,6,ReserveBar,17.99,375.0,USD,2026-12-07 00:00:00
+240,35,6,Saratoga Wine Exchange,19.27,750.0,USD,2026-12-07 00:00:00
+241,243,6,WebstaurantStore,13.49,150.0,USD,2026-12-07 00:00:00
+242,150,6,WebstaurantStore,19.99,750.0,USD,2026-12-07 00:00:00
+243,365,6,WebstaurantStore,19.99,750.0,USD,2026-12-07 00:00:00
+244,300,6,WebstaurantStore,9.79,750.0,USD,2026-12-07 00:00:00
+245,188,6,WebstaurantStore,9.79,750.0,USD,2026-12-07 00:00:00
+246,105,6,WebstaurantStore,9.79,750.0,USD,2026-12-07 00:00:00
+247,312,6,WebstaurantStore,9.79,750.0,USD,2026-12-07 00:00:00
+248,82,6,WebstaurantStore,8.79,750.0,USD,2026-12-07 00:00:00
+249,356,6,WebstaurantStore,9.79,750.0,USD,2026-12-07 00:00:00
+250,259,6,WebstaurantStore,12.99,1000.0,USD,2026-12-07 00:00:00
+251,293,6,WebstaurantStore,10.49,120.0,USD,2026-12-07 00:00:00
+252,311,6,WebstaurantStore,55.99,900.0,USD,2026-12-07 00:00:00
+253,319,6,WebstaurantStore,24.49,900.0,USD,2026-12-07 00:00:00
+254,402,6,WebstaurantStore,4.69,150.0,USD,2026-12-07 00:00:00
+255,235,6,Saratoga Wine Exchange,38.94,750.0,USD,2026-12-07 00:00:00
+256,353,6,ReserveBar,19.99,750.0,USD,2026-12-07 00:00:00
+257,398,6,Hi-Time Wine,38.99,750.0,USD,2026-12-07 00:00:00
+258,237,6,Nationwide Liquor,77.99,750.0,USD,2026-12-07 00:00:00

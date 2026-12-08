@@ -1,0 +1,438 @@
+ingredient_id,name,ingredient_type,is_alcoholic,base_unit
+1,Absinthe,liqueur,1,ml
+2,Absinthe Bitters,liqueur,1,ml
+3,Acid Phosphate,other,0,ml
+4,Activated Charcoal,other,0,ml
+5,Agave Syrup,syrup,0,ml
+6,Aged Rum,spirit,1,ml
+7,Agua Fresca,other,0,ml
+8,Albarino,other,0,ml
+9,Ale,beer,1,ml
+10,Allspice Dram,other,0,ml
+11,Allspice Saint Elizabeth,other,0,ml
+12,Amaretto,liqueur,1,ml
+13,Amaro,liqueur,1,ml
+14,Amaro Abano,liqueur,1,ml
+15,Amaro Dell'erborista,liqueur,1,ml
+16,Amaro Meletti,liqueur,1,ml
+17,Amaro Montenegro,liqueur,1,ml
+18,Amaro Nardini,liqueur,1,ml
+19,Amaro Nonino,liqueur,1,ml
+20,Amaro Sibilla,liqueur,1,ml
+21,Amontillado Sherry,wine,1,ml
+22,Anejo Rum,spirit,1,ml
+23,Anejo Tequila,spirit,1,ml
+24,Angostura Bitters,liqueur,1,ml
+25,Aperol,liqueur,1,ml
+26,Apple,fruit,0,each
+27,Apple Brandy,spirit,1,ml
+28,Apple Cider,fruit,0,ml
+29,Apple Juice,juice,0,ml
+30,Apple Liqueur,liqueur,1,ml
+31,Apple Schnapps Calvados,liqueur,1,ml
+32,Apple Slice,garnish,0,each
+33,Apple Vodka,spirit,1,ml
+34,Applejack,spirit,1,ml
+35,Apricot Brandy,spirit,1,ml
+36,Apricot Liqueur,liqueur,1,ml
+37,Apricot Preserves,other,0,ml
+38,Aquavit,spirit,1,ml
+39,Armagnac,spirit,1,ml
+40,Aromatized Wine,wine,1,ml
+41,Averna,other,0,ml
+42,Aveze,other,0,ml
+43,Baileys Irish Cream,liqueur,1,ml
+44,Baked Apple Bitters,liqueur,1,ml
+45,Barbados Rum,spirit,1,ml
+46,Basil,herb,0,each
+47,Basil Eau de Vie,herb,0,ml
+48,Basil Sprig,herb,0,each
+49,Batavia Arrack,other,0,ml
+50,Becherovka,other,0,ml
+51,Beer,beer,1,ml
+52,Bénédictine,spirit,1,ml
+53,Bergamot Liqueur,liqueur,1,ml
+54,Bermuda Falernum,liqueur,1,ml
+55,Berry,fruit,0,ml
+56,Bianco Vermouth,wine,1,ml
+57,Bird's Eye Chile Tincture,spice,0,ml
+58,Bison Grass Vodka,spirit,1,ml
+59,Bitter Lemon Soda,soda,0,ml
+60,Black Pepper,spice,0,g
+61,Blackberry,fruit,0,each
+62,Blackberry Syrup,syrup,0,ml
+63,Blackstrap Rum,spirit,1,ml
+64,Blended Rum,spirit,1,ml
+65,Blended Scotch,spirit,1,ml
+66,Blended Scotch Whisky,spirit,1,ml
+67,Blood Orange Bitters,liqueur,1,ml
+68,Blood Orange Juice,juice,0,ml
+69,Blue Curacao,liqueur,1,ml
+70,Blueberry Preserves,fruit,0,ml
+71,Bonal Gentiane Quina,other,0,ml
+72,Bourbon,spirit,1,ml
+73,Branca Menta,other,0,ml
+74,Brandied Cherry,garnish,0,each
+75,Brandy,spirit,1,ml
+76,Brown Sugar,syrup,0,ml
+77,Brown Sugar Coffee Syrup,syrup,0,ml
+78,Cachaça,spirit,1,ml
+79,Calvados,spirit,1,ml
+80,Campari,liqueur,1,ml
+81,Candied Ginger,garnish,0,each
+82,Cane Syrup,syrup,0,ml
+83,Cantaloupe Cube,other,0,each
+84,Cappelletti Aperitivo,other,0,ml
+85,Carbonated Lime Soda,soda,0,ml
+86,Cardamaro,other,0,ml
+87,Cassis,other,0,ml
+88,Cava,wine,1,ml
+89,Celery,garnish,0,each
+90,Celery Bitters,liqueur,1,ml
+91,Celery Salt,garnish,0,each
+92,Chambord,liqueur,1,ml
+93,Chamomile Cordial,syrup,0,ml
+94,Champagne,wine,1,ml
+95,Cherry Bitters,liqueur,1,ml
+96,Cherry Brandy,spirit,1,ml
+97,Cherry Heering,garnish,0,ml
+98,Cherry Liqueur,liqueur,1,ml
+99,Cherry Sangue Morlacco,garnish,0,ml
+100,Chocolate Bitters,liqueur,1,ml
+101,Cider,other,0,ml
+102,Cilantro Leaf,herb,0,each
+103,Cinnamon,spice,0,ml
+104,Cinnamon Stick,spice,0,each
+105,Cinnamon Syrup,syrup,0,ml
+106,Ciociaro,other,0,ml
+107,Citrus Vodka,spirit,1,ml
+108,Clear Honey,syrup,0,ml
+109,Clove,spice,0,each
+110,Cocoa Powder,coffee & tea,0,ml
+111,Coconut Cream,mixer,0,ml
+112,Coconut Liqueur,liqueur,1,ml
+113,Coconut Syrup,syrup,0,ml
+114,Coconut Water,soda,0,ml
+115,Coffee,coffee & tea,0,ml
+116,Coffee Beans,coffee & tea,0,each
+117,Coffee Liqueur,liqueur,1,ml
+118,Cognac,spirit,1,ml
+119,Cognac Vsop,spirit,1,ml
+120,Cola,soda,0,ml
+121,Coriander Leaf,herb,0,each
+122,Corn Milk,dairy,0,ml
+123,Cranberry,other,0,each
+124,Cranberry Bitters,liqueur,1,ml
+125,Cranberry Juice,juice,0,ml
+126,Cranberry Syrup,syrup,0,ml
+127,Cream,dairy,0,ml
+128,Crema de Mezcal,spirit,1,ml
+129,Creme de Banane,liqueur,1,ml
+130,Creme de Cacao,liqueur,1,ml
+131,Creme de Cassis,liqueur,1,ml
+132,Creme de Framboise,liqueur,1,ml
+133,Crème de Menthe,liqueur,1,ml
+134,Crème de Mûre,liqueur,1,ml
+135,Creme de Violette,liqueur,1,ml
+136,Creme Yvette,other,0,ml
+137,Crispin Cider,other,0,ml
+138,Cuban Aguardiente,other,0,ml
+139,Cucumber Juice,juice,0,ml
+140,Cucumber Slice,garnish,0,each
+141,Curry,other,0,ml
+142,Curry Leaf,herb,0,each
+143,Cynar,liqueur,1,ml
+144,Cyprus Brandy,spirit,1,ml
+145,Damiana Liqueur,liqueur,1,ml
+146,Dark Creme de Cacao,liqueur,1,ml
+147,Dark Rum,spirit,1,ml
+148,Dehydrated Pineapple Slice,garnish,0,each
+149,Demerara Rum,spirit,1,ml
+150,Demerara Syrup,syrup,0,ml
+151,Dill Sprig,other,0,each
+152,Dimmi,other,0,ml
+153,Dominican Rum,spirit,1,ml
+154,Donn's Mix,other,0,ml
+155,Drambuie,liqueur,1,ml
+156,Drinking Vinegar,other,0,ml
+157,Dry Sherry,wine,1,ml
+158,Dry Vermouth,wine,1,ml
+159,Dry White Wine,wine,1,ml
+160,Dubonnet,other,0,ml
+161,Eau de Vie of Douglas Fir,other,0,ml
+162,Egg,dairy,0,each
+163,Egg White,dairy,0,each
+164,Egg Yolk,dairy,0,each
+165,Elderflower,other,0,ml
+166,Elderflower Cordial,syrup,0,ml
+167,Elderflower Liqueur,liqueur,1,ml
+168,Elderflower Syrup,syrup,0,ml
+169,Espadin Mezcal,spirit,1,ml
+170,Espresso,coffee & tea,0,ml
+171,Falernum,liqueur,1,ml
+172,Fernet,liqueur,1,ml
+173,Fine Sugar,syrup,0,g
+174,Fino Sherry,wine,1,ml
+175,Framboise,other,0,ml
+176,Frangelico,liqueur,1,ml
+177,Galliano,liqueur,1,ml
+178,Genever,other,0,ml
+179,Germain-Robin Liqueur de Poete,liqueur,1,ml
+180,Gin,spirit,1,ml
+181,Ginger,other,0,each
+182,Ginger Ale,soda,0,ml
+183,Ginger Beer,soda,0,ml
+184,Ginger-Honey Syrup,syrup,0,ml
+185,Ginger Juice,juice,0,ml
+186,Ginger Liqueur,liqueur,1,ml
+187,Ginger Slice,garnish,0,each
+188,Ginger Syrup,syrup,0,ml
+189,Glass of Beer,beer,1,ml
+190,Gold Rum,spirit,1,ml
+191,Grade B Maple Syrup,syrup,0,ml
+192,Gran Classico,other,0,ml
+193,Grand Marnier,spirit,1,ml
+194,Grape,fruit,0,each
+195,Grapefruit Bitters,liqueur,1,ml
+196,Grapefruit Cordial,syrup,0,ml
+197,Grapefruit Juice,juice,0,ml
+198,Grapefruit Liqueur,liqueur,1,ml
+199,Grapefruit Peel,garnish,0,each
+200,Grapefruit Slice,garnish,0,each
+201,Grappa,spirit,1,ml
+202,Green Bell Pepper Slice,garnish,0,each
+203,Green Chartreuse,liqueur,1,ml
+204,Green Tea,coffee & tea,0,ml
+205,Grenadine,syrup,0,ml
+206,Guatemalan Rum,spirit,1,ml
+207,Guava Nectar,juice,0,ml
+208,Half-And-Half,other,0,ml
+209,Hard Cider,beer,1,ml
+210,Hazelnut Orgeat,syrup,0,ml
+211,Heavy Whipping Cream,dairy,0,ml
+212,Hellfire Habanero Shrub,other,0,ml
+213,Herbal Liqueur,liqueur,1,ml
+214,Herbsaint,other,0,ml
+215,Hibiscus Syrup,syrup,0,ml
+216,High-Proof Liquor,other,0,ml
+217,Highland Scotch,spirit,1,ml
+218,Honey,syrup,0,ml
+219,Honey Syrup,syrup,0,ml
+220,Hot Chocolate,coffee & tea,0,ml
+221,Hpnotiq,other,0,ml
+222,Iced Tea,coffee & tea,0,ml
+223,India Pale Ale,beer,1,ml
+224,Irish Whiskey,spirit,1,ml
+225,Islay Scotch,spirit,1,ml
+226,Jack Daniel's,other,0,ml
+227,Jack Daniel's Tennessee Whiskey,spirit,1,ml
+228,Jagermeister,liqueur,1,ml
+229,Jalapeno Slice,garnish,0,each
+230,Jamaica Overproof White Rum,spirit,1,ml
+231,Japanese Whisky,spirit,1,ml
+232,Jig Puerto Rican Rum,spirit,1,each
+233,Key Lime,fruit,0,ml
+234,Kina Lillet,wine,1,ml
+235,Kirschwasser,other,0,ml
+236,Kiwi Wedge,garnish,0,each
+237,Kummel,other,0,ml
+238,Lagavulin 16y,other,0,ml
+239,Lambrusco,other,0,ml
+240,Lavender Syrup,syrup,0,ml
+241,Lemon,fruit,0,each
+242,Lemon Balm Sprig,fruit,0,each
+243,Lemon Bitters,liqueur,1,ml
+244,Lemon Juice,juice,0,ml
+245,Lemon Leaf,herb,0,each
+246,Lemon-Lime,fruit,0,each
+247,Lemon-Lime Soda,soda,0,ml
+248,Lemon Peel,garnish,0,each
+249,Lemon Sorbet,fruit,0,ml
+250,Lemon Squash,fruit,0,ml
+251,Lemon Wedge,garnish,0,each
+252,Lemonade,soda,0,ml
+253,Licor 43,other,0,ml
+254,Light Creme de Cacao,liqueur,1,ml
+255,Lillet,wine,1,ml
+256,Lillet Blanc,wine,1,ml
+257,Lime,fruit,0,each
+258,Lime Bitters,liqueur,1,ml
+259,Lime Cordial,syrup,0,ml
+260,Lime Juice,juice,0,ml
+261,Lime Peel,garnish,0,each
+262,Lime Wedge,garnish,0,each
+263,Loganberry Liqueur,liqueur,1,ml
+264,Madeira,wine,1,ml
+265,Makrut Lime Leaf,herb,0,each
+266,Malibu,liqueur,1,ml
+267,Mango Puree,juice,0,ml
+268,Manzanilla Sherry,wine,1,ml
+269,Maple Syrup,syrup,0,ml
+270,Maraschino Cherry,garnish,0,each
+271,Maraschino Liqueur,liqueur,1,ml
+272,Marmalade,other,0,ml
+273,Martinique Molasses Rhum,syrup,0,ml
+274,Martinique Rum,spirit,1,ml
+275,Marzen Beer,beer,1,ml
+276,Mastika,other,0,ml
+277,Maurin Quina,other,0,ml
+278,Mezcal,spirit,1,ml
+279,Milk,dairy,0,ml
+280,Mint,herb,0,each
+281,Muscadet Wine,wine,1,ml
+282,Navy Strength Rum,spirit,1,ml
+283,Nocino,other,0,ml
+284,Nutmeg,spice,0,g
+285,Old Tom Gin,spirit,1,ml
+286,Olive,garnish,0,each
+287,Oloroso Sherry,wine,1,ml
+288,Onion Finely Slice,garnish,0,each
+289,Orange,fruit,0,each
+290,Orange Bitters,liqueur,1,ml
+291,Orange Cordial,syrup,0,ml
+292,Orange Cream Citrate,dairy,0,ml
+293,Orange Flower Water,soda,0,ml
+294,Orange Juice,juice,0,ml
+295,Orange Marmalade,fruit,0,ml
+296,Orange Peel,garnish,0,each
+297,Orange Slice,garnish,0,each
+298,Orange Wedge,garnish,0,each
+299,Orchid,other,0,each
+300,Orgeat Syrup,syrup,0,ml
+301,Over Proofed Rum,spirit,1,ml
+302,Overproof Rum,spirit,1,ml
+303,Pale Ale,beer,1,ml
+304,Palo Cortado,other,0,ml
+305,Palo Cortado Sherry,wine,1,ml
+306,Pamplemousse Rose,other,0,ml
+307,Parfait D'amour Liqueur,liqueur,1,ml
+308,Passion Fruit,fruit,0,each
+309,Passion Fruit Cup,fruit,0,each
+310,Passion Fruit Liqueur,liqueur,1,ml
+311,Passion Fruit Puree,juice,0,ml
+312,Passion Fruit Syrup,syrup,0,ml
+313,Pastis,liqueur,1,ml
+314,Peach,fruit,0,each
+315,Peach Bitters,liqueur,1,ml
+316,Peach Brandy,spirit,1,ml
+317,Peach Liqueur,liqueur,1,ml
+318,Peach Nectar,juice,0,ml
+319,Peach Puree,juice,0,ml
+320,Peach Schnapps,liqueur,1,ml
+321,Peach Slice,garnish,0,each
+322,Peanut Milk,dairy,0,ml
+323,Pear,other,0,ml
+324,Pear Eau de Vie,other,0,ml
+325,Pear Liqueur,liqueur,1,ml
+326,Pear Puree,juice,0,ml
+327,Pear Wedge,garnish,0,each
+328,Pedro Ximenez Sherry,wine,1,ml
+329,Peychaud's Bitters,liqueur,1,ml
+330,Pilsner,other,0,ml
+331,Pimm's No 1 Cup,liqueur,1,ml
+332,Pineapple,fruit,0,ml
+333,Pineapple Chunk,fruit,0,each
+334,Pineapple Gum Syrup,syrup,0,ml
+335,Pineapple Juice,juice,0,ml
+336,Pineapple Leaf,herb,0,each
+337,Pineapple Rum,spirit,1,ml
+338,Pineapple Slice,garnish,0,each
+339,Pineapple Spear,garnish,0,each
+340,Pineapple Syrup,syrup,0,ml
+341,Pineapple Wedge,garnish,0,each
+342,Pineau Des Charentes,other,0,ml
+343,Pink Grapefruit Juice,juice,0,ml
+344,Pink Grapefruit Soda,soda,0,ml
+345,Pisco,spirit,1,ml
+346,Plum,other,0,each
+347,Plum Eau-De-Vie,other,0,ml
+348,Plum Wine,wine,1,ml
+349,Port,wine,1,ml
+350,Port Wine,wine,1,ml
+351,Prosecco,wine,1,ml
+352,Puerto Rican Rum,spirit,1,ml
+353,Ramazzotti,other,0,ml
+354,Raspberry,fruit,0,each
+355,Raspberry Liqueur,liqueur,1,ml
+356,Raspberry Syrup,syrup,0,ml
+357,Red Chili Pepper,spice,0,each
+358,Red Hot Chili Pepper Slice,garnish,0,each
+359,Red Wine,wine,1,ml
+360,Reposado Tequila,spirit,1,ml
+361,Rhubarb Bitters,liqueur,1,ml
+362,Rhubarb Shrub,other,0,ml
+363,Rhum Agricole,other,0,ml
+364,Rhum Martinique Agricole,other,0,ml
+365,Rich Demerara Syrup,syrup,0,ml
+366,Rosato Vermouth,wine,1,ml
+367,Rosemary Sprig,herb,0,each
+368,Rye Whiskey,spirit,1,ml
+369,Sage Leaf,herb,0,each
+370,Sage Sprig,herb,0,each
+371,Sake,wine,1,ml
+372,Salt,spice,0,g
+373,Scotch Whisky,spirit,1,ml
+374,Select Aperol Campari Cynar,liqueur,1,ml
+375,Sherry,wine,1,ml
+376,Shiso Leaf,herb,0,each
+377,Silver,other,0,ml
+378,Simple Syrup,syrup,0,ml
+379,Sloe Gin,spirit,1,ml
+380,Soda Water,soda,0,ml
+381,Soft Drink,other,0,ml
+382,Sorel Liqueur,liqueur,1,ml
+383,Sour Mix,other,0,ml
+384,Spanish Brandy,spirit,1,ml
+385,Sparkling Sake,wine,1,ml
+386,Spiced Rum,spirit,1,ml
+387,St Lucian Rum,spirit,1,ml
+388,Stout,beer,1,ml
+389,Strawberry,fruit,0,each
+390,Strawberry Preserves,fruit,0,ml
+391,Strawberry Puree,juice,0,ml
+392,Strega,other,0,ml
+393,Sugar,syrup,0,ml
+394,Sugar Cane Juice,juice,0,ml
+395,Sugar Cube,syrup,0,each
+396,Suze,other,0,ml
+397,Suze Agrumes,other,0,ml
+398,Swedish Punsch,liqueur,1,ml
+399,Sweet Sherry,wine,1,ml
+400,Sweet Vermouth,wine,1,ml
+401,Sweetened Lime Juice,juice,0,ml
+402,Tabasco,spice,0,ml
+403,Tabasco Sauce,spice,0,g
+404,Tea,coffee & tea,0,ml
+405,Tennessee Whiskey,spirit,1,ml
+406,Tequila,spirit,1,ml
+407,Thyme Leaf,herb,0,each
+408,Thyme Sprig,herb,0,each
+409,Tomato Juice,juice,0,ml
+410,Tonic Water,soda,0,ml
+411,Trinidad Rum,spirit,1,ml
+412,Triple Sec,liqueur,1,ml
+413,Turmeric Syrup,syrup,0,ml
+414,Umeshu,other,0,ml
+415,Vanilla Extract,spice,0,ml
+416,Vanilla Ice Cream,dairy,0,ml
+417,Vanilla Sugar,syrup,0,ml
+418,Vanilla Syrup,syrup,0,ml
+419,Vanilla Vodka,spirit,1,ml
+420,Venezuelan Rum,spirit,1,ml
+421,Vodka,spirit,1,ml
+422,Walnut Liqueur,liqueur,1,ml
+423,Water,soda,0,ml
+424,Watermelon Juice,juice,0,ml
+425,Whiskey,spirit,1,ml
+426,White Crème de Menthe,liqueur,1,ml
+427,White Grapefruit Juice,juice,0,ml
+428,White Port,wine,1,ml
+429,White Rum,spirit,1,ml
+430,White Wine,wine,1,ml
+431,Witbeer,other,0,ml
+432,Worcestershire Sauce,spice,0,ml
+433,Yellow Chartreuse,liqueur,1,ml
+434,Yuzu Sake,wine,1,ml
+435,Zirbenz Stone Pine Liqueur,liqueur,1,ml
+436,Zucca,other,0,ml
+437,Zwack Unicum Plum,other,0,ml

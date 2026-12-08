@@ -1,0 +1,14 @@
+source_id,name,source_type,url,retrieved_at
+1,API Ninjas,api,https://api-ninjas.com/api/cocktail,2026-12-07 23:58:09
+2,IBA,website,https://iba-world.com/cocktails/all-cocktails/,2026-12-07 23:58:09
+3,Curated mocktails,csv,\N,\N
+4,Open Food Facts,api,https://world.openfoodfacts.org,2026-12-07 23:58:09
+5,Open Prices,api,https://prices.openfoodfacts.org,2026-12-07 23:58:09
+6,Manual price CSV,manual,\N,\N
+7,randomuser.me,api,https://randomuser.me,2026-12-07 23:58:09
+8,Google Form,manual,\N,\N
+9,Synthetic,synthetic,\N,\N
+10,User,user,\N,\N
+11,Manual nutrition,manual,\N,\N
+12,Kroger,api,https://developer.kroger.com,2026-12-07 23:58:09
+13,USDA FoodData Central,api,https://fdc.nal.usda.gov,2026-12-07 23:58:09

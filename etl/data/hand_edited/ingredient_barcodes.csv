@@ -1,0 +1,379 @@
+ingredient_name,barcode,product_name,chosen_by,note
+1 4 Oz Jack Daniel's,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+7 Up,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Acid Phosphate,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Activated Charcoal,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Agave Syrup,4047247992978,Agave syrup,auto,score 17.0
+Agua Fresca,0025000131349,aguas frescas hibscus,auto,score 15.5
+Albarino,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Allspice Dram,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Allspice Saint Elizabeth,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Apple,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Apple Cider,0074305001161,Apple Cider Vinegar,skip,wrong product (Apple Cider Vinegar)
+Apple Juice,20569105,Apple Juice,auto,score 17.0
+Apple Slice,0882266110026,Apple Slices,auto,score 16.0
+Apricot Preserves,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Averna,8000400203782,Amaro Averna,auto,score 13.5
+Aveze,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Basil,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Basil Eau de Vie,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Basil Sprig,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Batavia Arrack,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Becherovka,8594405101049,Becherovka,auto,score 17.0
+Berry,20000691,Raspberry conserve,skip,wrong product (Raspberry conserve)
+Bird's Eye Chile Tincture,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Bitter Lemon Soda,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Black Pepper,3175460000062,Black pepper,auto,score 17.0
+Blackberry,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Blackberry Syrup,0041695335244,Blackberry Syrup,auto,score 19.0
+Blood Orange Juice,4304493268609,blood orange juice,auto,score 16.0
+Blueberry Preserves,0088702015669,Wild Blueberry Preserves,auto,score 15.5
+Bonal Gentiane Quina,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Bottle,5000159565776,Celebrations Bottle,auto,score 13.5
+Branca Menta,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Brandied Cherry,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Brown Sugar,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Brown Sugar Coffee Syrup,9420055078983,Brown Sugar Coffee Syrup,auto,score 16.0
+Bsp Allspice Dram,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Bsp Cane Syrup,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Bsp Grenadine,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Bsp Hazelnut Orgeat,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Bsp Lemon Juice,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Bsp Rich Demerara Syrup 2 1,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Bsp Simple Syrup,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+C Basil,8001060375109,Classic BASIL PESTO,auto,score 13.5
+C Ice,6111243860376,Ice Passion,auto,score 16.0
+C Lemon Sorbet,01765014,Lemon sorbet,auto,score 13.0
+C Pear,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+C Simple Syrup,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+C Sugar,5411188124689,Oat No Sugars,auto,score 13.5
+C Water,8002270014901,S. Pellegrino Water,auto,score 13.5
+Candied Ginger,4056489607342,Candied ginger,auto,score 17.0
+Candied Ginger Slices,00611329,Crystallized Candied Ginger Slices,auto,score 15.5
+Cane Syrup,0734492870055,Cane sugar syrup,auto,score 15.5
+Cantaloupe Cube,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Cappelletti Aperitivo,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Carbonated Lime Soda,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Cardamaro,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Cassis,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Celery,01131963,Celery,auto,score 16.0
+Celery Salt,0078742369952,Celery Salt,auto,score 19.0
+Celery Stalk,0033383653211,Celery Stalk,auto,score 19.0
+Chamomile Cordial,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Cherry Heering,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Cherry Sangue Morlacco,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Cider,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Cilantro Leaf,0646670318511,"Cilantro Leaf, Organic",auto,score 14.5
+Cinnamon,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Cinnamon Stick,0016291441149,Cinnamon Sticks,auto,score 16.0
+Cinnamon Syrup,3052911633393,Cinnamon Roll Syrup,auto,score 12.5
+Ciociaro,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Citruses,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Clear Honey,5052909732600,Clear Honey,auto,score 17.0
+Clove,6111242801929,Cloves,auto,score 13.0
+Cocoa Powder,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Coconut Cream,8886303210207,Natural Coconut Cream,auto,score 13.5
+Coconut Syrup,0089036311656,Coconut Syrup,auto,score 18.0
+Coconut Water,0898999000503,Coconut Water,auto,score 19.0
+Coffee,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Coffee Beans,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Cola,54491472,Cola,auto,score 17.0
+Coriander Leaf,5010251607526,Coriander Leaf,auto,score 17.0
+Corn Milk,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Cranberry,4056489651086,Cranberry,auto,score 17.0
+Cranberry Juice,20913403,Cranberry juice,auto,score 16.0
+Cranberry Syrup,5900397737716,Cranberry Syrup,auto,score 17.0
+Cream,6111246722084,cream-cheese,skip,wrong product (cream-cheese)
+Creme Yvette,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Crispin Cider,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Cuban Aguardiente,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Cucumber Juice,00518543,Watermelon cucumber juice,skip,wrong product (Watermelon cucumber juice)
+Cucumber Slice,0038259109250,Cucumber sandwich slices,skip,wrong product (Cucumber sandwich slices)
+Curry,3175681281936,Curry thaï,skip,wrong product (Curry thaï)
+Curry Leaf,0859398005773,Curry leaf,auto,score 18.0
+Dehydrated Pineapple Slice,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Demerara Syrup,0075496338210,Demerara Syrup,auto,score 18.0
+Dill Sprig,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Dimmi,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Donn's Mix,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Dr Hellfire Habanero Shrub,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Dr Orange Flower Water,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Dr Tea,0748252061430,Pineapple Tea,auto,score 15.0
+Dr Vanilla Extract,5000254020323,Madagascan Vanilla Extract,auto,score 14.0
+Drinking Vinegar,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Ds Acid Phosphate,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Ds Bird's Eye Chile Tincture,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Ds Bonal Gentiane Quina,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Ds Cinnamon,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Ds Cocoa Powder,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Ds Egg White,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Ds Lemon Juice,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Ds Nutmeg,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Ds Orange Flower Water,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Ds Simple Syrup,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Dubonnet,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Eau de Vie of Douglas Fir,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Egg,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Egg White,5060150940576,Egg White,auto,score 17.0
+Egg Yolk,5060156990476,Rich Yolk Eggs,auto,score 13.5
+Elderflower,3092718638986,Elderflower,auto,score 16.0
+Elderflower Cordial,5010525108865,Elderflower Cordial,auto,score 17.0
+Elderflower Syrup,5712872788768,Elderflower Syrup (Hyldeblomst),auto,score 13.5
+Espresso,3560071492755,Espresso,auto,score 17.0
+Fine Sugar,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Framboise,3023290030547,Skyr framboise,skip,wrong product (Skyr framboise)
+Genever,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Ginger,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Ginger Ale,07811403,Ginger Ale,auto,score 18.0
+Ginger Beer,3124480193698,Ginger Beer,auto,score 17.0
+Ginger Juice,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Ginger Slice,0030684017285,Unsulphured Ginger Slices,auto,score 15.5
+Ginger Syrup,0734027904705,Fiji Ginger Syrup,auto,score 14.5
+Ginger-Honey Syrup,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Grade B Maple Syrup,0021130465378,Pure Grade A Maple Syrup,auto,score 15.5
+Gran Classico,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Grape,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Grapefruit Cordial,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Grapefruit Juice,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Grapefruit Peel,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Grapefruit Slice,0810004957176,Grapefruit slices,auto,score 16.0
+Grated Nutmeg,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Green Bell Pepper Slice,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Green Tea,6923818812082,Green Tea,auto,score 17.0
+Grenadine,3092718637064,Grenadine,auto,score 17.0
+Guava Nectar,5601151968864,Guava Nectar,auto,score 17.0
+Half-And-Half,0071580002111,Half-and-half,auto,score 19.0
+Hazelnut Orgeat,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Heavy Whipping Cream,0093966000283,Heavy Whipping Cream,auto,score 19.0
+Hellfire Habanero Shrub,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Herbsaint,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Hibiscus Syrup,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+High-Proof Liquor,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Honey,3088540004440,Honey,auto,score 17.0
+Honey Syrup,0714706100109,Honey syrup,auto,score 18.0
+Hot Chocolate,5034660021537,Cadbury hot chocolate,skip,wrong product (Cadbury hot chocolate)
+Hpnotiq,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Iced Tea,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Jack Daniel's,3099873045369,Jack Daniel's No.7,auto,score 13.5
+Jalapeno Slice,0009300000116,Jalapeno Slices,auto,score 16.0
+Key Lime,0070470003214,key lime pie,auto,score 15.5
+Kirschwasser,20232566,Kirschwasser,auto,score 17.0
+Kiwi Wedge,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Kummel,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lagavulin 16y,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lambrusco,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lavender Syrup,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lemon,50112784,Lemon,auto,score 17.0
+Lemon Balm Sprig,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lemon Juice,01180992,Lemon Juice,auto,score 17.0
+Lemon Leaf,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lemon Peel,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lemon Sorbet,01765014,Lemon sorbet,auto,score 16.0
+Lemon Squash,9350271004940,Lemon Squash Sodaly,auto,score 13.5
+Lemon-Lime,0049000061062,LEMON-LIME,auto,score 18.0
+Lemon-Lime Soda,0049000024708,Lemon-Lime Soda,auto,score 19.0
+Lemonade,20556341,Lemonade,auto,score 17.0
+Lf Basil,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lf Cilantro,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lf Coriander,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lf Curry,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lf Lemon,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lf Makrut Lime Leaf,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lf Mint,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lf Pineapple,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lf Sage,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lf Thyme,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Licor 43,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lime,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lime Cordial,5000169765715,Lime Cordial,auto,score 17.0
+Lime Juice,5000193140946,Lime Juice,auto,score 17.0
+Lime Peel,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Lime Wedge,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Ly Garnish with a Lemon,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Makrut Lime Leaf,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Mango Puree,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Maple Syrup,0096619679133,Maple Syrup,auto,score 19.0
+Maraschino Cherry,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Marmalade,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Martinique Molasses Rhum,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Mastika,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Maurin Quina,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Measure Orange Juice,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Milk,6111032009665,Semi-skimmed milk,auto,score 15.5
+Mint,87108019,Mentos mint,skip,wrong product (Mentos mint)
+Mint Leave,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Mint Spring,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Mint Springs,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+N a,6111246721261,Fromage Blanc Nature,auto,score 15.5
+Nocino,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Nutmeg,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Olive,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Onion Finely Slice,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Optional Lemon Zest,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Optional Mint Leave,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Optionally Use Orange Zest,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Optionally a Lemon Zest,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Optionally with a Lemon Slice,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Orange,3502110009449,Orangensaft,auto,score 14.0
+Orange Cordial,5391521832023,Orange Cordial,auto,score 17.0
+Orange Cream Citrate,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Orange Flower Water,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Orange Juice,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Orange Marmalade,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Orange Peel,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Orange Slice,0850063264051,Orange Slice,auto,score 18.0
+Orange Wedge,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Orange Zest with Cherry,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Orchid,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Orgeat Syrup,0070491363076,Orgeat syrup,auto,score 18.0
+Palo Cortado,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pamplemousse Rose,3770009345286,Pamplemousse rose,auto,score 16.0
+Passion Fruit,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Passion Fruit Cup,0068116107532,Passion fruit Chocolate Cups,skip,wrong product (Passion fruit Chocolate Cups)
+Passion Fruit Puree,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Passion Fruit Syrup,0022961009168,Passion Fruit Syrup,auto,score 19.0
+Peach,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Peach Nectar,4056489158172,Peach Nectar,auto,score 17.0
+Peach Puree,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Peanut Milk,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pear,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pear Eau de Vie,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pear Puree,9300633268909,Apple Pear Puree,auto,score 13.5
+Pear Wedge,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pilsner,4004160005338,Pilsner,auto,score 17.0
+Pineapple,0024000001645,Pineapple Chunks,auto,score 15.5
+Pineapple Chunk,0024000001645,Pineapple Chunks,auto,score 16.0
+Pineapple Gum Syrup,5061029440180,Pineapple Gum Syrup,auto,score 18.0
+Pineapple Juice,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pineapple Leaf,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pineapple Slice,0038900001438,Pineapple Slices,auto,score 16.0
+Pineapple Spear,0193968155216,Pineapple Spears,auto,score 16.0
+Pineapple Syrup,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pineapple Wedge,0072036899507,Pineapple wedges,auto,score 16.0
+Pineau Des Charentes,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pink Grapefruit Juice,5053947928697,Pink grapefruit juice,auto,score 16.0
+Pink Grapefruit Soda,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Plum,0096619983582,Dried Plums,skip,wrong product (Dried Plums)
+Plum Eau-De-Vie,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pn Black Pepper,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pn Cinnamon,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pn Cocoa Powder,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pn Fine Sugar,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pn Nutmeg,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pn Orange Peel,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pn Salt,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Pt Heavy Cream,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Q Half-And-Half,0071580002111,Half-and-half,auto,score 16.0
+Q Milk,6111032009665,Semi-skimmed milk,auto,score 16.0
+Ramazzotti,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Raspberry,20000691,Raspberry conserve,skip,wrong product (Raspberry conserve)
+Raspberry Syrup,5900397737594,Raspberry Syrup,auto,score 17.0
+Rectangular Chunk of Pineapple,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Red Chili Pepper,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Red Hot Chili Pepper Slice,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Rhum Agricole,3305108971007,Rhum blanc agricole,auto,score 13.5
+Rhum Martinique Agricole,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Rich Demerara Syrup,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Rich Demerara Syrup 2 1,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Rich Simple Syrup 2 1,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Rind of One Lemon Spiral,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Rosemary Sprig,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sage Leaf,0819005010422,Sage Leaf Tea,auto,score 14.5
+Salt,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Silver,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Simple Syrup,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sli Apple,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sli Candied Ginger,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sli Cucumber,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sli Ginger,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sli Grapefruit,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sli Green Bell Pepper,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sli Jalapeno,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sli Lemon,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sli Lime,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sli Orange,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sli Peach,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sli Pineapple,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Soda Water,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Soft Drink,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sour Mix,20304096,sour Mix,auto,score 17.0
+Spg Basil,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Spg Dill,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Spg Lemon Balm,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Spg Mint,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Spg Rosemary,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Spg Sage,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Spg Thyme,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Spl Club Soda,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Spl Cola,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Spl Soda Water,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sprinkle 1 4 Teaspoon Cinnamon,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sprinkle 1 4 Teaspoon Nutmeg,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Strawberry,3045320094008,Strawberry Conserve,skip,wrong product (Strawberry Conserve)
+Strawberry Preserves,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Strawberry Puree,5060107330368,Strawberry apples puree,auto,score 13.5
+Strega,8001975070908,Panettone Strega,auto,score 12.5
+Sugar,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sugar Cane Juice,0016229106102,Sugar Cane Juice,auto,score 19.0
+Sugar Cube,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Suze,3047100055421,Suze,auto,score 17.0
+Suze Agrumes,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Sweetened Lime Juice,0071017048910,Sweetened lime juice,auto,score 18.0
+T Activated Charcoal,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+T Allspice Dram,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+T Apricot Preserves,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+T Brown Sugar,0030000064412,Oatmeal Squares Brown Sugar,auto,score 15.5
+T Cinnamon Syrup,3052911633393,Cinnamon Roll Syrup,auto,score 13.0
+T Curry,3175681281936,Curry thaï,auto,score 14.0
+T Demerara Syrup,0614409550167,Demerara Gum Syrup,auto,score 15.0
+T Ginger Juice,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+T Ginger Syrup,0734027904705,Fiji Ginger Syrup,auto,score 15.0
+T Grade B Maple Syrup,0021130465378,Pure Grade A Maple Syrup,auto,score 16.0
+T Grenadine,3092718637064,Grenadine,auto,score 14.0
+T Honey Syrup,0714706100109,Honey syrup,auto,score 15.0
+T Key Lime,0070470003214,key lime pie,auto,score 16.0
+T Kummel,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+T Lemon Juice,01180992,Lemon Juice,auto,score 14.0
+T Lime Juice,0041409000062,Concord lime juicereconstitutedset,auto,score 16.0
+T Maple Syrup,0096619679133,Maple Syrup,auto,score 16.0
+T Nocino,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+T Orgeat,3560071440114,SIROP Orgeat,auto,score 14.0
+T Pineapple Gum Syrup,5061029440180,Pineapple Gum Syrup,auto,score 15.0
+T Raspberry Syrup,5900397737594,Raspberry Syrup,auto,score 14.0
+T Simple Syrup,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+T Strawberry,3045320094008,Strawberry Conserve,auto,score 14.0
+T Strawberry Preserves,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+T Sugar,5411188124689,Oat No Sugars,auto,score 13.5
+T Vanilla Extract,5000254020323,Madagascan Vanilla Extract,auto,score 14.0
+T Vanilla Syrup,0089036242806,Vanilla Syrup,auto,score 16.0
+Tabasco,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Tabasco Sauce,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Tea,6923818812082,Green Tea,auto,score 13.5
+Thyme Sprig,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Tomato Juice,4056489602873,Tomato juice,auto,score 17.0
+Tonic Water,5060108450546,MEDITERRANEAN TONIC WATER,auto,score 13.5
+Turmeric Syrup,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Twst Grapefruit Peel,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Twst Lemon Peel,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Twst Lemon Zest,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Twst Lime Peel,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Twst Orange,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Twst Orange Peel,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Umeshu,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Vanilla Extract,5000254020323,Madagascan Vanilla Extract,auto,score 13.5
+Vanilla Ice Cream,3415581101928,Vanilla Ice Cream,auto,score 17.0
+Vanilla Sugar,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Vanilla Syrup,0089036242806,Vanilla Syrup,auto,score 19.0
+Water,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Watermelon Juice,0025000102110,Simply Watermelon Juice,auto,score 14.5
+Wdg Kiwi,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Wdg Lemon,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Wdg Lime,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Wdg Orange,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Wdg Pear,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Wdg Pineapple,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+White Grapefruit Juice,0041268112210,White Grapefruit Juice,auto,score 19.0
+Witbeer,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Worcestershire Sauce,0051600000013,Worcestershire Sauce,auto,score 19.0
+Zucca,,,none,no confident match; pick one from openfoodfacts_candidates.csv
+Zwack Unicum Plum,,,none,no confident match; pick one from openfoodfacts_candidates.csv

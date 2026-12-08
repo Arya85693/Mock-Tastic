@@ -1,0 +1,641 @@
+ingredient_name,product_id,description,size,regular_price,chosen_by,note
+1 4 Oz Jack Daniel's,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+5 Oz Dry Vermouth,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+5 Oz Sweet Vermouth,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+7 Up,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Absinthe,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Absinthe Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Acid Phosphate,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Activated Charcoal,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Agave Syrup,0001111090441,Simple Truth Organic® Light Golden Blue Agave Nectar Syrup,23.5 oz,5.49,manual,picked by hand from kroger_candidates.csv
+Aged Rum,0008068696746,Cruzan® Aged Dark Rum,750 ml,10.99,auto,
+Agua Fresca,0007640680097,Jumex Agua Fresca Strawberry,11.3 fl oz,0.99,auto,
+Albarino,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ale,0070436140024,Great Lakes Christmas Ale,6 ct / 12 fl oz,14.99,auto,
+Allspice Dram,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Allspice Saint Elizabeth,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Amaretto,0008292839982,Di Amore Amaretto Liqueur,750 ml,12.49,auto,
+Amaro,0008689105400,Nonino Quintessentia Amaro Liqueur,750 ml,45.99,auto,
+Amaro Abano,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Amaro Dell'erborista,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Amaro Meletti,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Amaro Montenegro,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Amaro Nardini,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Amaro Nonino,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Amaro Sibilla,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Amontillado Sherry,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Anejo Rum,0008048000691,"HAVANA CLUB® Anejo Clasico Rum, Gold Rum",750 ml,13.49,auto,
+Anejo Tequila,0067454500006,Don Julio Tequila Anejo,750 ml,56.99,auto,
+Angostura Bitters,0007549600040,Angostura® Aromatic Bitters,4 fl oz,11.49,manual,picked by hand from kroger_candidates.csv
+Aperol,0072105900131,Aperol Aperitivo Aperitif,750.0 ml,29.99,manual,picked by hand from kroger_candidates.csv
+Apple,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Apple Brandy,0008500002404,E&J Apple Flavored Brandy,750 ml,9.99,auto,
+Apple Cider,0001111048621,Kroger® Apple Cider,1 gal,6.99,auto,
+Apple Juice,0001111003962,Kroger® 100% Apple Juice,64 fl oz,2.99,auto,
+Apple Liqueur,0008800403494,99 Brand Apple Liqueur - 42 Proof,50 ml,1.99,auto,
+Apple Schnapps Calvados,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Apple Slice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Apple Vodka,0008807618045,Ciroc Vodka Apple,750 ml,24.99,auto,
+Applejack,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Apricot Brandy,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Apricot Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Apricot Preserves,0008870201561,Bonne Maman® Apricot Preserves,13 oz,7.49,auto,
+Aquavit,,,,,skip,no matching product at Kroger
+Armagnac,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Aromatized Wine,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Averna,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Aveze,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Baileys Irish Cream,0008676721004,Baileys Original Irish Cream Liqueur,1.000 l,36.99,auto,
+Baked Apple Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Barbados Rum,0069552115486,Planteray Barbados 5 years Rum,25.4 oz,24.99,auto,
+Basil,0001111001812,Simple Truth Organic® Basil,0.5 oz,2.49,auto,
+Basil Eau de Vie,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Basil Sprig,0001111001812,Simple Truth Organic Basil,0.5 oz,2.49,manual,about 2 g a sprig
+Batavia Arrack,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Becherovka,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Beer,0008066095615,Corona Extra Mexican Lager Import Beer,12 bottles / 12 fl oz,19.99,manual,picked by hand from kroger_candidates.csv
+Bergamot Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bermuda Falernum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Berry,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bianco Vermouth,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bird's Eye Chile Tincture,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bison Grass Vodka,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bitter Lemon Soda,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Black Pepper,0001111011742,Smart Way™ Ground Black Pepper,2.25 oz,1.25,auto,
+Blackberry,0003338324001,Fresh Blackberries - 12 OZ Clamshell,12 oz,4.99,manual,about 5 g a berry
+Blackberry Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Blackstrap Rum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Blended Rum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Blended Scotch,0008366412026,Clan MacGregor Blended Scotch Whisky,1.75 l,18.99,auto,
+Blended Scotch Whisky,0008366412026,Clan MacGregor Blended Scotch Whisky,1.75 l,18.99,auto,
+Blood Orange Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Blood Orange Juice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Blue Curacao,0008800403381,Classica Blue Curacao Liqueur,750 ml,10.88,manual,picked by hand from a Kroger search
+Blueberry Preserves,0001111012344,Private Selection® Blueberry Preserves,13 oz,5.29,auto,
+Bonal Gentiane Quina,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bottle,,,,,skip,no matching product at Kroger
+Bourbon,0008524613943,Maker's Mark Bourbon Whisky,750 ml,26.99,auto,
+Branca Menta,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Brandied Cherry,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Brandy,0008800402598,Tuaca Brandy,750 ml,20.99,auto,
+Brown Sugar,0001111085585,Kroger® Light Brown Sugar,32 oz,2.39,auto,
+Brown Sugar Coffee Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Allspice Dram,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Apricot Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Cane Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Cinnamon,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Demerara Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Fernet Branca,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Grapefruit Juice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Grenadine,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Hazelnut Orgeat,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Islay Scotch,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Lemon Juice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Maraschino Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Marmalade,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Oloroso Sherry,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Orange Marmalade,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Pastis,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Peach Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Rich Demerara Syrup 2 1,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Simple Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bsp Vanilla Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Bénédictine,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+C Basil,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+C Cognac,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+C Ice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+C Lemon Sorbet,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+C Pear,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+C Simple Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+C Sugar,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+C Water,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cachaça,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Calvados,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Campari,0072105904750,"Campari Italian Liqueur, 750 ml",750.0 ml,31.99,manual,picked by hand from kroger_candidates.csv
+Candied Ginger,0001111015771,Kroger Crystallized Ginger,8 oz,4.99,manual,about 5 g a piece
+Candied Ginger Slices,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cane Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cantaloupe Cube,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cappelletti Aperitivo,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Carbonated Lime Soda,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cardamaro,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cassis,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cava,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Celery,0000000004070,Sleeved Celery,1 ct,1.49,auto,
+Celery Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Celery Salt,0001111000297,Kroger® Celery Salt Shaker,3.75 oz,2.49,auto,
+Celery Stalk,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Chambord,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Chamomile Cordial,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Champagne,0008470409132,Korbel Brut California Champagne,750 ml,16.99,auto,
+Cherry Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cherry Brandy,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cherry Heering,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cherry Liqueur,0008800404541,99 Brand Cherry Limeade Liqueur,50 ml,1.0,auto,
+Cherry Sangue Morlacco,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Chocolate Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cider,0001111048621,Kroger® Apple Cider,1 gal,6.99,auto,
+Cilantro Leaf,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cinnamon,0005210000438,McCormick Ground Cinnamon,2.37 oz,3.49,auto,
+Cinnamon Stick,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cinnamon Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ciociaro,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Citrus Vodka,0008200080384,Smirnoff Citrus Vodka,1.750 l,13.99,auto,
+Citruses,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Clear Honey,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Clove,0001111001057,Kroger Whole Cloves Shaker,1.25 oz,4.99,manual,about 0.1 g a clove
+Cocoa Powder,0001111076927,Kroger Baking Cocoa,8 oz,5.99,manual,picked by hand from a Kroger search; 1 g taken as about 1 ml
+Coconut Cream,0073762801092,Thai Kitchen Gluten Free Unsweetened Coconut Cream,13.66 fl oz,6.79,manual,picked by hand from kroger_candidates.csv
+Coconut Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Coconut Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Coconut Water,0085907800215,Harmless Harvest ® Organic Coconut Water,16 fl oz,5.49,auto,
+Coffee,0081363602065,Califia Farms Pure Black Blonde Roast Cold Brew Coffee,48 fl oz,5.99,manual,"ready-to-drink black coffee, searched as 'cold brew coffee'"
+Coffee Beans,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Coffee Liqueur,0008800403393,Cafe Dulce Coffee Liqueur,750 ml,12.88,auto,
+Cognac,0081011807006,Courvoisier Vs Cognac,750 ml,29.99,auto,
+Cognac Vsop,0008048000292,D'USSÉ® VSOP Cognac,750 ml,44.99,auto,
+Cola,0001200080994,Pepsi Cola® Soda Cans,12 ct / 12 fl oz,11.99,auto,
+Coriander Leaf,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Corn Milk,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cranberry,0003338323026,Fresh Premium Cranberries,12 oz,2.99,manual,about 1.2 g a berry
+Cranberry Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cranberry Juice,0001111013776,Kroger® 100% Cranberry Juice,64 fl oz,4.29,auto,
+Cranberry Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cream,0001111050313,Kroger® Whipping Cream Pint,1 pt,3.29,auto,
+Crema de Mezcal,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Creme Yvette,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Creme de Banane,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Creme de Cacao,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Creme de Cassis,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Creme de Framboise,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Creme de Violette,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Crispin Cider,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Crème de Menthe,0008068633940,DeKuyper Crème De Menthe Green Liqueur,750 ml,12.99,manual,picked by hand from kroger_candidates.csv
+Crème de Mûre,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cuban Aguardiente,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cucumber Juice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cucumber Slice,0000000004062,Cucumber,20 ct,0.79,manual,one cucumber ($0.79) cut into about 20 slices
+Curry,,,,,skip,no matching product at Kroger
+Curry Leaf,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cynar,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Cyprus Brandy,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Damiana Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dark Creme de Cacao,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dark Rum,0008800403654,Myers's Original Dark Rum,750 ml,11.49,auto,
+Dehydrated Pineapple Slice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Demerara Rum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Demerara Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dill Sprig,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dimmi,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dominican Rum,0085644200508,Kirk and Sweeney Dominican Rum 12 Year,750 ml,32.99,auto,
+Donn's Mix,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dr Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dr Blood Orange Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dr Cherry Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dr Chocolate Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dr Cranberry Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dr Hellfire Habanero Shrub,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dr Herbal Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dr Orange Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dr Orange Flower Water,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dr Tea,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dr Vanilla Extract,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Drambuie,0008366487362,Drambuie Scotch Whisky Liqueur,750 ml,39.99,manual,picked by hand from a Kroger search
+Drinking Vinegar,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dry Sherry,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dry Vermouth,0008500000691,Gallo Dry Vermouth,750 ml,7.99,auto,
+Dry White Wine,0008858664289,Chateau Ste. Michelle Dry Riesling Washington White Wine,750 ml,12.99,auto,
+Ds Absinthe,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Absinthe Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Acid Phosphate,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Baked Apple Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Bird's Eye Chile Tincture,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Bonal Gentiane Quina,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Celery Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Chocolate Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Cinnamon,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Cocoa Powder,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Creme de Violette,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Egg White,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Grapefruit Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Lemon Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Lemon Juice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Lime Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Maraschino Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Nutmeg,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Orange Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Orange Cream Citrate,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Orange Flower Water,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Peach Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Peychaud's Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Port,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Rhubarb Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ds Simple Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Dubonnet,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Eau de Vie of Douglas Fir,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Egg,0001111060903,Kroger® Grade A Large White Eggs,12 ct,1.79,manual,picked by hand from kroger_candidates.csv
+Egg White,0001111060903,Kroger® Grade A Large White Eggs,12 ct,1.79,manual,one egg white per egg
+Egg Yolk,0001111060903,Kroger® Grade A Large White Eggs,12 ct,1.79,manual,one egg yolk per egg
+Elderflower,,,,,skip,no matching product at Kroger
+Elderflower Cordial,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Elderflower Liqueur,0008048000666,ST-GERMAIN® Elderflower Liqueur,375 ml,23.99,auto,
+Elderflower Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Espadin Mezcal,0081153801362,400 Conejos Espadín Mezcal Joven,750 ml,31.99,auto,
+Espresso,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Falernum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Fernet,0089856300262,Fernet-Branca Italian Liqueur,750 ml,37.99,manual,picked by hand from kroger_candidates.csv
+Fine Sugar,0001111011888,Smart Way Granulated Sugar,4 lb,2.99,manual,"granulated sugar, searched as superfine sugar"
+Fino Sherry,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Framboise,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Frangelico,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Galliano,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Genever,0008860000000,Gordon's Gin/Genever Dry Gin,1.750 l,19.99,auto,
+Germain-Robin Liqueur de Poete,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Gin,0008366499043,Hendrick’s® Gin,750 ml,36.99,auto,
+Gin 1,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ginger,0000000094612,Organic Ginger Root,1 lb,3.49,auto,
+Ginger Ale,0007800015246,Canada Dry Ginger Ale Caffeine Free Soda Bottle,2 liter,3.49,manual,picked by hand from kroger_candidates.csv
+Ginger Beer,0001111014124,Kroger® Non Alcoholic Ginger Beer Cans,8 pk / 12 fl oz,4.49,manual,picked by hand from kroger_candidates.csv
+Ginger Juice,,,,,skip,no matching product at Kroger
+Ginger Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ginger Slice,0000000094612,Organic Ginger Root,1 lb,3.49,manual,"ginger root by weight, about 5 g a slice"
+Ginger Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ginger-Honey Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Glass of Beer,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Gold Rum,0008048002546,Bacardi Gold Rum,750 ml,14.99,auto,
+Grade B Maple Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Gran Classico,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Grand Marnier,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Grape,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Grapefruit Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Grapefruit Cordial,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Grapefruit Juice,0002500005175,Simply® Grapefruit Juice Bottle,52 fl oz,5.49,auto,
+Grapefruit Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Grapefruit Peel,0000000004492,Fresh Extra Large Ruby Red Grapefruit - Each,6 ct,1.5,manual,one grapefruit ($1.50) gives about 6 peel twists
+Grapefruit Slice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Grappa,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Grated Nutmeg,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Green Bell Pepper Slice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Green Chartreuse,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Green Tea,0001111016586,Kroger® Green Tea Bags,40 ct,2.79,auto,
+Grenadine,0001660000005,Rose's Grenadine Syrup,12 fl oz,5.49,auto,
+Guatemalan Rum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Guava Nectar,0004133102808,Goya Guava Nectar,33.8 fl oz,2.99,auto,
+Half-And-Half,0001111050268,Kroger® Half and Half Quart,1 qt,2.79,auto,
+Hard Cider,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Hazelnut Orgeat,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Heavy Whipping Cream,0074236521685,Horizon Organic Heavy Whipping Cream,1 pt,7.49,auto,
+Hellfire Habanero Shrub,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Herbal Liqueur,0008308966035,Jagermeister Herbal Liqueur,375 ml,13.99,auto,
+Herbsaint,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Hibiscus Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+High-Proof Liquor,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Highland Scotch,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Honey,0001111016477,Simple Truth Organic® Honey,12 oz,5.49,auto,
+Honey Syrup,0007549633823,Angostura® Spicy Honey Syrup,12.7 oz,11.99,auto,
+Hot Chocolate,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Hpnotiq,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Iced Tea,0009147504189,Milo's® Famous Sweet Iced Tea,1 gal,4.29,auto,
+India Pale Ale,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Irish Whiskey,0081153801956,Proper No. Twelve Irish Whiskey,750 ml,24.99,auto,
+Islay Scotch,0008068681301,Laphroaig 10 Year Old Islay Single Malt Scotch Whisky,750 ml,54.99,manual,picked by hand from kroger_candidates.csv
+Jack Daniel's,0008218409046,Jack Daniel's Old No. 7 Tennessee Whiskey,750 ml,24.99,manual,picked by hand from a Kroger search
+Jack Daniel's Tennessee Whiskey,0008218409046,Jack Daniel's Old No. 7 Tennessee Whiskey,750 ml,24.99,manual,picked by hand from a Kroger search
+Jagermeister,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Jalapeno Slice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Jamaica Overproof White Rum,0072105900063,Wray and Nephew White Overproof Jamaica Rum,750 ml,26.99,auto,
+Japanese Whisky,0008068695701,Toki Japanese Whisky,750 ml,39.99,auto,
+Jig Puerto Rican Rum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Key Lime,0008474400101,Nellie & Joe's Key West Lime Juice,16 fl oz,3.29,auto,
+Kina Lillet,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Kirschwasser,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Kiwi Wedge,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Kummel,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lagavulin 16y,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lambrusco,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lavender Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lemon,0000000004053,Fresh Large Lemon - Each,1 each,0.85,manual,picked by hand from kroger_candidates.csv
+Lemon Balm Sprig,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lemon Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lemon Juice,0001111070205,Kroger® 100% Lemon Juice,15 fl oz,1.79,auto,
+Lemon Leaf,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lemon Peel,0000000004053,Fresh Large Lemon - Each,4 ct,0.85,manual,one lemon gives about 4 peel twists
+Lemon Sorbet,0001111089065,Private Selection® Lemon Sorbet Pint,16 oz,3.99,auto,
+Lemon Squash,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lemon Wedge,0000000004053,Fresh Large Lemon - Each,8 ct,0.85,manual,one lemon cut into 8 wedges
+Lemon-Lime,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lemon-Lime Soda,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lemonade,0009147585000,Milo's® Lemonade,1 gal,4.99,auto,
+Lf Basil,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lf Cilantro,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lf Coriander,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lf Curry,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lf Lemon,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lf Makrut Lime Leaf,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lf Mint,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lf Pineapple,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lf Sage,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lf Shiso,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lf Thyme,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Licor 43,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Light Creme de Cacao,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lillet,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lillet Blanc,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lime,0000000094048,Fresh Organic Limes - Each,1 each,0.99,manual,picked by hand from kroger_candidates.csv
+Lime Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lime Cordial,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Lime Juice,0001111072822,Kroger® 100% Lime Juice,15 fl oz,1.79,auto,
+Lime Peel,0000000094048,Fresh Organic Limes - Each,4 ct,0.99,manual,one lime gives about 4 peel twists
+Lime Wedge,0000000094048,Fresh Organic Limes - Each,8 ct,0.99,manual,one lime cut into 8 wedges
+Loganberry Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ly Garnish with a Lemon,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Madeira,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Makrut Lime Leaf,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Malibu,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Mango Puree,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Manzanilla Sherry,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Maple Syrup,0001111085820,Private Selection® Pure Maple Syrup,32 fl oz,18.99,auto,
+Maraschino Cherry,0001111086789,Kroger® Maraschino Cherries No Stems,16 oz,5.79,manual,picked by hand from kroger_candidates.csv
+Maraschino Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Marmalade,0001111014089,Kroger® Orange Marmalade,18 oz,2.89,auto,
+Martinique Molasses Rhum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Martinique Rum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Marzen Beer,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Mastika,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Maurin Quina,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Measure Gin,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Measure Orange Curacao,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Measure Orange Juice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Measure Sweet Vermouth,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Mezcal,0061839720092,Del Maguey Mezcal Vida,750 ml,39.99,auto,
+Milk,0001111042315,Kroger® Skim Milk Gallon,1 gal,3.29,auto,
+Mint,0001111001818,Simple Truth Organic® Mint,0.5 oz,2.49,auto,
+Mint Leave,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Mint Spring,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Mint Springs,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Muscadet Wine,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+N a,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Navy Strength Rum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Nocino,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Nutmeg,0001732400260,Spice Islands® Ground Nutmeg,2.1 oz,11.49,auto,
+Old Tom Gin,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Olive,0001111011585,Kroger Stuffed Manzanilla Olives with Pimiento,14 oz,4.49,manual,about 4 g an olive
+Oloroso Sherry,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Onion Finely Slice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Optional Lemon Zest,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Optional Mint Leave,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Optionally Use Orange Zest,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Optionally a Lemon Zest,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Optionally with a Lemon Slice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Orange,0000000004012,Large Fresh Navel Orange- Each,1 each,1.69,manual,picked by hand from kroger_candidates.csv
+Orange Bitters,0007549633114,Angostura® Orange Bitters,4 fl oz,11.49,auto,
+Orange Cordial,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Orange Cream Citrate,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Orange Flower Water,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Orange Juice,0001111015691,Simple Truth Organic® Orange Juice No Pulp,46 fl oz,5.99,auto,
+Orange Marmalade,0001111014089,Kroger® Orange Marmalade,18 oz,2.89,auto,
+Orange Peel,0000000004012,Large Fresh Navel Orange- Each,4 ct,1.69,manual,one orange gives about 4 peel twists
+Orange Slice,0000000004012,Large Fresh Navel Orange- Each,8 ct,1.69,manual,one orange cut into 8 slices
+Orange Wedge,0000000004012,Large Fresh Navel Orange- Each,8 ct,1.69,manual,one orange ($1.69) cut into 8 wedges
+Orange Zest with Cherry,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Orchid,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Orgeat Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Over Proofed Rum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Overproof Rum,0072105900063,Wray and Nephew White Overproof Jamaica Rum,750 ml,26.99,auto,
+Pale Ale,0065268203413,3 Floyds Brewing Co. Zombie Dust Pale Ale,6 cans / 12 fl oz,12.99,manual,picked by hand from kroger_candidates.csv
+Palo Cortado,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Palo Cortado Sherry,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pamplemousse Rose,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Parfait D'amour Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Passion Fruit,,,,,skip,no matching product at Kroger
+Passion Fruit Cup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Passion Fruit Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Passion Fruit Puree,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Passion Fruit Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pastis,0008043229167,Pernod Anise Pastis Liqueur,750 ml,34.99,auto,
+Peach,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Peach Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Peach Brandy,0008500002411,E&J Peach Flavored Brandy,750 ml,6.56,auto,
+Peach Liqueur,0008800403376,Classica Peach Schnapps Liqueur,750 ml,10.88,auto,
+Peach Nectar,0007640602190,Jumex® Peach Nectar Juice,11.3 fl oz,0.99,auto,
+Peach Puree,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Peach Schnapps,0008800403376,Classica Peach Schnapps Liqueur,750 ml,10.88,auto,
+Peach Slice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Peanut Milk,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pear,0001111070154,Kroger® Red Pear Tray,4 ct,5.0,auto,
+Pear Eau de Vie,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pear Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pear Puree,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pear Wedge,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pedro Ximenez Sherry,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Peychaud's Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pilsner,0003410057636,Miller Lite American Pilsner Light Lager Beer,12 cans / 12 fl oz,14.99,manual,picked by hand from a Kroger search
+Pimm's No 1 Cup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pineapple,0001111013460,Kroger® Pineapple Juice,64 fl oz,4.79,auto,
+Pineapple Chunk,0003890001586,Dole Pineapple Chunks No Sugar Added,20 oz,2.49,manual,about 15 g a chunk
+Pineapple Gum Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pineapple Juice,0001111013460,Kroger® Pineapple Juice,64 fl oz,4.79,auto,
+Pineapple Leaf,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pineapple Rum,0008954046313,Malibu Pineapple Rum,750 ml,15.99,auto,
+Pineapple Slice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pineapple Spear,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pineapple Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pineapple Wedge,0000000004430,Fresh Ripe Whole Pineapple,16 ct,2.99,manual,one pineapple ($2.99) cut into about 16 wedges
+Pineau Des Charentes,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pink Grapefruit Juice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pink Grapefruit Soda,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pisco,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Plum,0000000094040,Organic Fresh Black Plum,1 lb,3.99,auto,
+Plum Eau-De-Vie,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Plum Wine,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pn Black Pepper,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pn Cinnamon,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pn Cocoa Powder,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pn Fine Sugar,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pn Nutmeg,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pn Orange Peel,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Pn Salt,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Port,0008894000001,Taylor New York Port Dessert Wine,750 ml,10.99,auto,
+Port Wine,0008894000001,Taylor New York Port Dessert Wine,750 ml,10.99,auto,
+Prosecco,0087615300409,Castello Del Poggio Prosecco,750 ml,12.99,auto,
+Pt Heavy Cream,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Puerto Rican Rum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Q Demerara Rum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Q Half-And-Half,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Q Milk,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Ramazzotti,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Raspberry,0003338321000,Fresh Red Raspberries - 6 OZ Clamshell,6 oz,3.49,manual,picked by hand from kroger_candidates.csv
+Raspberry Liqueur,0008330003452,Chambord Black Raspberry Liqueur,375 ml,16.99,auto,
+Raspberry Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rectangular Chunk of Pineapple,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Red Chili Pepper,,,,,skip,no matching product at Kroger
+Red Hot Chili Pepper Slice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Red Wine,0085516500507,Meiomi Pinot Noir California Red Wine,750 ml,22.99,manual,picked by hand from kroger_candidates.csv
+Reposado Tequila,0008048017002,CAZADORES® Tequila Reposado,750 ml,19.99,auto,
+Rhubarb Bitters,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rhubarb Shrub,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rhum Agricole,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rhum Martinique Agricole,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rich Demerara Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rich Demerara Syrup 2 1,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rich Simple Syrup 2 1,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rind of One Lemon Spiral,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rinse Absinthe,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rinse Coffee Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rinse Herbal Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rinse Islay Scotch,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rinse Mezcal,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rinse Walnut Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rosato Vermouth,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Rosemary Sprig,0001111001886,Simple Truth Organic Rosemary,0.5 oz,2.49,manual,about 1.5 g a sprig
+Rye Whiskey,0009674900273,Elijah Craig Rye Whiskey,750 ml,29.99,auto,
+Sage Leaf,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sage Sprig,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sake,0072881719912,Gekkeikan Junmai Sake,750 ml,12.99,auto,
+Salt,0001111004807,Kroger® Salt,26 oz,1.0,auto,
+Scotch Whisky,0008366412026,Clan MacGregor Blended Scotch Whisky,1.75 l,18.99,auto,
+Select Aperol Campari Cynar,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sherry,0008500000537,Fairbanks Sherry Blend California Sherry,750 ml,10.99,manual,picked by hand from kroger_candidates.csv
+Shiso Leaf,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Silver,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Simple Syrup,0001111014847,On the House Simple Syrup,25 fl oz,4.69,auto,
+Sli Apple,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sli Candied Ginger,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sli Cucumber,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sli Ginger,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sli Grapefruit,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sli Green Bell Pepper,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sli Jalapeno,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sli Lemon,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sli Lime,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sli Orange,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sli Peach,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sli Pineapple,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sloe Gin,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Soda Water,0001111049345,Kroger® Club Soda Bottle,33.8 fl oz,1.0,manual,picked by hand from kroger_candidates.csv
+Soft Drink,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sorel Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sour Mix,0001111080730,On the House Sweet and Sour Cocktail Mix,33.8 fl oz,3.99,auto,
+Spanish Brandy,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sparkling Sake,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Spg Basil,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Spg Dill,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Spg Lemon Balm,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Spg Mint,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Spg Rosemary,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Spg Sage,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Spg Thyme,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Spiced Rum,0008366486446,Sailor Jerry Spiced Rum,750 ml,14.99,auto,
+Spl Club Soda,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Spl Cola,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Spl Elderflower Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Spl Galliano,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Spl Soda Water,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sprinkle 1 4 Teaspoon Cinnamon,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sprinkle 1 4 Teaspoon Nutmeg,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+St Lucian Rum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Stout,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Strawberry,0001111062618,Simple Truth Organic® Fresh Strawberries,10 oz,5.99,manual,picked by hand from kroger_candidates.csv
+Strawberry Preserves,0001111067617,Kroger® Strawberry Preserves,18 oz,2.89,auto,
+Strawberry Puree,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Strega,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sugar,0001111011888,Smart Way™ Granulated Sugar,4 lb,2.99,auto,
+Sugar Cane Juice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sugar Cube,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Suze,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Suze Agrumes,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Swedish Punsch,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sweet Sherry,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Sweet Vermouth,0008500000690,Gallo Sweet Vermouth,750 ml,7.99,auto,
+Sweetened Lime Juice,0001660000004,Rose's Sweetened Lime Juice,12 fl oz,5.49,auto,
+T Activated Charcoal,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Agave Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Allspice Dram,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Aperol,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Apricot Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Apricot Preserves,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Brown Sugar,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Campari,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Cinnamon Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Creme de Menthe,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Curacao,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Curry,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Demerara Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Elderflower Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Ginger Juice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Ginger Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Grade B Maple Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Grenadine,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Herbal Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Honey Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Key Lime,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Kummel,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Lemon Juice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Lime Juice,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Maple Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Maraschino Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Nocino,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Orgeat,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Peach Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Pineapple Gum Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Raspberry Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Rum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Simple Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Strawberry,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Strawberry Preserves,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Sugar,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Vanilla Extract,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+T Vanilla Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Tabasco,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Tabasco Sauce,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Tea,0009147540799,Milo's Famous Unsweetened Iced Tea,1 gal,4.29,manual,"ready-to-drink tea, searched as 'unsweetened iced tea'"
+Tennessee Whiskey,0008218403872,Jack Daniel's Gentleman Jack Tennessee Whiskey,750 ml,29.99,auto,
+Tequila,0008048017002,CAZADORES® Tequila Reposado,750 ml,19.99,auto,
+Thyme Leaf,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Thyme Sprig,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+To Four Parts Gin,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Tomato Juice,0001111081132,Kroger® 100% Tomato Juice,46 fl oz,2.79,auto,
+Tonic Water,0001111049340,Kroger® Tonic Water,33.8 fl oz,1.0,auto,
+Trinidad Rum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Triple Sec,0008800403373,Classica Triple Sec Liqueur,750 ml,10.88,auto,
+Turmeric Syrup,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Twst Grapefruit Peel,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Twst Lemon Peel,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Twst Lemon Zest,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Twst Lime Peel,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Twst Orange,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Twst Orange Peel,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Umeshu,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Us Fluid Ounces Whiskey,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Vanilla Extract,0001732400391,Spice Islands® Pure Vanilla Extract,2 fl oz,9.49,auto,
+Vanilla Ice Cream,0001111050729,Kroger® 1883 Vanilla Ice Cream Tub,48 oz,3.19,auto,
+Vanilla Sugar,,,,,skip,no matching product at Kroger
+Vanilla Syrup,0001111013032,Private Selection® Vanilla Syrup,12.7 fl oz,4.49,auto,
+Vanilla Vodka,0008200000401,Smirnoff Vanilla Vodka,750 ml,11.99,auto,
+Venezuelan Rum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Vodka,0008800407094,Svedka Vodka,1.75 l,17.99,auto,
+Walnut Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Water,0001111049213,Kroger® Purified Bottled Water,24 bottles / 16.9 fl oz,3.99,manual,picked by hand from kroger_candidates.csv
+Watermelon Juice,0002500010211,Simply® Watermelon Juice Drink Bottle,52 fl oz,3.29,auto,
+Wdg Kiwi,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Wdg Lemon,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Wdg Lime,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Wdg Orange,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Wdg Pear,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Wdg Pineapple,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Whiskey,0008218409046,Jack Daniel's Old No. 7 Tennessee Whiskey,750 ml,24.99,manual,picked by hand from kroger_candidates.csv
+White Crème de Menthe,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+White Grapefruit Juice,0001111012675,Simple Truth® Organic 100% Juice White Grapefruit Juice Bottle,32 fl oz,6.49,auto,
+White Grapes,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+White Port,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+White Rum,0008200076682,Captain Morgan White Rum,750 ml,12.99,auto,
+White Wine,0008823200318,Vendange Pinot Grigio White Wine,500 ml,4.49,auto,
+Witbeer,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Worcestershire Sauce,0001111066985,Kroger® Worcestershire Sauce,10 oz,1.49,auto,
+Yellow Chartreuse,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Yellow Chartreuse 1,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Yuzu Sake,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Zirbenz Stone Pine Liqueur,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Zucca,,,,,none,no confident match; pick one from kroger_candidates.csv or skip
+Zwack Unicum Plum,,,,,none,no confident match; pick one from kroger_candidates.csv or skip

@@ -1,0 +1,573 @@
+drink_id,name,category,flavor_profile,make_difficulty,is_alcoholic,glass,instructions,source_id,created_by,date_added
+1,Alexander,The Unforgettables,Creamy,Easy,1,Cocktail Glass,Pour all ingredients into cocktail shaker filled with ice cubes. Shake and strain into a chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+2,Americano,The Unforgettables,Bitter,Easy,1,Old Fashioned Glass,Mix the ingredients directly in an old fashioned glass filled with ice cubes. Add a splash of Soda Water. Stir gently.,2,\N,2026-12-07 23:58:09
+3,Angel Face,The Unforgettables,Herbal,Easy,1,Cocktail Glass,Pour all ingredients into cocktail shaker filled with ice cubes. Shake and strain into a chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+4,Aviation,The Unforgettables,Herbal,Easy,1,Cocktail Glass,Add all ingredients into a cocktail shaker. Shake with cracked ice and strain into a chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+5,Bee’s Knees,New Era,Sour,Easy,1,Cocktail Glass,"Stir honey with lemon and orange juices until it dissolves, add gin and shake with ice. Strain into a chilled cocktail glass.",2,\N,2026-12-07 23:58:09
+6,Bellini,Contemporary Classics,Fruity,Easy,1,Flute,"Pour peach puree into the mixing glass with ice, add the Prosecco wine. Stir gently and pour in a chilled flute glass. NOTE: Puccini – Fresh Mandarin Orange Juice; Rossini – Fresh Strawberry Puree; Tintoretto – Fresh Pomegranate Juice.",2,\N,2026-12-07 23:58:09
+7,Between the Sheets,The Unforgettables,Sour,Easy,1,Cocktail Glass,Add all ingredients into a cocktail shaker. Shake with ice and strain into a chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+8,Black Russian,Contemporary Classics,Sweet,Easy,1,Old Fashioned Glass,Pour the ingredients into the old fashioned glass filled with ice cubes. Stir gently. strain ingredients into old fashioned glass filled with ice. NOTE: WHITE RUSSIAN – Float fresh cream on the top and stir in slowly.,2,\N,2026-12-07 23:58:09
+9,Bloody Mary,Contemporary Classics,Sour,Easy,1,Rocks Glass,"Stir gently all the ingredients in a mixing glass with ice, pour into rocks glass. NOTE: If requested served with ice, pour into highball glass.",2,\N,2026-12-07 23:58:09
+10,Boulevardier,The Unforgettables,Bitter,Easy,1,Cocktail Glass,Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+11,Bramble,New Era,Sour,Easy,1,Old Fashioned Glass,"Pour all ingredients into cocktail shaker except the Crème de Mûre, shake well with ice, strain into chilled old fashioned glass filled with crushed ice, then pour the blackberry liqueur (Crème de Mûre) over the top of the drink, in a circular motion.",2,\N,2026-12-07 23:58:09
+12,Brandy Crusta,The Unforgettables,Sweet,Medium,1,Cocktail Glass,Mix together all ingredients with ice cubes in a mixing glass and strain into a prepared slim cocktail glass.,2,\N,2026-12-07 23:58:09
+13,Caipirinha,Contemporary Classics,Sweet,Easy,1,Old Fashioned Glass,Place lime and sugar into a double old fashioned glass and muddle gently. Fill the glass with cracked ice and add Cachaça. Stir gently to involve ingredients. Note: Caipiroska – Instead of Cachaça use Vodka; Caipirissima – Instead of Cachaça use Rum. Caipirão – Instead of Cachaça use Licor Beirão.,2,\N,2026-12-07 23:58:09
+14,Canchanchara,New Era,Sour,Easy,0,\N,"Mix honey with water and lime juice and spread the mixture on the bottom and sides of the glass. Add cracked ice, and then the rum. End by energetically stirring from bottom to top.",2,\N,2026-12-07 23:58:09
+15,Cardinale,Contemporary Classics,Bitter,Easy,1,Cocktail Glass,Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+16,Casino,The Unforgettables,Herbal,Easy,1,Rocks Glass,"Pour all ingredients into cocktails shaker, shake well with ice, strain into chilled rocks glass with ice.",2,\N,2026-12-07 23:58:09
+17,Champagne Cocktail,Contemporary Classics,Bitter,Easy,1,Champagne Glass,"Place the sugar cube with 2 dashes of bitters in a large Champagne glass, add the cognac. Pour gently chilled Champagne.",2,\N,2026-12-07 23:58:09
+18,Chartreuse Swizzle,New Era,Herbal,Easy,1,\N,"Pour all ingredients into a tall glass, add pebble ice. With the help of a swizzle stick (or cocktail spoon) mix vigorously, complete by filling the glass with more pebble ice.",2,\N,2026-12-07 23:58:09
+19,Clover Club,The Unforgettables,Fruity,Easy,1,Cocktail Glass,"Pour all ingredients into cocktails shaker, shake well with ice, strain into chilled cocktail glass.",2,\N,2026-12-07 23:58:09
+20,Corpse Reviver #2,Contemporary Classics,Herbal,Medium,1,Cocktail Glass,Pour all ingredients into shaker with ice. Shake well and strain in chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+21,Cosmopolitan,Contemporary Classics,Sour,Easy,1,Cocktail Glass,Add all ingredients into cocktail shaker filled with ice. Shake well and strain into large cocktail glass.,2,\N,2026-12-07 23:58:09
+22,Cuba Libre,Contemporary Classics,Sweet,Easy,1,Highball Glass,Build all ingredients in a highball glass filled with ice.,2,\N,2026-12-07 23:58:09
+23,Daiquiri,The Unforgettables,Sour,Easy,1,Cocktail Glass,In a cocktail shaker add all ingredients. Stir well to dissolve the sugar. Add ice and shake. Strain into chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+24,Dark ‘N’ Stormy,New Era,Spicy,Easy,1,Highball Glass,In a highball glass filled with ice pour the ginger beer and top floating with the Rum.,2,\N,2026-12-07 23:58:09
+25,Don's Special Daiquiri,New Era,Sweet,Medium,1,\N,Blend for a few seconds in a milkshake mixer with crushed ice and pour into a footed copo glass. Fill the glass with more crushed ice.,2,\N,2026-12-07 23:58:09
+26,Dry Martini,The Unforgettables,Herbal,Easy,1,Cocktail Glass,Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled martini cocktail glass.,2,\N,2026-12-07 23:58:09
+27,Espresso Martini,New Era,Sweet,Easy,1,Cocktail Glass,"Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass.",2,\N,2026-12-07 23:58:09
+28,Fernandito,New Era,Bitter,Easy,1,Old Fashioned Glass,"Pour the Fernet Branca into a double old fashioned glass with ice, fill the glass up with Cola. Gently stir.",2,\N,2026-12-07 23:58:09
+29,French 75,Contemporary Classics,Herbal,Easy,1,Champagne Flute,"Pour all the ingredients, except Champagne, into a shaker. Shake well and strain into a Champagne flute. Top up with Champagne. Stir gently.",2,\N,2026-12-07 23:58:09
+30,French Connection,Contemporary Classics,Sweet,Easy,1,Old Fashioned Glass,Pour all ingredients directly into old fashioned glass filled with ice cubes. Stir gently.,2,\N,2026-12-07 23:58:09
+31,French Martini,New Era,Fruity,Easy,1,Cocktail Glass,"Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass.",2,\N,2026-12-07 23:58:09
+32,Garibaldi,Contemporary Classics,Bitter,Easy,1,Highball Glass,Build all ingredients in a highball glass filled with ice.,2,\N,2026-12-07 23:58:09
+33,Gin Basil Smash,New Era,Herbal,Easy,1,Cocktail Glass,Add all ingredients into shaker with ice. Shake vigorously and pour into chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+34,Gin Fizz,The Unforgettables,Sour,Easy,1,Tumbler Glass,"Shake all ingredients with ice except soda water. Pour into thin tall Tumbler glass , top with a splash soda water. NOTE: Serve without ice.",2,\N,2026-12-07 23:58:09
+35,Grand Margarita,New Era,Sour,Easy,1,\N,Rim the rock glass with good quality sea salt. Pour the ingredients into the shaker. Add ice to both glass and shaker. Shake hard for 10 seconds. Strain the drink into the glass.,2,\N,2026-12-07 23:58:09
+36,Grasshopper,Contemporary Classics,Creamy,Easy,1,Cocktail Glass,Pour all ingredients into shaker filled with ice. Shake briskly for few seconds. Strain into chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+37,Hanky Panky,The Unforgettables,Bitter,Easy,1,Cocktail Glass,Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+38,Hemingway Special,Contemporary Classics,Sour,Easy,1,Cocktail Glass,Pour all ingredients into a shaker with ice. Shake well and strain into a large cocktail glass.,2,\N,2026-12-07 23:58:09
+39,Horse’s Neck,Contemporary Classics,Spicy,Easy,1,Highball Glass,"Pour Cognac and ginger ale directly into highball glass with ice cubes. Stir gently. If preferred, add dashes of Angostura Bitter.",2,\N,2026-12-07 23:58:09
+40,IBA Tiki,New Era,Fruity,Hard,1,Tiki Glass,"In a cocktail shaker muddle a thin slice of Gengibre, Pour all other ingredients. Shake vigorously with ice. Strain into a chilled Tiki glass filled with pebbled ice.",2,\N,2026-12-07 23:58:09
+41,Illegal,New Era,Sweet,Medium,1,Cocktail Glass,"Pour all ingredients into the shaker. Shake vigorously with ice. Strain into a chilled cocktail glass, or “on the rocks” in a traditional clay or terracotta mug.",2,\N,2026-12-07 23:58:09
+42,Irish Coffee,Contemporary Classics,Creamy,Medium,1,\N,Warm black coffee is poured into a preheated Irish coffee glass. Whiskey and at least one teaspoon of sugar is added and stirred until dissolved. Fresh thick chilled cream is carefully poured over the back of a spoon held just above the surface of the coffee. The layer of cream will float on the coffee without mixing. Plain sugar can be replaced with sugar syrup,2,\N,2026-12-07 23:58:09
+43,John Collins,The Unforgettables,Sour,Easy,1,\N,Pour all ingredients directly into highball filled with ice. Stir gently. NOTE: Use ‘Old Tom’ Gin for Tom Collins.,2,\N,2026-12-07 23:58:09
+44,Jungle Bird,New Era,Fruity,Medium,1,Rocks Glass,Pour all ingredients into a shaker with ice and shake. Strain into a rocks glass filled with ice.,2,\N,2026-12-07 23:58:09
+45,Kir,Contemporary Classics,Strong,Easy,1,\N,"Pour Crème de Cassis into glass, top up with white wine. NOTE: Kir Royal – Use Champagne instead of white wine",2,\N,2026-12-07 23:58:09
+46,Last Word,The Unforgettables,Herbal,Easy,1,Cocktail Glass,Add all ingredients into a cocktail shaker. Shake with ice and strain into a chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+47,Lemon Drop Martini,Contemporary Classics,Sour,Easy,1,Cocktail Glass,Pour all ingredients into a shaker with ice. Shake well and strain into a chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+48,Long Island Iced Tea,Contemporary Classics,Sweet,Hard,1,Highball Glass,Add all ingredients into highball glass filled with ice. Stir gently.,2,\N,2026-12-07 23:58:09
+49,Mai-Tai,Contemporary Classics,Sweet,Medium,1,Rocks Glass,Add all ingredients into a shaker with ice. Shake and pour into a double rocks glass or an highball glass. * The Martinique molasses rum used by Trader Vic was not an Agricole Rhum but a type of “rummy” from molasses.,2,\N,2026-12-07 23:58:09
+50,Manhattan,The Unforgettables,Bitter,Easy,1,Cocktail Glass,Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+51,Margarita,Contemporary Classics,Sour,Easy,1,Cocktail Glass,Add all ingredients into a shaker with ice. Shake and strain into a chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+52,Martinez,The Unforgettables,Bitter,Easy,1,Cocktail Glass,Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+53,Mary Pickford,The Unforgettables,Fruity,Easy,1,Cocktail Glass,"Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass.",2,\N,2026-12-07 23:58:09
+54,Mimosa,Contemporary Classics,Fruity,Easy,1,Flute,Pour orange juice into flute glass and gently pour the sparkling wine. Stir gently. NOTE: Also known as Buck’s Fizz.,2,\N,2026-12-07 23:58:09
+55,Mint Julep,Contemporary Classics,Herbal,Medium,1,\N,"In Julep Stainless Steel Cup gently muddle the mint with sugar and water. Fill the glass with cracked ice, add the Bourbon and stir well until the cup frosts.",2,\N,2026-12-07 23:58:09
+56,Missionary's Downfall,New Era,Fruity,Hard,1,\N,Blend all the ingredients with half cup of crushed ice. Serve it in a Coppa grande.,2,\N,2026-12-07 23:58:09
+57,Mojito,Contemporary Classics,Sour,Medium,1,\N,Mix mint springs with sugar and lime juice. Add splash of soda water and fill the glass with ice. Pour the rum and top with soda water. Light stir to involve all ingredients.,2,\N,2026-12-07 23:58:09
+58,Monkey Gland,The Unforgettables,Herbal,Easy,1,Cocktail Glass,"Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass.",2,\N,2026-12-07 23:58:09
+59,Moscow Mule,Contemporary Classics,Spicy,Easy,1,Rocks Glass,"In an Mule Cup or rocks glass, combine the vodka and ginger beer. Add lime juice and gently stir to involve all ingredients.",2,\N,2026-12-07 23:58:09
+60,Naked and Famous,New Era,Bitter,Easy,1,Cocktail Glass,"Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass.",2,\N,2026-12-07 23:58:09
+61,Negroni,The Unforgettables,Bitter,Easy,1,Old Fashioned Glass,Pour all ingredients directly into chilled old fashioned glass filled with ice. Stir gently.,2,\N,2026-12-07 23:58:09
+62,New York Sour,New Era,Sour,Hard,1,Rocks Glass,Pour all ingredients into the shaker. Shake vigorously with ice. Strain into a chilled rocks glass filled with ice. Float the wine on top.,2,\N,2026-12-07 23:58:09
+63,Old Cuban,New Era,Sour,Medium,1,Cocktail Glass,"Pour all ingredients into cocktail shaker except the wine, shake well with ice, strain into chilled elegant cocktail glass. Top up with the sparkling wine.",2,\N,2026-12-07 23:58:09
+64,Old Fashioned,The Unforgettables,Bitter,Medium,1,Old Fashioned Glass,"Place sugar cube in old fashioned glass and saturate with bitter, add few dashes of plain water. Muddle until dissolved. Fill the glass with ice cubes and add whiskey. Stir gently.",2,\N,2026-12-07 23:58:09
+65,Paloma,New Era,Bitter,Easy,1,Highball Glass,"Poor the tequila into a highball glass, squeeze the lime juice. Add ice and salt, fill up pink grapefruit soda. Stir gently.",2,\N,2026-12-07 23:58:09
+66,Paper Plane,New Era,Bitter,Easy,1,Cocktail Glass,"Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass.",2,\N,2026-12-07 23:58:09
+67,Paradise,The Unforgettables,Herbal,Easy,1,Cocktail Glass,"Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass.",2,\N,2026-12-07 23:58:09
+68,Penicillin,New Era,Sour,Hard,1,Old Fashioned Glass,Muddle fresh ginger in a shaker and add the remaining ingredients except for the Islay single malt whisky. Fill the shaker with ice and shake. Fine train into a chilled Old Fashioned glass with ice. Float the single malt whisky on top.,2,\N,2026-12-07 23:58:09
+69,Pina Colada,Contemporary Classics,Fruity,Easy,1,\N,"Blend all the ingredients with ice in a electric blender, pour into a large glass and serve with straws. Note: Historically a few drops of fresh lime juice was added to taste. 4 slices of fresh pineapple can be used instead of juice",2,\N,2026-12-07 23:58:09
+70,Pisco Punch,New Era,Sour,Hard,1,\N,"Gentle mash the simple syrup with the cloves, add the remaining ingredients except the wine. Shake vigorously and double strain into a large goblet. Add the wine on top and gently stir.",2,\N,2026-12-07 23:58:09
+71,Pisco Sour,Contemporary Classics,Sour,Easy,1,Goblet Glass,Add all ingredients into a shaker with ice. Shake and strain into a chilled goblet glass.,2,\N,2026-12-07 23:58:09
+72,Planters Punch,The Unforgettables,Sour,Easy,1,\N,"Pour all ingredients directly in a small tumbler or a typical terracotta glass. NOTE: Add dilution up to taste, it can be given by water, ice or fresh juices.",2,\N,2026-12-07 23:58:09
+73,Porn Star Martini,New Era,Sweet,Medium,1,Cocktail Glass,"Pour all ingredients into cocktail shaker, shake well with ice, double strain into a large chilled cocktail glass. Accompany with a shot of champagne.",2,\N,2026-12-07 23:58:09
+74,Porto Flip,The Unforgettables,Creamy,Easy,1,Cocktail Glass,"Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass.",2,\N,2026-12-07 23:58:09
+75,Rabo de Galo,Contemporary Classics,Bitter,Easy,1,Rocks Glass,"Combine all the ingredients into a rocks glass, add ice and stir briefly.",2,\N,2026-12-07 23:58:09
+76,Ramos Fizz,The Unforgettables,Creamy,Hard,1,Highball Glass,"Pour all ingredients except soda water in a cocktail shaker with ice. Shake for two minutes, double strain in a glass, pour the drink back in the shaker and hard shake without ice for one minute. Strain into a highball glass, top up with soda. NOTE: The drink was invented by Henry Ramos in 1888, at his bar Meyer’s Table d’Hôtel Internationale in New Orleans. The Ramos Fizz was originally shaken for 12 minutes by a crew of 30 bartenders who passed the shaker from one to another.",2,\N,2026-12-07 23:58:09
+77,Remember the Maine,The Unforgettables,Bitter,Medium,1,Coupe Glass,"Pour the absinthe into a coupe glass and swirl to completely coat the inside. Discard the absinthe and set the glass aside. Add the other ingredients to a mixing glass and fill it 3/4 full with ice. Stir until chilled, then strain into the glass rinsed with the absinthe.",2,\N,2026-12-07 23:58:09
+78,Russian Spring Punch,New Era,Sour,Medium,1,Tumbler Glass,"Pour all ingredients into cocktail shaker except the sparkling wine, shake well with ice, strain into chilled tall tumbler glass filled with ice and top up with sparkling wine.",2,\N,2026-12-07 23:58:09
+79,Rusty Nail,The Unforgettables,Sour,Easy,1,Old Fashioned Glass,Pour all ingredients directly into an old fashioned glass filled with ice. Stir gently.,2,\N,2026-12-07 23:58:09
+80,Sazerac,The Unforgettables,Bitter,Medium,1,Old-Fashioned Glass,"Rinse a chilled old-fashioned glass with the absinthe, add crushed ice and set it aside. Stir the remaining ingredients over ice in a mixing glass. Discard the ice and any excess absinthe from the prepared glass, strain the mixed drink into the glass. NOTE: The original recipe changed after the American Civil War, Rye Whiskey substituted Cognac as it became hard to obtain.",2,\N,2026-12-07 23:58:09
+81,Sea Breeze,Contemporary Classics,Fruity,Easy,1,Highball Glass,Build all ingredients in a highball glass filled with ice.,2,\N,2026-12-07 23:58:09
+82,Sex on the Beach,Contemporary Classics,Fruity,Easy,1,Highball Glass,Build all ingredients in a highball glass filled with ice.,2,\N,2026-12-07 23:58:09
+83,Sherry Cobbler,New Era,Sour,Medium,1,Cocktail Cup,"Combine sherry, sugar and 2 quarter wheels each of orange and lemon in a shaker with ice, shake briskly, strain into a Julep cocktail cup filled with crushed ice.",2,\N,2026-12-07 23:58:09
+84,Sidecar,The Unforgettables,Sour,Easy,1,Cocktail Glass,"Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass.",2,\N,2026-12-07 23:58:09
+85,Singapore Sling,Contemporary Classics,Fruity,Hard,1,Hurricane Glass,Pour all ingredients into cocktail shaker filled with ice cubes. Shake well. Strain into Hurricane glass.,2,\N,2026-12-07 23:58:09
+86,South Side,New Era,Herbal,Medium,1,Cocktail Glass,"Pour all ingredients into a cocktail shaker, shake well with ice, double-strain into chilled cocktail glass. Note: If egg white is used shake vigorously.",2,\N,2026-12-07 23:58:09
+87,Spicy Fifty,New Era,Sweet,Medium,1,Cocktail Glass,"Pour all ingredients into a cocktail shaker, shake well with ice, double-strain into chilled cocktail glass.",2,\N,2026-12-07 23:58:09
+88,Spritz,New Era,Bitter,Easy,1,Wine Glass,"Build all ingredients into a wine glass filled with ice. Stir gently. NOTE: There are other versions of the Spritz that use Campari, Cynar or Select instead of Aperol.",2,\N,2026-12-07 23:58:09
+89,Stinger,The Unforgettables,Herbal,Easy,1,Cocktail Glass,Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled martini cocktail glass.,2,\N,2026-12-07 23:58:09
+90,Suffering Bastard,New Era,Herbal,Medium,1,Collins Glass,"Pour all ingredients into cocktail shaker except the ginger beer, shake well with ice. Pour unstrained into a Collins glass or in the original. S. Bastard mug and top up with ginger beer.",2,\N,2026-12-07 23:58:09
+91,Tequila Sunrise,Contemporary Classics,Fruity,Easy,1,Highball Glass,"Pour tequila and orange juice directly into highball glass filled with ice cubes. Add the grenadine syrup to create chromatic effect (sunrise), do not stir.",2,\N,2026-12-07 23:58:09
+92,Three Dots and a Dash,New Era,Fruity,Hard,1,\N,"Pour all ingredients in a Blender with 12 ounces of crushed ice, flash blend, pour the drink into a footed copo glass. Fill the glass with more crushed ice.",2,\N,2026-12-07 23:58:09
+93,Tipperary,New Era,Bitter,Easy,1,Cocktail Glass,Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled martini cocktail glass.,2,\N,2026-12-07 23:58:09
+94,Tommy's Margarita,New Era,Sour,Easy,1,Rocks Glass,"Pour all ingredients into a cocktail shaker, shake well with ice, strain into chilled rocks glass filled with ice.",2,\N,2026-12-07 23:58:09
+95,Trinidad Sour,New Era,Bitter,Easy,1,Cocktail Glass,"Pour all ingredients into a cocktail shaker, shake well with ice. Strain into chilled cocktail glass.",2,\N,2026-12-07 23:58:09
+96,Tuxedo,The Unforgettables,Bitter,Medium,1,Cocktail Glass,Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled martini cocktail glass.,2,\N,2026-12-07 23:58:09
+97,Ve.N.To,New Era,Sour,Easy,1,Tumbler Glass,Pour all ingredients into the shaker. Shake vigorously with ice. Strain into a chilled small tumbler glass filled with ice. NOTE: *If desired water can be replaced by chamomile infusion in the honey mix.,2,\N,2026-12-07 23:58:09
+98,Vesper,Contemporary Classics,Herbal,Easy,1,Cocktail Glass,Pour all ingredients into cocktail shaker filled with ice cubes. Shake and strain into a chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+99,Vieux Carré,The Unforgettables,Bitter,Medium,1,Cocktail Glass,Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled cocktail glass.,2,\N,2026-12-07 23:58:09
+100,Whiskey Sour,The Unforgettables,Sour,Medium,1,Old Fashioned Glass,"Pour all ingredients into cocktail shaker filled with ice. Shake well. Strain into cobbler glass. If served “On the rocks”, strain ingredients into old fashioned glass filled with ice. NOTE: If egg white is used shake little harder to release and incorporate the foam from the egg white.",2,\N,2026-12-07 23:58:09
+101,White Lady,The Unforgettables,Herbal,Easy,1,Cocktail Glass,"Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass.",2,\N,2026-12-07 23:58:09
+102,Zombie,Contemporary Classics,Sour,Hard,1,Tumbler Glass,Add all ingredients into an electric blender with 170 grams of cracked ice. With pulse bottom blend for a few seconds. Serve in a tall tumbler glass. Note: *Donn’s Mix: 2 parts of fresh yellow grapefruit and 1 part of cinnamon syrup,2,\N,2026-12-07 23:58:09
+103,Virgin Mojito,Mocktail,Herbal,Easy,0,Highball Glass,"Muddle mint with syrup and lime. Add ice, top with soda, and stir.",3,\N,2026-12-07 23:58:09
+104,Virgin Margarita,Mocktail,Sour,Easy,0,Margarita Glass,"Shake orange juice, lime, and agave with ice. Strain over fresh ice.",3,\N,2026-12-07 23:58:09
+105,Shirley Temple,Mocktail,Sweet,Easy,0,Highball Glass,"Pour ginger ale over ice, splash in grenadine, and add a cherry.",3,\N,2026-12-07 23:58:09
+106,Cranberry Cooler,Mocktail,Fruity,Easy,0,Highball Glass,"Stir cranberry juice and lime over ice, then top with soda water.",3,1,2026-12-07 23:58:09
+107,Virgin Colada,Mocktail,Creamy,Easy,0,Hurricane Glass,Blend coconut cream and pineapple juice with ice until smooth.,3,\N,2026-12-07 23:58:09
+108,Lemon Sparkler,Mocktail,Sour,Easy,0,Highball Glass,"Shake lemon juice and syrup with ice, then top with sparkling water.",3,1,2026-12-07 23:58:09
+109,Peach Basil Fizz,Mocktail,Fruity,Easy,0,Highball Glass,"Muddle basil. Add peach nectar and lemon, then top with soda water.",3,1,2026-12-07 23:58:09
+110,Bitter Lemon,Mocktail,Bitter,Easy,0,Highball Glass,"Build tonic and lemon over ice, then add a small splash of grenadine.",3,1,2026-12-07 23:58:09
+111,Arnold Palmer,Mocktail,Sour,Easy,0,Highball Glass,Fill a glass with ice. Pour in iced tea and lemonade and stir.,3,\N,2026-12-07 23:58:09
+112,Roy Rogers,Mocktail,Sweet,Easy,0,Highball Glass,"Pour cola over ice, add grenadine, and garnish with a cherry.",3,\N,2026-12-07 23:58:09
+113,Virgin Mary,Mocktail,Spicy,Medium,0,Highball Glass,"Stir tomato juice, lemon juice, Worcestershire, hot sauce, salt and pepper with ice. Strain into an ice-filled glass.",3,\N,2026-12-07 23:58:09
+114,Cinderella,Mocktail,Fruity,Easy,0,Highball Glass,"Shake orange, pineapple and lemon juice with grenadine and ice. Strain into a glass and top with soda water.",3,\N,2026-12-07 23:58:09
+115,Virgin Moscow Mule,Mocktail,Spicy,Easy,0,Copper Mug,"Add lime juice and syrup to an ice-filled mug, top with ginger beer, and stir.",3,\N,2026-12-07 23:58:09
+116,Virgin Paloma,Mocktail,Sour,Easy,0,Highball Glass,"Salt the rim of a glass. Shake grapefruit juice, lime and agave with ice, strain over ice and top with soda.",3,\N,2026-12-07 23:58:09
+117,Lime Rickey,Mocktail,Sour,Easy,0,Highball Glass,"Build lime juice and syrup over ice, top with soda water, and stir.",3,\N,2026-12-07 23:58:09
+118,Cucumber Cooler,Mocktail,Herbal,Medium,0,Highball Glass,"Muddle cucumber and mint with lime and syrup. Add ice, top with soda water, and stir.",3,\N,2026-12-07 23:58:09
+119,Safe Sex on the Beach,Mocktail,Fruity,Easy,0,Highball Glass,"Shake cranberry, orange and peach with ice, strain over ice, and float grenadine on top.",3,\N,2026-12-07 23:58:09
+120,Brandy Alexander,Creamy,Creamy,Easy,1,Cocktail Glass,Shake and strain into a chilled cocktail glass. Sprinkle with fresh ground nutmeg.,1,\N,2026-12-07 23:58:09
+121,Fernet Alexander,Creamy,Creamy,Easy,1,\N,"Shake, strain, up, garnish.",1,\N,2026-12-07 23:58:09
+122,Banana Alexander,Creamy,Creamy,Easy,1,\N,"Shake, double strain into a chilled glass. Garnish.",1,\N,2026-12-07 23:58:09
+123,Americano Perfecto,Spirit-forward,Bitter,Easy,1,\N,"Build over rocks in a Collins, topping with the pilsner and garnishing.",1,\N,2026-12-07 23:58:09
+124,Takumi's Aviation,Sour,Sweet,Easy,1,Cocktail Glass,Add all ingredients into cocktail shaker filled with ice. Shake well and strain into cocktail glass. Garnish with a lemon peel.,1,\N,2026-12-07 23:58:09
+125,Aviation Cocktail,Sour,Herbal,Easy,1,\N,"Shake. strain, up.",1,\N,2026-12-07 23:58:09
+126,Improved Aviation,Sour,Bitter,Hard,1,\N,"Shake, strain, up.",1,\N,2026-12-07 23:58:09
+127,Boulevardier (1929),Shooter,Bitter,Easy,1,\N,"Stir, strain, up.",1,\N,2026-12-07 23:58:09
+128,Boulevardier (cure Version),Spirit-forward,Bitter,Easy,1,Cocktail Glass,"Stir, strain, straight up, cocktail glass, garnish",1,\N,2026-12-07 23:58:09
+129,Boulevardier (stagger Lee),Spirit-forward,Bitter,Easy,1,\N,Stir; strain; large rock; garnish.,1,\N,2026-12-07 23:58:09
+130,Boulevardier Riff (fred Sarkis),Spirit-forward,Bitter,Medium,1,Cocktail Glass,"Stir, strain, straight up, cocktail glass",1,\N,2026-12-07 23:58:09
+131,Banana Boulevardier,Spirit-forward,Bitter,Easy,1,\N,Stir; strain; rocks or up; garnish,1,\N,2026-12-07 23:58:09
+132,Bourbon Bramble,Sour,Herbal,Easy,1,\N,"Shake for one minute, strain, up.",1,\N,2026-12-07 23:58:09
+133,Suze Bramble,Sour,Sour,Medium,1,\N,"Shake, strain, rocks, garnish with a fresh blackberry.",1,\N,2026-12-07 23:58:09
+134,The Burnside Bramble,Sour,Sweet,Medium,1,\N,"Shake, strain, top with IPA to taste, stir.",1,\N,2026-12-07 23:58:09
+135,Clover Club Cocktail,Creamy,Herbal,Hard,1,\N,"Dry shake ingredients to emulsify, add ice, shake and served straight up.",1,\N,2026-12-07 23:58:09
+136,Cuba Libre (preparado),Highball,Sour,Medium,1,Collins Glass,"Shake first four ingredients, strain into collins glass with cracked ice, top with cola. Garnish with lime wedge and serve with a straw.",1,\N,2026-12-07 23:58:09
+137,Javanese Daiquiri,Spirit-forward,Sour,Easy,1,\N,"Shake, strain over cracked ice, garnish.",1,\N,2026-12-07 23:58:09
+138,Craft Strawberry Daiquiri (kevin Liu),Sour,Sour,Medium,1,Coupe,"Shake, double strain, chilled coupe, no garnish.",1,\N,2026-12-07 23:58:09
+139,Daiquiri (simo),Sour,Sour,Medium,1,\N,"Shake it until hands feel glued to the tins, then immediately strain, no garnish.",1,\N,2026-12-07 23:58:09
+140,Nuclear Daiquiri,Sour,Sour,Medium,1,Cocktail Glass,Shake with ice and strain into a cocktail glass. Garnish with a lime wheel.,1,\N,2026-12-07 23:58:09
+141,Jaded Gin Daiquiri,Sour,Bitter,Medium,1,Rocks Glass,"In a shaker, combine 1 1/2 oz. each gin and fresh grapefruit juice, 1/4 oz. lemon juice, and 3/4 oz. Luxardo maraschino. Shake with ice and strain into a double rocks glass filled with fresh ice. Top with 3/4 oz. Fernet Branca.",1,\N,2026-12-07 23:58:09
+142,Autumn Daiquiri,Sour,Sour,Medium,1,Coupe,"Shake, strain, coupe, no garnish",1,\N,2026-12-07 23:58:09
+143,Hemingway Daiquiri,Sour,Sour,Easy,1,Coupe,"Shake, strain, straight up, coupe, garnish.",1,\N,2026-12-07 23:58:09
+144,Strawberry Daiquiri (jl Remix),Sour,Sour,Hard,1,Cocktail Glass,"Muddle two strawberries in shaker, shake with rest of ingredients and double strain into chilled cocktail glass. Garnish: skewered strawberry half dusted with black pepper.",1,\N,2026-12-07 23:58:09
+145,Pennington Daiquiri,Sour,Sweet,Medium,1,Coupe,"Shake, strain, coupe, garnish.",1,\N,2026-12-07 23:58:09
+146,French Connection (tommy Klus),Spirit-forward,Bitter,Easy,1,Old Fashioned Glass,"Stir, strain into old fashioned glass with a large cube or sphere. Garnish with an expressed orange swath.",1,\N,2026-12-07 23:58:09
+147,Ramos Gin Fizz,Creamy,Creamy,Hard,1,Old Fashioned Glass,"Shake all ingredients except the soda water WITHOUT ICE very vigorously for at least one minute, preferably longer -- the longer the better. Then add ice and shake for 1-2 minutes, as long as you can manage, until extremely cold and frothy. Strain into a tall thin glass (no ice), or a very large old fashioned glass, and top with soda water. Stir gently.",1,\N,2026-12-07 23:58:09
+148,The Grasshopper Lies Heavy,Creamy,Sweet,Hard,1,\N,"Shake all but the soda over ice. (The original recipe doesn't call for a dry shake first, just enthusiasm.) Strain into a short collins over ice. Add soda water and more cocoa powder for garnish.",1,\N,2026-12-07 23:58:09
+149,Upgraded Grasshopper,Creamy,Creamy,Medium,1,Highball Glass,Shake all ingredients hard till good and frothy. Pour over an ice-filled highball glass. Garnish.,1,\N,2026-12-07 23:58:09
+150,Irish Coffee (applejack),Creamy,Creamy,Hard,1,\N,"Preheat the mug, add the sugar and the brandy. Fill the mug with coffee, leaving room for cream. Give it a quick stir and make sure the sugar is dissolved.Pour cream into a shaker with ice and a sugar cube and shake. Using a spoon, layer it on top.Garnish with grated cinnamon and an expressed orange peel.",1,\N,2026-12-07 23:58:09
+151,Irish Coffee (the Dead Rabbit),Creamy,Creamy,Easy,1,\N,"Pre-warm the glass with hot water and discard. Add liquid ingredients, stir, top with a thumb's width of whipped cream and garnish with freshly grated nutmeg.",1,\N,2026-12-07 23:58:09
+152,Sherry Jungle Bird,Sour,Bitter,Hard,1,\N,"Shake, strain over crushed ice, float oloroso, garnish with a mint sprig, an orange twist, and a cherry.",1,\N,2026-12-07 23:58:09
+153,Kir Royal,Sparkling,Strong,Easy,1,\N,"Add the crème de cassis to the bottom of the glass, then top up champagne.",1,\N,2026-12-07 23:58:09
+154,Kirsch Cosmo,Sour,Sweet,Medium,1,\N,"Shake, strain, up, twist.",1,\N,2026-12-07 23:58:09
+155,Arrackiri,Sour,Sweet,Medium,1,Coupe,"Shake with ice, strain into a chilled coupe, garnish",1,\N,2026-12-07 23:58:09
+156,Newkirk Crusta,Sour,Sour,Medium,1,\N,Shake with ice and strain into a sugar-rimmed glass. Rim a lime peel along the inside of the drink.,1,\N,2026-12-07 23:58:09
+157,Rum Old-Fashioned (kirk Estopinal),Spirit-forward,Sweet,Medium,1,\N,Stir; strain; big rock; garnish,1,\N,2026-12-07 23:58:09
+158,86 Long Island Iced Tea,Highball,Sweet,Hard,1,\N,"Shake, strain over rocks in a Collins, splash Coke, garnish.",1,\N,2026-12-07 23:58:09
+159,Brandy Manhattan,Spirit-forward,Bitter,Easy,1,Cocktail Glass,Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into a chilled cocktail glass.,1,\N,2026-12-07 23:58:09
+160,Burbank Manhattan,Spirit-forward,Bitter,Hard,1,\N,"Stir, strain, up, flame and insert orange coin.",1,\N,2026-12-07 23:58:09
+161,Falling Sun Manhattan,Spirit-forward,Bitter,Medium,1,\N,"Stir, strain, one large rock, express and insert twist.",1,\N,2026-12-07 23:58:09
+162,Manhattan (employees Only),Spirit-forward,Bitter,Easy,1,Cocktail Glass,"Stir with ice, strain into cocktail glass, garnish.",1,\N,2026-12-07 23:58:09
+163,San Gennaro Amaro Manhattan,Spirit-forward,Bitter,Medium,1,Cocktail Glass,"Stir, strain, straight up, cocktail glass, garnish",1,\N,2026-12-07 23:58:09
+164,Irish Manhattan (dead Rabbit),Spirit-forward,Bitter,Medium,1,\N,"Stir, strain, up, twist.",1,\N,2026-12-07 23:58:09
+165,Manhattan Cocktail No. 1 (savoy),Spirit-forward,Bitter,Medium,1,\N,"Shake, strain, straight up, claret glass.",1,\N,2026-12-07 23:58:09
+166,Manhattan Invertito,Spirit-forward,Bitter,Easy,1,\N,"Stir, strain, up.",1,\N,2026-12-07 23:58:09
+167,The Manhattan Transfer,Spirit-forward,Bitter,Medium,1,\N,"Stir, strain, up, twist.",1,\N,2026-12-07 23:58:09
+168,Mezcal Margarita,Sour,Sweet,Easy,1,\N,"Shake, strain, rocks.",1,\N,2026-12-07 23:58:09
+169,Texas Star Margarita,Sour,Sour,Medium,1,\N,"Build in a mixing glass, shake briefly. Pour over fresh ice to serve.Garnish with lime wedge.",1,\N,2026-12-07 23:58:09
+170,East Coast Tommy Margarita,Sour,Sour,Easy,1,Coupe,Shake ingredients with ice and strain into a coupe. Garnish with lime (optional).,1,\N,2026-12-07 23:58:09
+171,Blood Orange Margarita (ben Davidson),Sour,Sweet,Hard,1,Rocks Glass,"Shake, strain into a salt-rimmed rocks glass, garnish with a blood orange slice.",1,\N,2026-12-07 23:58:09
+172,Mezcal Martinez,Spirit-forward,Bitter,Medium,1,\N,Stir; strain; up; flame and garnish.,1,\N,2026-12-07 23:58:09
+173,San Juan Martinez,Spirit-forward,Bitter,Easy,1,\N,"Stir, strain, up, twist.",1,\N,2026-12-07 23:58:09
+174,Rasta Martinez,Spirit-forward,Bitter,Medium,1,Coupe,Combine liquid ingredients and stir with ice. Strain into coupe. Garnish with twist of orange peel.,1,\N,2026-12-07 23:58:09
+175,Martinez (dry Variation),Spirit-forward,Bitter,Easy,1,\N,"Stir, strain, up, cocktail, olive or cherry garnish",1,\N,2026-12-07 23:58:09
+176,Martinez (jerry Thomas),Spirit-forward,Bitter,Easy,1,\N,"Stir, strain and garnish.",1,\N,2026-12-07 23:58:09
+177,Cartel Martinez,Spirit-forward,Bitter,Medium,1,\N,Stir and strain into chilled glassware. Express orange peel and discard.,1,\N,2026-12-07 23:58:09
+178,Fancy Mint Julep,Spirit-forward,Sweet,Easy,1,Julep Cup,"Mix bourbon and cold mint syrup in a small pitcher. Pack a metal Julep cup with shaved ice, pressing the ice down to compact it. At the rim of the glass, press mint garnish around edges so that it forms a wreath. Add bourbon and mint syrup, dust with a bit of powdered sugar, and drink through a straw cut 1 inch higher than the glass.",1,\N,2026-12-07 23:58:09
+179,Missionary's Downfall (don the Beachcomber),Frozen,Fruity,Hard,1,\N,"Blend high-speed 20 seconds to finely chop pineapple and mint. Serve in a glass vessel to show off the colour, garnished with a spring of fresh mint and maybe a pineapple leaf.",1,\N,2026-12-07 23:58:09
+180,Mojito Blanco,Highball,Sour,Medium,1,\N,Muddle mint leaves with sugar and lime juice. Add a splash of soda water and fill the glass with cracked ice. Pour the rum and top with soda water. Light stir to involve all ingredients. Garnish with sprig of mint leaves and lime slice.,1,\N,2026-12-07 23:58:09
+181,Caustic Negroni,Spirit-forward,Bitter,Medium,1,Old Fashioned Glass,"Stir, strain into ice-filled old fashioned glass. Garnish with grapefruit twist.",1,\N,2026-12-07 23:58:09
+182,Montenegroni,Spirit-forward,Bitter,Easy,1,Rocks Glass,Stir and strain into rocks glass with fresh ice. Garnish: Orange Twist,1,\N,2026-12-07 23:58:09
+183,Renaissance Negroni,Spirit-forward,Bitter,Easy,1,\N,"Stir, strain, garnish. Served up.",1,\N,2026-12-07 23:58:09
+184,Autumn Negroni,Spirit-forward,Bitter,Hard,1,\N,"Stirred, up",1,\N,2026-12-07 23:58:09
+185,Kingston Negroni,Spirit-forward,Bitter,Easy,1,\N,"Stir, strain, rock, garnish.",1,\N,2026-12-07 23:58:09
+186,Frozen Negroni,Frozen,Bitter,Medium,1,\N,Combine ingredients in a blender with 6 oz crushed ice. Blend until smooth.,1,\N,2026-12-07 23:58:09
+187,Negronino,Spirit-forward,Bitter,Easy,1,\N,"Stir, on rocks. Garnish with grapefruit twist.",1,\N,2026-12-07 23:58:09
+188,Ransom Negroni,Spirit-forward,Bitter,Easy,1,\N,"Stir, strain, up, twist.",1,\N,2026-12-07 23:58:09
+189,Alley Negroni,Spirit-forward,Bitter,Easy,1,Old Fashioned Glass,"Stir for 15 seconds with ice, strain into old fashioned glass with a large cube or sphere. Garnish with orange swath.",1,\N,2026-12-07 23:58:09
+190,West Indian Old Fashioned,Spirit-forward,Bitter,Easy,1,Old Fashioned Glass,"Stir, strain into an ice filled old fashioned glass. Garnish with expressed orange peel.",1,\N,2026-12-07 23:58:09
+191,Mckittrick Old Fashioned,Spirit-forward,Bitter,Easy,1,Old Fashioned Glass,Combine ingredients in an Old Fashioned glass. Add big ice and stir. Drop the cherry on top.,1,\N,2026-12-07 23:58:09
+192,Benton's Old Fashioned,Spirit-forward,Bitter,Easy,1,\N,"Stir, strain, lowball, 1 large cube",1,\N,2026-12-07 23:58:09
+193,Three-Rum Old Fashioned (franklin Mortgage & Investment Co),Spirit-forward,Bitter,Easy,1,\N,"Stir, strain, rocks, twist.",1,\N,2026-12-07 23:58:09
+194,Billy Sunday Old Fashioned,Spirit-forward,Sweet,Medium,1,Old Fashioned Glass,"Muddle sugar cube and Zucca with a splash of water until dissolved. Add bourbon and ice, stir, strain into old fashioned glass with large cube. Garnish with expressed orange swath.",1,\N,2026-12-07 23:58:09
+195,Black Walnut Old Fashioned,Spirit-forward,Sweet,Medium,1,Old Fashioned Glass,"Rinse an Old Fashioned glass with the liqueur. Over ice, stir remaining ingredients except garnish. Strain over a large cube into the rinsed glass, twist orange peel over, and drop into drink.",1,\N,2026-12-07 23:58:09
+196,Manzanilla Old Fashioned,Spirit-forward,Bitter,Easy,1,Rocks Glass,"Stir, strain, rocks glass, one large cube. Garnish with orange twist.",1,\N,2026-12-07 23:58:09
+197,Albuquerque Old Fashioned,Spirit-forward,Bitter,Easy,1,\N,Stir with ice and garnish with an orange twist.,1,\N,2026-12-07 23:58:09
+198,Clandestino Old Fashioned,Spirit-forward,Bitter,Medium,1,\N,"Stir, strain, one large rock, twist.",1,\N,2026-12-07 23:58:09
+199,La Nuestra Paloma,Highball,Sour,Hard,1,\N,Shake all but club soda and strain into a tall glass over ice. Top with club soda. Garnish with a grapefruit peel.,1,\N,2026-12-07 23:58:09
+200,The Upgraded Paloma,Highball,Bitter,Medium,1,\N,"Shake, strain, top with seltzer, garnish with grapefruit twist if you wish.",1,\N,2026-12-07 23:58:09
+201,Palomaesque,Highball,Sour,Hard,1,\N,"Shake everything except seltzer and grapefruit wheel. Strain, top with seltzer water and garnish with grapefruit wheel",1,\N,2026-12-07 23:58:09
+202,Paradise Sour,Creamy,Sour,Hard,1,Coupe,Shake all with ice. Strain into coupe. Garnish with lemon peel and orchid.,1,\N,2026-12-07 23:58:09
+203,Trouble In Paradise,Sour,Bitter,Hard,1,Rocks Glass,"Add bourbon, Campari, citrus juices, honey syrup, two grinds of black pepper, and one sprig of basil to mixing tin; shake and strain into an ice-filled rocks glass. Garnish with the second basil sprig.",1,\N,2026-12-07 23:58:09
+204,Suze In Paradise,Highball,Bitter,Easy,1,Wine Glass,Mix everything except tonic in globlet or wine glass; add tonic and fill with ice; garnish with citrus twist,1,\N,2026-12-07 23:58:09
+205,Ticket To Paradise,Spirit-forward,Herbal,Medium,1,Cocktail Glass,Stir with ice and strain into a cocktail glass. Garnish with a lemon twist.,1,\N,2026-12-07 23:58:09
+206,Penicillina,Sour,Sour,Medium,1,\N,Muddle ginger in agave nectar. Add rest of ingredients and ice. Shake. kill bacteria from mexico,1,\N,2026-12-07 23:58:09
+207,Westbourne Strength Sazerac,Spirit-forward,Herbal,Medium,1,\N,"Stir, strain into an oversized goblet.",1,\N,2026-12-07 23:58:09
+208,After-Dinner Sazerac,Spirit-forward,Sweet,Hard,1,\N,"Rinse, dash Ango onto sugar cube and dissolve, add whisky and stir with ice, strain. Break the kaffir leaf in four over the drink, rub them over the rim and discard.",1,\N,2026-12-07 23:58:09
+209,8 Amaro Sazerac,Creamy,Bitter,Hard,1,Old Fashioned Glass,"Stir, strain into an old fashioned glass rinsed with Green Chartreuse",1,\N,2026-12-07 23:58:09
+210,Maison Sherry Cobbler,Sour,Fruity,Hard,1,Hurricane Glass,"Shakes all ingredients with ice, strain into a stemmed pilsner or hurricane glass filled with crushed ice, garnish with berries (blackberries, picked blueberries), an orange slice and a mint bouquet.",1,\N,2026-12-07 23:58:09
+211,Tantris Sidecar,Sour,Sweet,Hard,1,Cocktail Glass,"Shake, strain, straight up, cocktail glass half-rimmed with sugar, express lemon peel, garnish.",1,\N,2026-12-07 23:58:09
+212,Boston Sidecar,Sour,Sour,Easy,1,Coupe,"Shake, Strain, Up, Coupe.",1,\N,2026-12-07 23:58:09
+213,Tequila Sidecar,Sour,Sweet,Medium,1,Martini Glass,Add ingredients to a shaker filled with ice. Shake vigorously and strain into a chilled martini glass.,1,\N,2026-12-07 23:58:09
+214,Solera Sidecar,Sour,Sweet,Medium,1,Coupe,Shake with ice and strain into a coupe.,1,\N,2026-12-07 23:58:09
+215,Raffles Singapore Sling,Sour,Fruity,Hard,1,Collins Glass,Shake vigorously with ice to build a nice head of foam. Strain into an ice filled Collins glass. Garnish with a maraschino cherry and a chunk of pineapple.,1,\N,2026-12-07 23:58:09
+216,South Side (death & Co),Sour,Herbal,Medium,1,Coupe,"In a cocktail shaker, muddle the mint. Add the other ingredients, shake with ice, and strain into a chilled coupe. Garnish with a mint leaf.",1,\N,2026-12-07 23:58:09
+217,Aperol Spritz,Sparkling,Bitter,Easy,1,Wine Glass,Build all ingredients into a wine glass filled with ice. Stir gently.,1,\N,2026-12-07 23:58:09
+218,Tan Line Spritz,Sparkling,Bitter,Medium,1,Wine Glass,"Build in a wine glass with ice, stir, top, and garnish.",1,\N,2026-12-07 23:58:09
+219,Damiana Spritz,Sparkling,Sweet,Medium,1,Collins Glass,"Add Damiana and Cocchi to a Collins glass, top with crushed ice and Champagne, float bitters, garnish, serve with straw.",1,\N,2026-12-07 23:58:09
+220,Bufala Spritz,Highball,Bitter,Easy,1,Collins Glass,Build in Collins glass. Top with soda,1,\N,2026-12-07 23:58:09
+221,Midnight Stinger,Sour,Bitter,Easy,1,Rocks Glass,Combine without ice and pour over crushed ice in a rocks glass. Garnish.,1,\N,2026-12-07 23:58:09
+222,Campari Stinger,Spirit-forward,Bitter,Easy,1,\N,"Muddle, shake, strain over crushed ice, garnish.",1,\N,2026-12-07 23:58:09
+223,Hot Stinger,Spirit-forward,Sweet,Easy,1,\N,"Build in a mug, topping with hot chocolate, and garnish with mint sprig.",1,\N,2026-12-07 23:58:09
+224,Tequila Sunrise - 1920s Original Version,Highball,Sweet,Medium,1,Highball Glass,"Build the the tequila, lemon juice, simple syrup, and club soda in a highball glass; add the cassis and grenadine last for the sunrise effect",1,\N,2026-12-07 23:58:09
+225,Tequila Sunrise (revamped),Sour,Sour,Easy,1,\N,"Shake, strain, up, add grenadine and allow it to sink to the bottom of the glass, garnish.",1,\N,2026-12-07 23:58:09
+226,The Road To Tipperary:,Spirit-forward,Bitter,Hard,1,Pint Glass,"Muddle berries in a pint glass and add all ingredients except Guinness.Shake with 2 kold draft cubes and strain into the pilsner glass.Add crushed ice, swizzle a bit add more crushed ice and top with Guinness.",1,\N,2026-12-07 23:58:09
+227,Tuxedo Cocktail,Spirit-forward,Bitter,Medium,1,Cocktail Glass,Stir all ingredients with ice and strain in to a cocktail glass. Garnish with a Maraschino cherry and a lemon zest twist.,1,\N,2026-12-07 23:58:09
+228,Vesper Martini,Spirit-forward,Herbal,Easy,1,Cocktail Glass,Pour all ingredients into a cocktail shaker filled with ice cubes. Shake and strain into a chilled cocktail glass.,1,\N,2026-12-07 23:58:09
+229,Baby Zombie,Sour,Fruity,Hard,1,Tiki Mug,"Shake, strain, Tiki mug, crushed ice, garnish.",1,\N,2026-12-07 23:58:09
+230,Martini Cocktail,Spirit-forward,Herbal,Easy,1,Cocktail Glass,Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled martini cocktail glass.,1,\N,2026-12-07 23:58:09
+231,Martini,Spirit-forward,Herbal,Easy,1,Cocktail Glass,Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled martini cocktail glass.,1,\N,2026-12-07 23:58:09
+232,Apple Martini,Spirit-forward,Fruity,Easy,1,\N,"Mix in a shaker, then pour into a chilled glass. Garnish and serve.",1,\N,2026-12-07 23:58:09
+233,Vodka Martini,Spirit-forward,Bitter,Easy,1,Cocktail Glass,"Straight: Pour all ingredients into mixing glass with ice cubes. Shake well. Strain in chilled martini cocktail glass. Squeeze oil from lemon peel onto the drink, or garnish with olive.",1,\N,2026-12-07 23:58:09
+234,Dreamy Dorini Smoking Martini,Spirit-forward,Sour,Easy,1,\N,"Stir, strain, up, twist.",1,\N,2026-12-07 23:58:09
+235,Sakura Martini,Spirit-forward,Herbal,Easy,1,\N,"Stir, strain, up, garnish with a salted cherry blossom.",1,\N,2026-12-07 23:58:09
+236,Martinique Swizzle (cienfuegos),Sour,Sour,Medium,1,\N,Swizzle in a footed Pilsner glass and garnish.,1,\N,2026-12-07 23:58:09
+237,Planter's Punch,Sour,Sour,Easy,1,Tumbler Glass,Pour all ingredients into a tumbler glass.,1,\N,2026-12-07 23:58:09
+238,Pacquiao's Punch,Sour,Bitter,Hard,1,\N,"Add everything to a large punchbowl, float decorative block ice.",1,\N,2026-12-07 23:58:09
+239,Russian Tea Punch,Spirit-forward,Sweet,Easy,1,\N,"Build in highball, filling with tea.",1,\N,2026-12-07 23:58:09
+240,French Top Punch,Sparkling,Bitter,Easy,1,\N,Build in a punch bowl over ice.,1,\N,2026-12-07 23:58:09
+241,Post Road Punch,Highball,Spicy,Hard,1,Rocks Glass,"In a mixing glass add Rye, Sour Mix, Cinnamon Bark Syrup and Bitters. Stir and strain into Tall Rocks Glass filled with ice. Top with Ginger Beer.Garnish - Lime WheelGlassware - Tall Collins Glass",1,\N,2026-12-07 23:58:09
+242,Double Punch,Spirit-forward,Sweet,Medium,1,Rocks Glass,"Shake three times quickly, strain over fresh ice in a rocks glass, garnish.",1,\N,2026-12-07 23:58:09
+243,Orgeat Milk Punch À la Colliau,Creamy,Creamy,Medium,1,Rocks Glass,"Shake, strain into a double rocks glass over ice, garnish.",1,\N,2026-12-07 23:58:09
+244,Po Po Punch,Sour,Sour,Medium,1,\N,"Peel a large orange and combine the peels in a small bowl with 1/2 cup of sugar to make an oleo saccharum. Cover and let macerate overnight, occasionally stirring. The next day, add the juice of the peeled orange to the mixture and stir in another 1/4 cup of sugar until dissolved. Add the punch's other ingredients, refrigerate until chilled, add a punch-sized block of ice, and ladle over crushed ice to make six servings. Garnish with orange wheels and cinnamon.",1,\N,2026-12-07 23:58:09
+245,Poinsettia Punch (dram),Sour,Sweet,Medium,1,\N,"Shake, strain, rocks, garnish.",1,\N,2026-12-07 23:58:09
+246,The Varnish's Milk Punch,Creamy,Sweet,Hard,1,\N,"Make an oleo-saccharum: Place the peels of 6 lemons in a glass bowl, add the sugar, muddle, then cover in plastic wrap and let sit somewhere warm for a few hours, or in the refrigerator overnight. When the oleo-saccharum is ready and you're ready to make the punch, juice all the lemons and dissolve the oleo-saccharum into the lemon juice. In a large saucepan, heat the milk until steaming, stirring constantly. Remove from the heat and add the remaining ingredients. Stir vigorously until the milk curdles and the clear liquid separates. Strain through cheesecloth and adjust for strength (with water) or sweetness (with syrup). May be served warm or cold. Grate nutmeg to garnish.",1,\N,2026-12-07 23:58:09
+247,Brandy Sour (cyprus),Highball,Sour,Easy,1,\N,"Stir into glass over ice, garnish and serve.",1,\N,2026-12-07 23:58:09
+248,Missouri Mule,Sour,Bitter,Medium,1,Cocktail Glass,"Combine with ice, shake and strain into a chilled cocktail glass.",1,\N,2026-12-07 23:58:09
+249,The Kilbeggan Secret Sour,Highball,Bitter,Hard,1,\N,"Shake, strain into a Collins over fresh ice and soda, garnish.",1,\N,2026-12-07 23:58:09
+250,Western Sour,Sour,Sour,Medium,1,\N,"Shake, strain, OF glass, large cube, garnish",1,\N,2026-12-07 23:58:09
+251,Brooklyn Sour,Sour,Sour,Hard,1,\N,"Shake, strain, up, float the beer over the back of a spoon on top, New York Sour-style.",1,\N,2026-12-07 23:58:09
+252,Mezcal Smoked Tea Sour,Creamy,Sour,Medium,1,Cocktail Glass,"Combine ingredients and dry shake, add ice to cool and dilute and pour into cocktail glass, garnish with dried tea leaves*for lapsang souchong simple syrup combine equal weight lapsang souchong tea and sugar",1,\N,2026-12-07 23:58:09
+253,Astoria Sour,Creamy,Sour,Hard,1,\N,"Dry shake, shake, strain, up, garnish.",1,\N,2026-12-07 23:58:09
+254,Delicious Sour,Creamy,Fruity,Hard,1,\N,"Dry shake, shake, strain.",1,\N,2026-12-07 23:58:09
+255,Fizzy Apple Cocktail,Highball,Fruity,Easy,1,\N,Combine all three ingredients into a chilled glass and serve with ice and garnish.,1,\N,2026-12-07 23:58:09
+256,Buck's Fizz,Sparkling,Fruity,Easy,1,\N,"Pour the orange juice into glass and top up Champagne. Stir gently, garnish and serve.",1,\N,2026-12-07 23:58:09
+257,Celine Fizz,Creamy,Herbal,Hard,1,\N,"Dry shake everything but the soda, shake, fine strain, top with soda.",1,\N,2026-12-07 23:58:09
+258,Shadyside Fizz,Creamy,Sour,Hard,1,\N,"Dry shake, shake, strain over 2 oz Sprite, top with more if needed, garnish with three more drops Angostura, serve with straw.",1,\N,2026-12-07 23:58:09
+259,Rangoon Fizz,Highball,Bitter,Medium,1,\N,"Shake, strain into Collins, top with tonic, garnish with mint sprigs.",1,\N,2026-12-07 23:58:09
+260,Wisecrack Fizz,Highball,Sour,Medium,1,\N,"Shake and strain, top with soda, garnish with lemon twist.",1,\N,2026-12-07 23:58:09
+261,Violet Fizz,Highball,Herbal,Medium,1,\N,Shake first four ingredients with ice. Strain over ice in a Collins or stove pipe glass. Top with soda.,1,\N,2026-12-07 23:58:09
+262,Landing Gear Fizz,Highball,Sour,Medium,1,Collins Glass,"Shake everything but the soda, strain into an ice filled Collins glass, top with soda, garnish.",1,\N,2026-12-07 23:58:09
+263,Lankershim Fizz,Creamy,Sour,Hard,1,\N,"Dry shake, shake, strain over soda in a Collins.",1,\N,2026-12-07 23:58:09
+264,Tom Collins,Highball,Herbal,Easy,1,\N,"Mix the gin, lemon juice and sugar syrup in a tall glass with ice, top up with soda water, garnish and serve.",1,\N,2026-12-07 23:58:09
+265,Juan Collins,Highball,Herbal,Easy,1,\N,"Mix the gin, lemon juice and sugar syrup in a tall glass with ice, top up with soda water, garnish and serve.",1,\N,2026-12-07 23:58:09
+266,Sumo Cucumber Collins,Highball,Herbal,Medium,1,\N,"Take your cucumber and slice paper thin. Place the slices in the bottom of a shaker and muddle. Add in the lemon juice, simple syrup, and gin. Fill to the top with ice, and shake. Garnish.",1,\N,2026-12-07 23:58:09
+267,Som Collins,Spirit-forward,Sour,Medium,1,\N,"Stir, strain into a Collins over ice, garnish.",1,\N,2026-12-07 23:58:09
+268,Farmer Tom's Collins,Highball,Herbal,Hard,1,Collins Glass,Muddle herbs. Add remaining ingredients except soda. Shake and strain into an ice filled Collins glass. Top with soda.,1,\N,2026-12-07 23:58:09
+269,Aromatic Collins,Highball,Sour,Medium,1,\N,"Shake juice and simple syrup with ice, strain into a Collins over ice, layer bitters over drink, top with soda, garnish with lemon peel.",1,\N,2026-12-07 23:58:09
+270,8th and Collins,Creamy,Sour,Hard,1,\N,"Dry shake, shake, strain, up, garnish with three more drops of Angostura.",1,\N,2026-12-07 23:58:09
+271,King Collins,Mocktail,Herbal,Easy,0,\N,"Shake, strain into a Collins over soda and ice.",1,\N,2026-12-07 23:58:09
+272,Gail Collins,Highball,Sour,Medium,1,Collins Glass,"Shake all but soda, strain, collins glass, top, gentle stir, garnish, straw",1,\N,2026-12-07 23:58:09
+273,Cider Smash,Sour,Sour,Hard,1,\N,"Shake, fine strain, rocks, garnish with a third rosemary sprig and a lemon wheel.",1,\N,2026-12-07 23:58:09
+274,Gascon Smash,Shooter,Sour,Medium,1,Julep Cup,"Shake, double strain over crushed ice in a julep cup, garnish with mint, brandied cherries, and a plum slice, serve with straws.",1,\N,2026-12-07 23:58:09
+275,Ginger Smash (employees Only),Sour,Fruity,Hard,1,Rocks Glass,"Muddle, shake briefly, pour without straining into a rocks glass.",1,\N,2026-12-07 23:58:09
+276,Blackberry Whiskey Smash,Highball,Sour,Medium,1,\N,"Muddle everything except whisky and club soda. Add whisky, shake, strain into a chilled glass. Top with soda if preferred.",1,\N,2026-12-07 23:58:09
+277,Tequila Sage Smash,Spirit-forward,Sweet,Medium,1,Collins Glass,"Muddle the lemon, add sage and gently muddle. Add remaining ingredients, shake, strain into ice-filled collins glass, sage bouquet garnish.",1,\N,2026-12-07 23:58:09
+278,Sandra Smash,Creamy,Bitter,Medium,1,\N,"Shake, strain over crushed ice, top with bitters, garnish with mint sprig and a dehydrated orange wheel.",1,\N,2026-12-07 23:58:09
+279,Cocoa Puff Smash,Spirit-forward,Sweet,Medium,1,Rocks Glass,"Muddle lemon wedges and mint leaves, add the rest of the ingredients and shake with ice, double strain over ice in a rocks glass, garnish with Cocoa Puffs and mint, serve with straws.",1,\N,2026-12-07 23:58:09
+280,Aromatic Smash,Sour,Sour,Hard,1,Coupe,"Muddle a few leaves of fresh thyme and a roughly chopped up slice of ginger in a glass, add all other ingredients and shake over ice.Double strain into a chilled coupe and garnish with some fresh thyme leaves.",1,\N,2026-12-07 23:58:09
+281,The Bruja Smash,Spirit-forward,Sour,Medium,1,\N,"Shake all ingredients with crushed ice, dump into a tulip glass, garnish with a mint sprig",1,\N,2026-12-07 23:58:09
+282,Gin Basil Julep,Spirit-forward,Herbal,Easy,1,Julep Glass,"Build in julep glass over crushed ice, churn with barspoon, top with more crushed ice and a sprig of basil.",1,\N,2026-12-07 23:58:09
+283,Double-Barrel Julep,Spirit-forward,Sweet,Medium,1,Julep Cup,Build and stir with crushed ice in julep cup. Float rum and garnish.,1,\N,2026-12-07 23:58:09
+284,Torino Julep,Spirit-forward,Bitter,Medium,1,Julep Cup,"Bruise mint in julep cup, rub against inside of the cup and discard, add other ingredients with crushed ice and swizzle, top with mint sprig.",1,\N,2026-12-07 23:58:09
+285,Aperitivo Julep,Spirit-forward,Bitter,Easy,1,\N,"Swizzle in julep tin with crushed ice, garnish.",1,\N,2026-12-07 23:58:09
+286,Basil Cranberry Julep,Spirit-forward,Sweet,Easy,1,\N,"Gently muddle, build in glass, topping with crushed ice, garnish with more basil, drizzle cranberry syrup.",1,\N,2026-12-07 23:58:09
+287,Basil Julep (pamela Wiznitzer),Spirit-forward,Fruity,Easy,1,\N,"Lightly muddle, top with crushed ice, garnish with basil and peach slices.",1,\N,2026-12-07 23:58:09
+288,Honeysuckle Julep,Spirit-forward,Sweet,Medium,1,\N,"Muddle, build in glass over crushed ice, stir, top with more crushed ice, a honeysuckle blossom or other fragrant flower, and (Punch's addition) a lemon wheel.",1,\N,2026-12-07 23:58:09
+289,No Mint Bittered Cynar Julep,Spirit-forward,Bitter,Medium,1,\N,"Stir with ice and strain over fresh ice. Squeeze lime slice over drink -- like it's a twist, not a wedge, with skin out -- and drop it in.",1,\N,2026-12-07 23:58:09
+290,Babbo's Toddy,Spirit-forward,Bitter,Medium,1,\N,"Stir into a mug, garnish.",1,\N,2026-12-07 23:58:09
+291,Plum Toddy,Spirit-forward,Bitter,Easy,1,\N,"Build in mug, topping with hot water, and garnish.",1,\N,2026-12-07 23:58:09
+292,Apple Toddy,Spirit-forward,Fruity,Medium,1,\N,"Bake the apple until it's so soft it's falling apart. Stir sugar in a splash of hot water, add brandy and apple, top with the rest of the hot water, and stir. Top with grated nutmeg.",1,\N,2026-12-07 23:58:09
+293,Hot Toddy (jeffrey Morgenthaler),Sour,Spicy,Medium,1,\N,"Stir, garnish.",1,\N,2026-12-07 23:58:09
+294,French Toast Flip,Creamy,Fruity,Hard,1,\N,"Dry shake, shake, strain, garnish with freshly grated cinnamon.",1,\N,2026-12-07 23:58:09
+295,Heering Flip,Creamy,Bitter,Medium,1,\N,"Dry shake, shake with ice, strain, low-ball, ice chunk, garnish 3 drops bitters",1,\N,2026-12-07 23:58:09
+296,Scotch Madeira Flip,Creamy,Sweet,Easy,1,\N,"Shake, strain, up.",1,\N,2026-12-07 23:58:09
+297,Upturn Flip,Creamy,Bitter,Hard,1,\N,"Dry shake, shake, strain, up, garnish with freshly grated orange zest.",1,\N,2026-12-07 23:58:09
+298,Tobago Flip,Creamy,Spicy,Hard,1,Coupe,"Dry shake, shake with ice, strain into a coupe, garnish with grated nutmeg",1,\N,2026-12-07 23:58:09
+299,Death Flip,Creamy,Sweet,Medium,1,\N,"Shake vigorously; strain; up, garnish.",1,\N,2026-12-07 23:58:09
+300,Le Gigot Flip,Creamy,Creamy,Hard,1,Coupe,"Dry shake, shake with ice, double strain into a coupe. Garnish",1,\N,2026-12-07 23:58:09
+301,Calabura Flip,Creamy,Sweet,Hard,1,\N,"Dry shake, add ice, shake again, double strain, up, garnish with bitters.",1,\N,2026-12-07 23:58:09
+302,Aperol Flip,Sparkling,Bitter,Medium,1,\N,"Shake, strain over Champagne, twist.",1,\N,2026-12-07 23:58:09
+303,Ivan Drago's Fernet Mule,Highball,Spicy,Easy,1,\N,Combine the first two ingrediens and stir with ice in a mug. Top with more ice and the ginger beer. Garnish.,1,\N,2026-12-07 23:58:09
+304,Mezcal Mule,Highball,Spicy,Hard,1,Rocks Glass,Muddle cucumber in lime; add all ingredients and shake; double strain into a rocks glass filled with ice; garnish with a piece of candied ginger picked to a slice of cucumber and a pinch of ground chili.,1,\N,2026-12-07 23:58:09
+305,Glasgow Mule,Highball,Spicy,Medium,1,\N,Build in a mule mug or Collins and stir over crushed ice. Garnish with a lemon wheel and candied ginger.,1,\N,2026-12-07 23:58:09
+306,Dead Man's Mule,Highball,Spicy,Medium,1,Copper Mug,"Build over crushed ice (preferably in a copper mug), stirring or swizzling, and top with more crushed ice and ginger beer.",1,\N,2026-12-07 23:58:09
+307,Muletide,Sour,Spicy,Medium,1,Collins Glass,"Shake, without the pale ale. Serve in a Collins glass filled with ice and a splash of pale ale. Garnish with dried ginger.",1,\N,2026-12-07 23:58:09
+308,Gnashing Mule,Highball,Spicy,Easy,1,\N,"Shake, strain, rocks, top with ginger beer, garnish with lime wheel.",1,\N,2026-12-07 23:58:09
+309,Gin-Gin Mule,Highball,Herbal,Medium,1,\N,"Muddle lime juice, simple & mint. Add gin. Shake. Pour into iced highball, top with ginger beer, garnish with the ginger on a pick and the mint sprig through a lime wheel.",1,\N,2026-12-07 23:58:09
+310,Grapefruit Mule,Highball,Bitter,Hard,1,Collins Glass,"Shake, strain into a Collins glass over ice, top of with soda, garnish",1,\N,2026-12-07 23:58:09
+311,Aperol Sunrise,Spirit-forward,Fruity,Easy,1,\N,"Pour the tequila and orange juice into glass over ice. Add the grenadine, which will sink to the bottom. Stir gently to create the sunrise effect. Garnish and serve.",1,\N,2026-12-07 23:58:09
+312,Astronaut Sunrise,Spirit-forward,Fruity,Easy,1,\N,"Pour the tequila and orange juice into glass over ice. Add the grenadine, which will sink to the bottom. Stir gently to create the sunrise effect. Garnish and serve.",1,\N,2026-12-07 23:58:09
+313,Enamorada Sunrise,Spirit-forward,Fruity,Easy,1,\N,"Pour the tequila and orange juice into glass over ice. Add the grenadine, which will sink to the bottom. Stir gently to create the sunrise effect. Garnish and serve.",1,\N,2026-12-07 23:58:09
+314,Florida Sunrise,Spirit-forward,Fruity,Easy,1,\N,"Pour the tequila and orange juice into glass over ice. Add the grenadine, which will sink to the bottom. Stir gently to create the sunrise effect. Garnish and serve.",1,\N,2026-12-07 23:58:09
+315,Hawaiian Coffee Colada,Creamy,Sweet,Hard,1,\N,"Add 1 cup crushed ice to a blender and add the remaining ingredients. Blend for 5 seconds, then pour unstrained into a frozen pineapple. Garnish with pineapple fronds.",1,\N,2026-12-07 23:58:09
+316,Brancolada,Creamy,Creamy,Easy,1,Collins Glass,"Shake, strain, hurricane or Collins glass, top with crushed ice, mint sprig, and orange slice.",1,\N,2026-12-07 23:58:09
+317,Peanut Colada,Creamy,Creamy,Medium,1,\N,Blend all with 4 ice cubes. Pour in glass. I 've strained the mix before serving.And served it on rocks.,1,\N,2026-12-07 23:58:09
+318,Piña Colada (beer),Creamy,Creamy,Medium,1,\N,"Shake, strain over one long ice shard in a Collins, garnish with slapped mint sprig, serve with straw.",1,\N,2026-12-07 23:58:09
+319,Absinthe Colada,Spirit-forward,Herbal,Medium,1,Hurricane Glass,"Shake, strain over crushed ice in a Collins or hurricane glass, garnish with slapped mint.",1,\N,2026-12-07 23:58:09
+320,Cafe Colada,Creamy,Fruity,Hard,1,\N,"Dry shake all ingredients, pour into a mug/glass two-thirds filled with crushed ice. Top with more crushed ice, add straw and garnish with fresh grated nutmeg.",1,\N,2026-12-07 23:58:09
+321,Angostura Colada,Creamy,Fruity,Medium,1,\N,"Shake with ice, pour shaker contents into snifter, add more crushed ice, stir gently, garnish",1,\N,2026-12-07 23:58:09
+322,White Negroni Piña Colada,Sour,Sweet,Medium,1,Old Fashioned Glass,"Shake all ingredients with ice, strain into ice-filled old fashioned glass. Garnish with 4-5 dashes of Angostura bitters and a pineapple frond.",1,\N,2026-12-07 23:58:09
+323,Red Russian,Shooter,Fruity,Easy,1,\N,"Pour vodka, then Cherry Heering over ice.",1,\N,2026-12-07 23:58:09
+324,White Russian,Creamy,Creamy,Medium,1,Old Fashioned Glass,Pour coffee liqueur and vodka into an old fashioned glass filled with ice. Float fresh cream on top and stir slowly.,1,\N,2026-12-07 23:58:09
+325,Lynchburg Lemonade,Spirit-forward,Sour,Easy,1,\N,Shake first 3 ingredients with ice and strain into ice-filled glass. Top with the lemonade or lemon-lime. Add ice and stir. Garnish with lemon slices and cherries.[1],1,\N,2026-12-07 23:58:09
+326,Claret Lemonade,Sour,Sour,Easy,1,\N,Combine liquid ingredients. Pour back and forth between two halves of a cocktail shaker. Strain into a goblet over ice and garnish.,1,\N,2026-12-07 23:58:09
+327,Autumn Sangria,Spirit-forward,Sweet,Medium,1,\N,Chill all bottled ingredients 2 hours before serving. Mix brandy and wine with sliced apples and pears 30 minutes prior to serving. Add sparkling juice just before serving.,1,\N,2026-12-07 23:58:09
+328,Screwdriver,Spirit-forward,Fruity,Easy,1,Highball Glass,Mix in a highball glass with ice. Garnish and serve.,1,\N,2026-12-07 23:58:09
+329,Hurricane,Sour,Sour,Medium,1,\N,"Shake ingredients with ice, then pour into the glass and serve over ice.",1,\N,2026-12-07 23:58:09
+330,Gimlet,Spirit-forward,Herbal,Easy,1,\N,Stir & strain into a chilled glass,1,\N,2026-12-07 23:58:09
+331,Vodka Gimlet,Spirit-forward,Herbal,Easy,1,\N,Mix and serve. Garnish with a slice of lime,1,\N,2026-12-07 23:58:09
+332,Naval Gimlet,Shooter,Herbal,Easy,1,\N,"Stir together. For an authentic shipboard Gimlet, do not add ice.",1,\N,2026-12-07 23:58:09
+333,Bittered Gimlet,Sour,Herbal,Easy,1,\N,Shake. Strain.,1,\N,2026-12-07 23:58:09
+334,French Gimlet,Sour,Herbal,Easy,1,Martini Glass,Shake and strain into a chilled Martini glass. Garnish with a half Lime wheel.,1,\N,2026-12-07 23:58:09
+335,The Campground's Gimlet,Sour,Sweet,Easy,1,Coupe,"Shake, strain into a coupe.",1,\N,2026-12-07 23:58:09
+336,California Gimlet,Sour,Herbal,Easy,1,\N,"Shake and strain, garnish with lime wheel",1,\N,2026-12-07 23:58:09
+337,Honey-Lavender Gimlet,Sour,Herbal,Easy,1,Coupe Glass,Add all ingredients to a shaker and shake well with cracked ice. Strain into a chilled coupe glass and garnish with a sprig of lavender.,1,\N,2026-12-07 23:58:09
+338,Suze Gimlet,Mocktail,Sour,Easy,0,Coupe,Shake. Strain into chilled Coupe. Garnish with a Lime twist.,1,\N,2026-12-07 23:58:09
+339,Greenhouse Gimlet,Sour,Herbal,Easy,1,Cocktail Glass,"Shake, strain, straight up, chilled cocktail glass.",1,\N,2026-12-07 23:58:09
+340,Pear Rickey,Mocktail,Sour,Easy,0,\N,"Build in glass over ice, topping with the soda, and stir. Garnish with speared pear wedges.",1,\N,2026-12-07 23:58:09
+341,Quinine Cobbler,Spirit-forward,Sweet,Easy,1,\N,"Build in a Collins over crushed ice, stirring and adding crushed ice and a couple more dashes of bitters to top. Garnish with fresh peach slices or chopped dates.",1,\N,2026-12-07 23:58:09
+342,Dunmore Cobbler,Sour,Fruity,Medium,1,Collins Glass,"Shake, strain into a Collins glass over crushed ice. Top with bitters. Garnish with a pineapple wedge.",1,\N,2026-12-07 23:58:09
+343,Aka Cobbler,Spirit-forward,Sweet,Hard,1,Rocks Glass,"Muddle sugars, 1 strawberry, peels, maraschino. Add tequila and sherry. Mix briefly with small amount of ice. Pour into double rocks glass. Add crushed ice. Garnish. Add straw.",1,\N,2026-12-07 23:58:09
+344,Winter Cobbler,Sour,Spicy,Medium,1,Julep Cup,"Shake, strain, julep cup, top with crushed ice, garnish with mint sprig.",1,\N,2026-12-07 23:58:09
+345,Pineau Cobbler,Mocktail,Sweet,Easy,0,Wine Glass,"Lightly muddle, shake with crushed ice, pour without straining into a wine glass and serve with a cocktail pick for spearing cantaloupe chunks.",1,\N,2026-12-07 23:58:09
+346,Ty Cobbler,Spirit-forward,Bitter,Hard,1,\N,"Muddle the cherries and sugar cube in a shaker, add the remaining ingredients and dry Shake. Dump into a double rock glass filled with crushed ice. Garnish",1,\N,2026-12-07 23:58:09
+347,Rosé Cobbler (naren Young),Spirit-forward,Bitter,Hard,1,\N,"Shake, fine strain into a cobbler glass over crushed ice, garnish with mixed berries, a mint sprig, and powdered sugar.",1,\N,2026-12-07 23:58:09
+348,Cobbler's Dream,Spirit-forward,Bitter,Medium,1,Cocktail Glass,"Stir, strain, straight up, rinsed cocktail glass, garnish",1,\N,2026-12-07 23:58:09
+349,Fernet Sling,Highball,Bitter,Medium,1,Collins Glass,"Shake, strain, Collins glass. Top with soda water, orange peel garnish",1,\N,2026-12-07 23:58:09
+350,Sloe Scobeyville Sling,Sour,Herbal,Medium,1,\N,"Stir with ice, strain into ice-filled Collins. Top with club soda, garnish with apple slice.",1,\N,2026-12-07 23:58:09
+351,Haji Sling,Sour,Sweet,Hard,1,\N,"Shake, strain over rocks in a highball, float rum, garnish with a lime wheel and a cherry.",1,\N,2026-12-07 23:58:09
+352,South End Sling,Highball,Bitter,Medium,1,Highball Glass,Shake with ice and strain into a Highball glass filled with fresh ice. Garnish with a mint sprig and add a straw.,1,\N,2026-12-07 23:58:09
+353,South Park Sling,Frozen,Fruity,Hard,1,Collins Glass,"Shake hard or blend for a foamy texture, strain into a collins glass. Garnish with Pinneapple wedge and Luxardo Cherry.",1,\N,2026-12-07 23:58:09
+354,Cherry Sling,Highball,Sweet,Hard,1,\N,"Muddle cherries, add all but soda, shake, strain, highball, top with soda, stir gently.",1,\N,2026-12-07 23:58:09
+355,Jezebel Sling,Sparkling,Herbal,Medium,1,Highball Glass,"Combine gin, lemon juice, Creme Yvette, Chartreuse, and grenadine in a shaker tin with ice, shake vigorously and strain into an ice filled highball glass. Top with Prosecco and a orange twist.",1,\N,2026-12-07 23:58:09
+356,Campfire Sling,Spirit-forward,Sweet,Easy,1,\N,"Stir with ice, serve over large ice cube.",1,\N,2026-12-07 23:58:09
+357,Coconut Water Highball,Spirit-forward,Fruity,Easy,1,\N,Build over ice in a highball.,1,\N,2026-12-07 23:58:09
+358,Celery Tonic,Sour,Sour,Medium,1,Rocks Glass,"Muddle celery with sugar and lemon juice for a minute. Add gin, shake for 30 seconds. Strain into a rocks glass, garnish.",1,\N,2026-12-07 23:58:09
+359,Coffee and Tonic,Highball,Bitter,Medium,1,\N,"Stir over ice, float coffee.",1,\N,2026-12-07 23:58:09
+360,Insanely Good Gin & Tonic,Highball,Bitter,Medium,1,Collins Glass,Add ingredients minus tonic in a chilled Collins glass; top with ice and tonic; garnish with a lime wheel,1,\N,2026-12-07 23:58:09
+361,Southall Tonic,Highball,Bitter,Easy,1,Rocks Glass,"Build over a large rock in a double rocks glass, starting with the syrup and tincture, adding the gin, and topping with tonic. Garnish with sprays and an orange twist.",1,\N,2026-12-07 23:58:09
+362,Los Gintonic,Highball,Bitter,Easy,1,Rocks Glass,"Shake gin and dry vermouth, strain over crushed ice in a rocks glass, top with bitter lemon, garnish.",1,\N,2026-12-07 23:58:09
+363,Suze Tonic,Highball,Bitter,Easy,1,Collins Glass,"Build in an ice filled Collins glass, stir, garnish.",1,\N,2026-12-07 23:58:09
+364,Haresfur and Tonic,Highball,Bitter,Easy,1,\N,"Build in glass over ice, topping with the tonic, and squeezing and dropping in the lemon wedge.",1,\N,2026-12-07 23:58:09
+365,Tonic Cubano,Highball,Bitter,Easy,1,Rocks Glass,"Muddle lime and two sprigs mint in rocks glass. Add rum, ice; top with tonic and garnish.",1,\N,2026-12-07 23:58:09
+366,Lemon Drop,Sour,Sour,Easy,1,Cocktail Glass,"Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass. Garnish with sugar rim around the glass.",1,\N,2026-12-07 23:58:09
+367,Mudslide,Shooter,Strong,Easy,1,\N,Combine and stir.,1,\N,2026-12-07 23:58:09
+368,Blue Lagoon,Highball,Sweet,Easy,1,Highball Glass,"Pour vodka and Blue Curaçao in a shaker with ice, shake well and strain into ice filled highball glass, top with lemonade, or lemon juice, garnish and serve.",1,\N,2026-12-07 23:58:09
+369,Kamikaze,Sour,Sour,Easy,1,\N,"Shake all ingredients together with ice. Strain into glass, garnish and serve.",1,\N,2026-12-07 23:58:09
+370,Greyhound,Spirit-forward,Bitter,Easy,1,Highball Glass,Shake gin and grapefruit juice in cocktail shaker. Strain into a highball glass.,1,\N,2026-12-07 23:58:09
+371,Italian Greyhound,Spirit-forward,Bitter,Easy,1,Old Fashioned Glass,Build in a salt-rimmed old fashioned glass over ice and stir.,1,\N,2026-12-07 23:58:09
+372,Salty Dog,Spirit-forward,Bitter,Easy,1,Highball Glass,Shake gin and grapefruit juice in cocktail shaker. Strain into a salt-rimmed highball glass.,1,\N,2026-12-07 23:58:09
+373,Pearson Family Eggnog,Creamy,Creamy,Hard,1,\N,"Put the ice cream out to soften. In a large punch bowl, whisk egg yolks with a few tablespoons of sugar until lighter in color. While whisking, add a few ounces of brandy to ""cook"" the eggs. Add the cream, then the half and half, then enough milk (around 2/3 of it), then taste. You want the mixture to be a bit richer than half and half. Add a bit more milk if you need to. Add vanilla, then taste, and correct for sugar. Add most of the remaining brandy, remembering to taste - this should have a detectable amount of alcohol, but should not be overpowering or raw tasting. With a scoop, add about half of the ice cream to the punch bowl, and whisk it in. Float the remaining ice cream in the bowl for cooling. Whip the egg whites to medium peaks with a bit of sugar. Add the whites to the bowl, and mix in gently. Grate some nutmeg on top of punch, then pass the grater for guests to garnish as they will.",1,\N,2026-12-07 23:58:09
+374,Baltimore Eggnog,Creamy,Creamy,Hard,1,\N,"Shake, double strain, goblet, nutmeg.",1,\N,2026-12-07 23:58:09
+375,Cider Delighter,Spirit-forward,Fruity,Medium,1,Rocks Glass,"Add all the ingredients to a shaker and fill with ice. Shake, and strain into a rocks glass filled with fresh ice. Garnish with a red apple slice.",1,\N,2026-12-07 23:58:09
+376,Shutdown Cider,Sour,Sour,Medium,1,\N,"Shake, strain, rocks.",1,\N,2026-12-07 23:58:09
+377,The Outcider,Spirit-forward,Bitter,Hard,1,\N,Heat all ingredients together until warmed through and serve in ceramic bowl.,1,\N,2026-12-07 23:58:09
+378,Watermelon Shandy,Mocktail,Sour,Medium,0,\N,"Add cider, Licor 43 & lemon juice into a mixing glass--stir until combined. Pour into an ice filled tulip glass, top off with agua fresca, and garnish with a twist of lemon and a sprig of lemon balm",1,\N,2026-12-07 23:58:09
+379,Agave Pina,Highball,Fruity,Hard,1,Cocktail Glass,Squeeze lime into cocktail shaker and add other ingredients. Muddle sage leaves and peppers to release the flavors. Shake well over ice and strain into a cocktail glass.,1,\N,2026-12-07 23:58:09
+380,Shirley Temple Black,Highball,Spicy,Medium,1,\N,"Shake, strain, top with ginger beer and ice, garnish, serve with straw.",1,\N,2026-12-07 23:58:09
+381,Smoky Iced Tea and Whiskey Cooler,Sour,Spicy,Medium,1,Collins Glass,"Shake, rattle, roll. Serve over ice in collins glass.",1,\N,2026-12-07 23:58:09
+382,Cannibal Cooler,Sour,Sour,Hard,1,\N,"Shake, strain into a tall glass, add ice to fill.",1,\N,2026-12-07 23:58:09
+383,Q.b. Cooler,Frozen,Sweet,Hard,1,Old Fashioned Glass,"In a blender, add everything and blend on high for 5 seconds. Pour unstrained into a double old fashioned glass.",1,\N,2026-12-07 23:58:09
+384,Appellation Cooler,Spirit-forward,Bitter,Easy,1,\N,"Build in a wineglass over ice and stir; garnish with thin, seedless slices of cucumber.",1,\N,2026-12-07 23:58:09
+385,Ectoplasm Cooler,Sour,Sour,Medium,1,Coupe,"Muddle kiwi, add remaining ingredients, shake and fine strain into a coupe.",1,\N,2026-12-07 23:58:09
+386,East End Cooler,Sour,Herbal,Medium,1,\N,"Shake, strain, rocks, highball, garnish",1,\N,2026-12-07 23:58:09
+387,Chuncho Cooler,Highball,Spicy,Medium,1,Collins Glass,"Shake all ingredients save for the soda and pour into a Collins glass. Or, build directly in the glass.Top with club soda.",1,\N,2026-12-07 23:58:09
+388,Harvard Cooler,Highball,Sour,Easy,1,\N,"Shake, strain over ice in a highball, top with soda, optionally garnish with a citrus twist or wedge.",1,\N,2026-12-07 23:58:09
+389,Strawberry Slushito,Frozen,Herbal,Medium,1,Pint Glass,"In a blender, add everything except the basil and process until slushy. Pour into a pint glass and garnish.",1,\N,2026-12-07 23:58:09
+390,Hood River Iced Tea,Sour,Sweet,Hard,1,\N,"Shake, pour unstrained into a Collins, top with more mint and a lemon wheel.",1,\N,2026-12-07 23:58:09
+391,Darkside Iced Tea,Highball,Sweet,Hard,1,\N,"Shake, pour into a highball over ice, garnish with lemon wedge, serve with straw.",1,\N,2026-12-07 23:58:09
+392,Blue Hawaii,Spirit-forward,Sour,Hard,1,Hurricane Glass,"Combine all ingredients with ice, stir or shake, then pour into a hurricane glass with the ice. For garnish score pineapple or orange slice with a knife and insert onto rim of glass; optionally use toothpick or cocktail umbrella to spear maraschino cherry through center and attach to top of fruit slice; otherwise float cherry on top of ice!",1,\N,2026-12-07 23:58:09
+393,Brass Monkey,Spirit-forward,Fruity,Easy,1,\N,Stir together and serve over ice.,1,\N,2026-12-07 23:58:09
+394,Ginza Mary,Spirit-forward,Spicy,Hard,1,Highball Glass,"Stirring gently, pour all ingredients into highball glass. Garnish.",1,\N,2026-12-07 23:58:09
+395,Adios Motherfucker,Highball,Sweet,Hard,1,Highball Glass,Add all ingredients into highball glass filled with ice. Stir gently. Optionally garnish with lemon slice.[1],1,\N,2026-12-07 23:58:09
+396,20th Century,Spirit-forward,Herbal,Easy,1,Cocktail Glass,"Shake in an iced cocktail shaker, and strain into a cocktail glass. Garnish with a lemon twist.",1,\N,2026-12-07 23:58:09
+397,Bacardi,Sour,Sour,Easy,1,\N,Shake together with ice. Strain into glass and serve,1,\N,2026-12-07 23:58:09
+398,Bumbo,Spirit-forward,Spicy,Easy,1,\N,Mix and garnish.,1,\N,2026-12-07 23:58:09
+399,Bushwacker,Creamy,Creamy,Medium,1,Hurricane Glass,"Blend all the ingredients together in a blender, including the ice, and then strain into a hurricane glass. Place cherry on top of the drink as a garnish and serve. Whipped cream can also be added as a garnish to the top of the drink before the cherry.[1]",1,\N,2026-12-07 23:58:09
+400,Cojito,Shooter,Herbal,Easy,1,\N,"In a shaker add white rum, Malibu, lime juice, some mint leaves and crushed ice, garnish with the sprig of mint.",1,\N,2026-12-07 23:58:09
+401,Cremat,Spirit-forward,Spicy,Medium,1,\N,"Mix all ingredients in a pot, heat, then set aflame. Put out when about 1/3 of the drink has burned away. Serve hot in coffee mugs or glasses.",1,\N,2026-12-07 23:58:09
+402,Arizona Biltmore,Spirit-forward,Fruity,Easy,1,\N,"Pour the tequila and orange juice into glass over ice. Add the grenadine, which will sink to the bottom. Stir gently to create the sunrise effect. Garnish and serve.",1,\N,2026-12-07 23:58:09
+403,Chimayó Cocktail,Spirit-forward,Fruity,Easy,1,\N,Pour the tequila and unfiltered apple cider into glass over ice. Add the lemon juice and creme de cassis and stir. Garnish and serve.,1,\N,2026-12-07 23:58:09
+404,Matador,Mocktail,Sour,Easy,0,Cocktail Glass,Mix the ingredients in a shaker half full of ice. Strain and serve in a chilled cocktail glass or champagne flute.,1,\N,2026-12-07 23:58:09
+405,Blackthorn,Spirit-forward,Bitter,Medium,1,\N,"Fill mixing glass with gin, vermouth, and bitters. Add ice and stir until chilled, then add strain into a chilled glass. Garnish with a lemon peel.[1]",1,\N,2026-12-07 23:58:09
+406,Kremlin Colonel,Spirit-forward,Herbal,Medium,1,Highball Glass,"In a highball glass gently muddle the mint, sugar and water. Fill the glass with cracked ice, add Bourbon and stir well until the glass is well frosted. Garnish with a mint sprig.",1,\N,2026-12-07 23:58:09
+407,Amber Moon,Creamy,Creamy,Easy,1,\N,"Crack an egg into a tall glass, leaving the yolk unbroken. Pour in whiskey or vodka. Add Tabasco to taste, or serve on the side.",1,\N,2026-12-07 23:58:09
+408,Farnell,Highball,Sweet,Easy,1,Collins Glass,Pour Jack Daniel's into Collins glass filled with ice. Fill to desired level with lemonade. Stir lightly and garnish with lime and mint.,1,\N,2026-12-07 23:58:09
+409,Horsefeather,Highball,Spicy,Easy,1,Collins Glass,Build over ice in a Collins glass.,1,\N,2026-12-07 23:58:09
+410,Jack and Coke,Highball,Sweet,Easy,1,Collins Glass,Pour Jack Daniel's brand Tennessee whiskey into a Collins glass filled with ice. Fill to desired level with Coca-Cola. Stir lightly.,1,\N,2026-12-07 23:58:09
+411,Derby,Sour,Sour,Easy,1,Cocktail Glass,"Shake, strain, straight up, cocktail glass, garnish",1,\N,2026-12-07 23:58:09
+412,Bourbon Lancer,Sparkling,Bitter,Easy,1,\N,Build over ice; stir. Garnish with twist of lemon peel.,1,\N,2026-12-07 23:58:09
+413,Battle of New Orleans,Spirit-forward,Bitter,Medium,1,\N,"Stir with ice, strain into chilled glass.",1,\N,2026-12-07 23:58:09
+414,B & B,Shooter,Strong,Easy,1,\N,Server straight up or on ice,1,\N,2026-12-07 23:58:09
+415,Brandy Daisy,Spirit-forward,Herbal,Easy,1,Coupe Glass,"Shake with ice in a cocktail shaker, then strain into a chilled Coupe glass and top with a splash of chilled club soda or seltzer.",1,\N,2026-12-07 23:58:09
+416,Chicago Cocktail,Sparkling,Bitter,Easy,1,\N,Shake or stir with ice.,1,\N,2026-12-07 23:58:09
+417,Four Score,Spirit-forward,Herbal,Medium,1,Cocktail Glass,"Shake ingredients together with ice, and strain into a cocktail glass.",1,\N,2026-12-07 23:58:09
+418,Savoy Affair,Spirit-forward,Herbal,Medium,1,Cocktail Glass,"Shake ingredients together with ice, and strain into a cocktail glass.",1,\N,2026-12-07 23:58:09
+419,Savoy Corpse Reviver,Spirit-forward,Herbal,Medium,1,Cocktail Glass,"Shake ingredients together with ice, and strain into a cocktail glass.",1,\N,2026-12-07 23:58:09
+420,The Blenheim,Spirit-forward,Herbal,Medium,1,Cocktail Glass,"Shake ingredients together with ice, and strain into a cocktail glass.",1,\N,2026-12-07 23:58:09
+421,Incredible Hulk,Shooter,Strong,Easy,1,\N,Stir together and serve over ice.,1,\N,2026-12-07 23:58:09
+422,Panama,Shooter,Strong,Easy,1,\N,Combine and stir.,1,\N,2026-12-07 23:58:09
+423,Bloody Aztec,Shooter,Strong,Easy,1,\N,Combine and stir.,1,\N,2026-12-07 23:58:09
+424,Brave Bull,Shooter,Strong,Easy,1,\N,Combine and stir.,1,\N,2026-12-07 23:58:09
+425,Speaking In Tongues,Sour,Bitter,Hard,1,\N,"Muddle, shake, strain, up, garnish with half a strawberry on the rim.",1,\N,2026-12-07 23:58:09
+426,Kansas City Shuffle,Spirit-forward,Bitter,Medium,1,\N,"Shake, strain, up, twist.",1,\N,2026-12-07 23:58:09
+427,Five Point Palm Exploding Heart Technique,Spirit-forward,Bitter,Easy,1,Old Fashioned Glass,"Stir, strain into old fashioned glass with a large cube or sphere. No garnish.",1,\N,2026-12-07 23:58:09
+428,Five Points,Spirit-forward,Bitter,Hard,1,\N,"Stir with ice and strain, serve in chilled glassware, garnish with orange peel.",1,\N,2026-12-07 23:58:09
+429,Carried Away Down Mexico Way,Spirit-forward,Bitter,Easy,1,\N,"Stir, strain, up, garnish.",1,\N,2026-12-07 23:58:09
+430,Fire Drill,Sour,Bitter,Medium,1,Old Fashioned Glass,"Dry shake all ingredients (except mint garnish), pour into an old fashioned glass two-thirds filled with crushed ice. Top with additional crushed ice and garnish with mint sprig.",1,\N,2026-12-07 23:58:09
+431,Wicked Games,Sour,Spicy,Medium,1,\N,"Shake, strain, Collins, garnish with a thin ginger slice and two pineapple leaves.",1,\N,2026-12-07 23:58:09
+432,Nato Accord,Spirit-forward,Bitter,Hard,1,Coupe,"Stir with ice, strain into a chilled coupe or Nick & Nora glass. Garnish with a flamed lemon swath.",1,\N,2026-12-07 23:58:09
+433,Quilty (slowly Shirley),Spirit-forward,Sweet,Medium,1,\N,"Stir, strain, DOF, large ice, garnish.",1,\N,2026-12-07 23:58:09
+434,Godmother,Spirit-forward,Sweet,Easy,1,Old Fashioned Glass,Pour all ingredients into an old fashioned glass filled with ice. Stir gently.,1,\N,2026-12-07 23:58:09
+435,Bobby Burns,Spirit-forward,Bitter,Easy,1,\N,"Put all liquid ingredients in cocktail shaker filled with ice. Squeeze lemon peel on top. Stir, strain into glass.",1,\N,2026-12-07 23:58:09
+436,Churchill,Sour,Bitter,Easy,1,\N,"Stir, strain, up.",1,\N,2026-12-07 23:58:09
+437,Rob Roy,Spirit-forward,Bitter,Easy,1,Cocktail Glass,"Stir, strain, straight up, cocktail glass (or on the rocks), garnish with cherry or twist",1,\N,2026-12-07 23:58:09
+438,Fitzroy,Spirit-forward,Bitter,Hard,1,Coupe,Stir and strain into chilled coupe.,1,\N,2026-12-07 23:58:09
+439,Major Blunt,Spirit-forward,Bitter,Easy,1,Rocks Glass,"""Combine in rocks glass. ... Add ice, stir, and if garnish isn't too frou-frouy twist a swatch of orange peel over the top and drop it in.""",1,\N,2026-12-07 23:58:09
+440,Rustiest Nail,Spirit-forward,Bitter,Easy,1,\N,Build on lowball glass with big ice. Garnish with orange peel.,1,\N,2026-12-07 23:58:09
+441,Damn the Weather,Spirit-forward,Bitter,Easy,1,Cocktail Glass,Shake with ice and strain into a chilled large cocktail glass,1,\N,2026-12-07 23:58:09
+442,El Presidente,Spirit-forward,Sweet,Easy,1,Cocktail Glass,"Stir, strain, straight up, cocktail glass, garnish",1,\N,2026-12-07 23:58:09
+443,Yellow Bird,Sour,Sour,Easy,1,Cocktail Glass,"Pour all ingredients into a cocktail shaker, shake well with ice, strain into chilled cocktail glass",1,\N,2026-12-07 23:58:09
+444,Bijou,Spirit-forward,Bitter,Easy,1,Cocktail Glass,"Stir, strain, straight up, cocktail glass, garnish.",1,\N,2026-12-07 23:58:09
+445,Bronx,Spirit-forward,Bitter,Easy,1,Martini Glass,"Pour into cocktail shaker all ingredients with ice cubes, shake well. Strain in chilled cocktail or martini glass.",1,\N,2026-12-07 23:58:09
+446,Cooperstown Cocktail,Shooter,Bitter,Easy,1,Cocktail Glass,"Shake with ice and strain into chilled cocktail glass, add mint.",1,\N,2026-12-07 23:58:09
+447,Old Pal,Spirit-forward,Bitter,Easy,1,Cocktail Glass,Fill a cocktail glass with ice cubes. Add all ingredients. Stir then strain into a cocktail glass. Garnish with orange.,1,\N,2026-12-07 23:58:09
+448,Amber Hive,Creamy,Creamy,Hard,1,Cocktail Glass,"Dry shake, then shake vigorously with ice, strain, straight up, cocktail glass",1,\N,2026-12-07 23:58:09
+449,Pela Paha,Sour,Bitter,Medium,1,\N,"Shake, strain into something stemmed and stir the beer in, garnish with a green apple fan.",1,\N,2026-12-07 23:58:09
+450,Red Head,Spirit-forward,Bitter,Hard,1,\N,Stir; strain; coupette. Float or discard lemon twist as desired.,1,\N,2026-12-07 23:58:09
+451,Red Hook Burning,Spirit-forward,Bitter,Medium,1,\N,"Stir, strain, up.",1,\N,2026-12-07 23:58:09
+452,Monte Cassino (bergamot),Spirit-forward,Bitter,Easy,1,\N,"Stir, strain, rocks.",1,\N,2026-12-07 23:58:09
+453,Flaming Doctor Pepper,Spirit-forward,Sweet,Medium,1,Shot Glass,"Layer the two spirits in the shot glass, with the high-proof liquor on top. Light the shot and allow it to burn; then extinguish it by dropping it into the beer glass. Drink immediately.",1,\N,2026-12-07 23:58:09
+454,Killer Cocktail,Sour,Sweet,Medium,1,\N,Shake and strain over fresh ice. Garnish with lemon zest and grenadine or bitters drops.,1,\N,2026-12-07 23:58:09
+455,The Italian Job,Spirit-forward,Sweet,Medium,1,\N,"Shake, strain, up, Nick-and-Nora glass, garnish.",1,\N,2026-12-07 23:58:09
+456,Lover's Kiss,Spirit-forward,Sweet,Easy,1,\N,"Add everything to shaker, add 2 ice cubes, shake well. Garnish with Luxardo Cherry.",1,\N,2026-12-07 23:58:09
+457,Starrett Cocktail,Spirit-forward,Bitter,Hard,1,Old Fashioned Glass,"Stir, strain into old fashioned glass with a large cube. Garnish with an expressed lemon swath.",1,\N,2026-12-07 23:58:09
+458,Almond Brother,Sour,Sweet,Medium,1,Coupe,"Shake with ice, strain into a coupe. No garnish",1,\N,2026-12-07 23:58:09
+459,A Barhopper's Sour,Creamy,Bitter,Hard,1,\N,"Dry shake, shake with ice, fine strain into chilled Nick & Nora glass. Express lemon zest twist and make into a little bird on the rim of the glass.",1,\N,2026-12-07 23:58:09
+460,Arrack and a Hard Place,Sour,Sweet,Medium,1,\N,"Shake, strain over crushed ice, garnish with bitters, serve with straws.",1,\N,2026-12-07 23:58:09
+461,Luchador,Spirit-forward,Bitter,Medium,1,Rocks Glass,Stir with ice and strain into a rocks glass rinsed with Galliano Ristretto. Twist orange peel over drink.,1,\N,2026-12-07 23:58:09
+462,Cigarettes and Chocolate Milk,Spirit-forward,Bitter,Medium,1,Rocks Glass,"Stir, strain, rocks glass, express peel and discard.",1,\N,2026-12-07 23:58:09
+463,The Mid-City,Spirit-forward,Bitter,Medium,1,Rocks Glass,"Stir and strain into rocks glass, garnish with lemon twist.",1,\N,2026-12-07 23:58:09
+464,El Burladero,Spirit-forward,Sweet,Medium,1,Old Fashioned Glass,"Stir, strain into old fashioned glass with a large cube or sphere. Garnish with an expressed orange swath.",1,\N,2026-12-07 23:58:09
+465,Ruby Dutchess,Sparkling,Bitter,Easy,1,Champagne Flute,Add dash of Angostura bitter onto sugar cube and drop it into champagne flute. Add cognac followed by gently pouring chilled champagne. Garnish with orange slice and maraschino cherry.,1,\N,2026-12-07 23:58:09
+466,Spice Me Up,Sparkling,Sour,Medium,1,Rocks Glass,"Shake Cognac, Honey Syrup, and Lemon juice. Double strain into a rocks glass with a large rock of ice. Top with Champagne and garnish with candied ginger on a pick.",1,\N,2026-12-07 23:58:09
+467,Montenegro Royale,Sparkling,Bitter,Easy,1,\N,"Build over crushed ice, topping with Champagne, and garnish.",1,\N,2026-12-07 23:58:09
+468,Death In the Afternoon,Sparkling,Herbal,Easy,1,Champagne Flute,Build in champagne flute.,1,\N,2026-12-07 23:58:09
+469,Hugo,Sparkling,Herbal,Easy,1,\N,Stir together over plenty of ice.,1,\N,2026-12-07 23:58:09
+470,Sgroppino,Sparkling,Sour,Easy,1,\N,"Whisk the sorbet with enough of the Prosecco to dissolve it, then add vodka, serve up, and top with prosecco.",1,\N,2026-12-07 23:58:09
+471,Spiced Pear Punch,Sparkling,Spicy,Medium,1,\N,"Combine everything but the Prosecco in a pitcher and chill. When ready to serve, pour over an ice block in a punch bowl and add chilled Prosecco to top. Garnish with lemon wheels, pear slices, star anise, and cinnamon sticks.",1,\N,2026-12-07 23:58:09
+472,The Snowball,Sparkling,Creamy,Hard,1,\N,"Dry shake all but Prosecco and cocoa, shake again with ice for 40 seconds or so, strain into a Collins and top with Prosecco.",1,\N,2026-12-07 23:58:09
+473,Roman Holiday,Sparkling,Bitter,Medium,1,\N,Build in order in a goblet/Pinot Noir glass. Add cubed ice. Garnish with an orange slice.,1,\N,2026-12-07 23:58:09
+474,Doctor's Spruzz,Sparkling,Bitter,Medium,1,Wine Glass,Build with ice in a tulip wine glass.,1,\N,2026-12-07 23:58:09
+475,Handbook For the Recently Deceased,Sparkling,Bitter,Medium,1,Flute,"Stir bourbon, Falernum and bitters with ice and strain into a flute glass. Top with prosecco and add twist.",1,\N,2026-12-07 23:58:09
+476,Kalimotxo,Highball,Sweet,Easy,1,\N,Stir together over plenty of ice.,1,\N,2026-12-07 23:58:09
+477,Tinto de Verano,Shooter,Strong,Easy,1,\N,Mix and serve well chilled.,1,\N,2026-12-07 23:58:09
+478,Sparkling Sugar Plum,Highball,Spicy,Easy,1,\N,"Shake all but sake, strain, up, top with sake, garnish with a candied ginger slice.",1,\N,2026-12-07 23:58:09
+479,Karya,Spirit-forward,Sweet,Hard,1,\N,"Stir, strain, up, float three roasted hazelnuts.",1,\N,2026-12-07 23:58:09
+480,Paddington,Spirit-forward,Sour,Hard,1,Coupe,Shake with ice and double strained into an absinthe-rinsed coupe. Garnish with a grapefruit twist.,1,\N,2026-12-07 23:58:09
+481,Bavarian Bridegroom's Cup,Spirit-forward,Fruity,Easy,1,\N,"In a large goblet fill 1/3 with ice. Pour in chilled wine, add kirsch and stir. Garnish with strawberries and mint.",1,\N,2026-12-07 23:58:09
+482,Queen Mary,Shooter,Sweet,Easy,1,\N,"Pour grenadine into glass, followed by beer, leaving pink-hued beer head on top",1,\N,2026-12-07 23:58:09
+483,Sake Bomb,Spirit-forward,Strong,Easy,1,\N,"The shot of sake is dropped into the beer, causing it to fizz violently. The drink should then be consumed immediately.",1,\N,2026-12-07 23:58:09
+484,Yorsh,Spirit-forward,Strong,Easy,1,\N,Mix thoroughly and drink quickly.,1,\N,2026-12-07 23:58:09
+485,Jean Genie,Highball,Herbal,Easy,1,Highball Glass,"In a highball glass with cube ice, mix gin and a splash of St-Germaine elderflower liqueur. Top with ginger beer and swizzle well. Garnish with a lime wheel.",1,\N,2026-12-07 23:58:09
+486,Running Up That Hill,Sour,Spicy,Hard,1,Cocktail Glass,"Shake, strain, cocktail glass, Ephemere float",1,\N,2026-12-07 23:58:09
+487,Jack Rose,Spirit-forward,Sour,Easy,1,\N,"Traditionally shaken into a chilled glass, garnished, and served straight up.",1,\N,2026-12-07 23:58:09
+488,Pegu,Sour,Bitter,Medium,1,\N,"Shake ingredients together in a mixer with cubed ice. Strain into chilled glass, garnish and serve.",1,\N,2026-12-07 23:58:09
+489,Cloister,Spirit-forward,Herbal,Easy,1,Cocktail Glass,"Combine ingredients with ice in cocktail shaker; shake well, then strain into cocktail glass, pouring over ice.",1,\N,2026-12-07 23:58:09
+490,Lorraine,Spirit-forward,Herbal,Medium,1,Cocktail Glass,"Shake ingredients together with ice, and strain into a cocktail glass.",1,\N,2026-12-07 23:58:09
+491,Queens,Spirit-forward,Bitter,Easy,1,Cocktail Glass,Shake all ingredients in an ice-filled cocktail shaker. Strain into chilled martini or cocktail glass.,1,\N,2026-12-07 23:58:09
+492,Painkiller,Creamy,Fruity,Easy,1,\N,"Fill low-ball with ice, build, stir, grate nutmeg as garnish.",1,\N,2026-12-07 23:58:09
+493,Rum Swizzle,Spirit-forward,Fruity,Hard,1,\N,"Mix in pitcher with crushed ice, shake vigorously until a frothing head appears. Strain into cocktail glasses. Garnish with a slice of orange and a cherry. Serves 6.",1,\N,2026-12-07 23:58:09
+494,Chi-Chi,Creamy,Creamy,Easy,1,Hurricane Glass,"Blend all the ingredients with ice in an electric blender, pour into a large goblet or Hurricane glass and serve.",1,\N,2026-12-07 23:58:09
+495,Agua de Sevilla,Sparkling,Fruity,Easy,1,\N,Recipes instruct to crush the ice until it is shaved and serve in champagne glasses with a leaf of hierba buena.,1,\N,2026-12-07 23:58:09
+496,Cape Cod,Spirit-forward,Fruity,Easy,1,Highball Glass,Build all ingredients in a highball glass filled with ice. Garnish with lime wedge.,1,\N,2026-12-07 23:58:09
+497,Woo Woo,Spirit-forward,Fruity,Easy,1,Highball Glass,Build all ingredients in a highball glass filled with ice. Garnish with lime wedge.,1,\N,2026-12-07 23:58:09
+498,5 Wise Men,Highball,Sour,Medium,1,Wine Glass,"Shake, strain into a wine glass, top with pebble ice and soda, garnish with sprig, serve with straw.",1,\N,2026-12-07 23:58:09
+499,Bittercup,Sparkling,Bitter,Medium,1,\N,"Shake everything except the champagne with ice, strain into glass, finish with champagne or prosecco",1,\N,2026-12-07 23:58:09
+500,La Vie En Rouge,Sour,Sweet,Medium,1,\N,"Muddle, shake, strain, rocks, garnish.",1,\N,2026-12-07 23:58:09
+501,Boston Bog,Sour,Sweet,Hard,1,Cocktail Glass,"Muddle cranberries, add remaining ingredients with ice. Shake, double strain, chilled cocktail glass, garnish.",1,\N,2026-12-07 23:58:09
+502,Platinum Blonde,Sour,Sour,Medium,1,Cocktail Glass,"Combine ingredients with ice in cocktail shaker; shake well, then strain into cocktail glass. Garnish with rosemary sprig.",1,\N,2026-12-07 23:58:09
+503,Smart,Spirit-forward,Bitter,Easy,1,\N,"Stir, strain, up, twist.",1,\N,2026-12-07 23:58:09
+504,Northern Lights (lucinda Sterling),Sour,Sour,Medium,1,Sour Glass,"Shake, strain into a sour glass, garnish.",1,\N,2026-12-07 23:58:09
+505,The Natives Are Restless Tonight,Sour,Sour,Hard,1,Tiki Mug,"Shake, strain over cubed ice in a tiki mug, flame absinthe over the top, garnish with a dried pineapple wheel and a long grapefruit twist, serve with straws.",1,\N,2026-12-07 23:58:09
+506,Montego Bay,Sour,Sour,Medium,1,\N,"Shake, strain, up, garnish.",1,\N,2026-12-07 23:58:09
+507,Drunken Helmsman,Sour,Bitter,Medium,1,Rocks Glass,"Shake, pour unstrained into a rocks glass, garnish with a mint sprig and a zig zag orange peel.",1,\N,2026-12-07 23:58:09
+508,Frequent Flier,Highball,Bitter,Medium,1,Collins Glass,Shake and strain over ice in Collins glass. Top with ginger beer. Orange twist. Straw.,1,\N,2026-12-07 23:58:09
+509,Lowcountry,Highball,Bitter,Medium,1,Collins Glass,"Garnish: fresh cucumber slices and 3 dashes of Fee Bros. Whiskey Barrel Aged bittersCombine all ingredients, except ginger beer and shake. Strain over fresh ice cubes into a Mason jar or Collins glass and top with ginger beer. Garnish.",1,\N,2026-12-07 23:58:09
+510,Grand Autumn,Highball,Spicy,Medium,1,Collins Glass,Shake first three ingredients in an ice filled shaker and strain into an ice filled Collins glass. Top with Ginger beer & 2 dashes of Angostura bitters to garnish.,1,\N,2026-12-07 23:58:09
+511,Tequila Slammer,Highball,Sour,Easy,1,\N,Mix carefully to avoid releasing the dissolved CO2.,1,\N,2026-12-07 23:58:09
+512,Evidence,Highball,Spicy,Medium,1,\N,"Combine ingredients except ginger ale with ice. Shake. Add some ginger ale and stir, double strain into glass, top with rest of ginger ale. Garnish with lemon.",1,\N,2026-12-07 23:58:09
+513,El Diablo,Highball,Spicy,Easy,1,Collins Glass,"In a Collins glass full of cracked ice, add the lime juice and shell, tequila and cassis. Stir. Top with ginger ale. Add a straw.",1,\N,2026-12-07 23:58:09
+514,Sailor's Sunset,Highball,Bitter,Medium,1,\N,"Shake first four ingredients with ice.Strain over ice into a Collins, top with ginger soda and garnish.",1,\N,2026-12-07 23:58:09
+515,Chilcano de Pisco,Highball,Spicy,Easy,1,\N,Build in Collins over ice.,1,\N,2026-12-07 23:58:09
+516,Florodora,Highball,Spicy,Easy,1,\N,"Shake gin, lime juice, and raspberry with ice, strain into a highball with fresh ice, top with ginger beer.",1,\N,2026-12-07 23:58:09
+517,Florodora (dead Rabbit Version),Highball,Spicy,Medium,1,\N,Shake everything except ginger ale and nutmeg. Pour the ginger ale into your shaker then strain. Tall glass with ice. Garnish.,1,\N,2026-12-07 23:58:09
+518,Rattlesnake Fizz,Creamy,Sweet,Hard,1,\N,"Stir sugar with lemon juice until dissolved. Add ingredients through egg white and dry shake. Add ice, shake again, and strain into a Fizz glass containing 2 oz ginger ale (Hansen's). Top off with a little more ginger ale if needed. Garnish with drops of Angostura Bitters and add a straw.",1,\N,2026-12-07 23:58:09
+519,Black Mamba,Highball,Sweet,Medium,1,Rocks Glass,Combine ingredients into shaker with crushed ice. Pour unstrained into double rocks glass. Garnish with lime wheel.,1,\N,2026-12-07 23:58:09
+520,Gin Atomic,Highball,Herbal,Medium,1,Collins Glass,Lighlly muddle the basil leaves. Add ingredients apart from tonic water and shake with ice. Strain into an ice-filled Collins glass and top up with tonic water. Granish with a lemon twist.,1,\N,2026-12-07 23:58:09
+521,Nuestra Casa,Highball,Bitter,Medium,1,\N,"Combine, stir over rocks, top with tonic, garnish.",1,\N,2026-12-07 23:58:09
+522,Bittered Beton,Highball,Bitter,Medium,1,\N,Build over cubed ice in a Copa de Balon and garnish with fresh lemon zest,1,\N,2026-12-07 23:58:09
+523,The Beast,Highball,Bitter,Medium,1,\N,"Stir over ice in glass, top up with tonic. Discard peel. Garnish with a thistle.",1,\N,2026-12-07 23:58:09
+524,The Graduate,Highball,Bitter,Easy,1,Rocks Glass,Fill a rocks glass with ice cubes and add the first three ingredients; stir to combine. Add the tonic water and lightly stir again; garnish with strip of lemon peel,1,\N,2026-12-07 23:58:09
+525,Doralto,Highball,Bitter,Medium,1,Highball Glass,"Glassware: highball glass.Shake lemon juice, sugar, bitters and tequila in a shaker with ice. Strain into a highball glass 2/3 filled with ice cubes. Add the tonic water and garnish with the slice of lime.",1,\N,2026-12-07 23:58:09
+526,Honey & Thistle,Highball,Bitter,Medium,1,\N,"Build in a highball, top with tonic water, garnish with twist, serve with straw.",1,\N,2026-12-07 23:58:09
+527,Pimm's Italiano (degroff),Highball,Bitter,Easy,1,\N,"Muddle cuke slice in Cynar in serving glass, add Pimm's, ice, and tonic, stir, and garnish.",1,\N,2026-12-07 23:58:09
+528,Parachute,Highball,Bitter,Medium,1,Collins Glass,"Short shake all but tonic and strain into Collins glass with cold tonic in it, fill with ice, garnish with grapefruit half wheel",1,\N,2026-12-07 23:58:09
+529,Herbsaint,Mocktail,Sweet,Easy,0,\N,"Stir together with plenty of ice, then strain into a very well chilled glass. Serve very cold.",1,\N,2026-12-07 23:58:09
+530,Herbsaint Frappé,Mocktail,Sweet,Easy,0,\N,"Stir together with plenty of ice, then strain into a very well chilled glass. Serve very cold.",1,\N,2026-12-07 23:58:09
+531,Jeez Louise,Highball,Bitter,Medium,1,Collins Glass,"Shake all ingredients except soda water and orange garnish with ice, strain into Collins glass with fresh ice, and top with soda water. Stir with straw and garnish with orange slice.",1,\N,2026-12-07 23:58:09
+532,Crab Malice Cocktail,Highball,Bitter,Medium,1,\N,"Shake, strain, rocks, top.",1,\N,2026-12-07 23:58:09
+533,Shady Lane,Highball,Sour,Hard,1,\N,"Muddle, shake, strain over cracked ice, top with soda, garnish with another shiso leaf and more blackberries.",1,\N,2026-12-07 23:58:09
+534,Dove & Daisy,Highball,Bitter,Medium,1,Collins Glass,Shake with ice and strain into a salt-rimmed Collins glass filled with ice. Top with ~2 oz soda water and garnish with a 3-inch swath of grapefruit peel.,1,\N,2026-12-07 23:58:09
+535,Ce Acatl,Sour,Sweet,Medium,1,\N,"Shake on ice, strain, lime garnish",1,\N,2026-12-07 23:58:09
+536,The Haunted Hacienda,Spirit-forward,Bitter,Medium,1,\N,"Stir, strain, up.",1,\N,2026-12-07 23:58:09
+537,Pink Lady,Creamy,Herbal,Easy,1,Cocktail Glass,Shake ingredients very well with ice and strain into cocktail glass. Garnish with a cherry.,1,\N,2026-12-07 23:58:09
+538,Cuban Sunset,Highball,Sweet,Hard,1,\N,"Fill highball (tall) glass with ice. Mix lime soda, lemonade, guava nectar, and grenadine syrup together to form a mixture. Pour rum into glasses over ice, then evenly layer the guava mixture over the rum. Mix as desired. Garnish with a half-slice of lemon.[1]",1,\N,2026-12-07 23:58:09
+539,Tamagozake,Creamy,Creamy,Easy,1,\N,Whisk the raw egg yolk and honey/sugar into 3/4 cup hot sake (hot enough to lightly cook the egg – 1:30 in the microwave).,1,\N,2026-12-07 23:58:09
+540,Vampiro,Sour,Fruity,Hard,1,\N,Pour ingredients into glass rimmed with salt. Stir.,1,\N,2026-12-07 23:58:09
+541,The Smartest Man Alive,Sour,Sour,Easy,1,Coupe,"Shake, strain, coupe.",1,\N,2026-12-07 23:58:09
+542,Yellow Bell,Sour,Sweet,Hard,1,Coupe,"Muddle 1 slice of bell pepper with honey syrup (save 1 slice for garnish), add remaining ingredients and shake. Double strain into a coupe with garnish with other slice of bell pepper.",1,\N,2026-12-07 23:58:09
+543,Sprezzatura Royale,Sour,Bitter,Medium,1,Flute,"Shake, strain into flute over sparkling wine.",1,\N,2026-12-07 23:58:09
+544,Quiet American,Sour,Sweet,Hard,1,\N,Shake/strain/up/twist.,1,\N,2026-12-07 23:58:09
+545,B-52,Creamy,Creamy,Medium,1,Shot Glass,Layer ingredients into a shot glass. Serve with a stirrer.,1,\N,2026-12-07 23:58:09
+546,The Everest,Creamy,Creamy,Easy,1,\N,"Shake, strain, up, garnish with a pinch of curry powder.",1,\N,2026-12-07 23:58:09
+547,Amaro di Cocco,Creamy,Bitter,Hard,1,Wine Glass,"Shake, strain into a white wine glass, cover with crushed ice, float rum, serve with straws.",1,\N,2026-12-07 23:58:09
+548,Jump In the Line,Creamy,Bitter,Hard,1,Collins Glass,"Muddle orange and strawberry then add everything else. Shake with ice then strain into a Collins glass and fill with crushed ice. Garnish with pineapple leaves, orange half wheel, and mint.",1,\N,2026-12-07 23:58:09
+549,Backseat Bingo,Creamy,Sweet,Hard,1,Tiki Mug,Quick shake. Dump everythinginto sharing-size Tiki mug. Top with pebble ice.,1,\N,2026-12-07 23:58:09
+550,Death Proof,Creamy,Herbal,Hard,1,\N,"Muddle cucumber, shake remaining ingredients, double strain, garnish with a cilantro sprig.",1,\N,2026-12-07 23:58:09
+551,Dover To Calais,Creamy,Sweet,Hard,1,\N,"Dry shake, add ice and shake hard for 30 seconds. Garnish with dashes of Peychaud's",1,\N,2026-12-07 23:58:09
+552,Safe Kicker,Creamy,Fruity,Hard,1,\N,"Dry shake, shake, double strain into an old fashioned, garnish with three cherries and a Cara Cara orange twist on a pick.",1,\N,2026-12-07 23:58:09
+553,Fetal Position,Creamy,Sweet,Hard,1,\N,"Shake, strain, up, float bitters, sink cherries.",1,\N,2026-12-07 23:58:09
+554,Bloodhound,Spirit-forward,Bitter,Medium,1,\N,"Muddle berries, reserving a few slices for garnish. Shake all ingredients vigorously with ice, strain into a chilled glass, and garnish with strawberry.",1,\N,2026-12-07 23:58:09
+555,The Naughty Sundress,Spirit-forward,Herbal,Medium,1,\N,"Stir, strain, up, twist.",1,\N,2026-12-07 23:58:09
+556,Dusty Trails,Highball,Sweet,Hard,1,\N,"Halve strawberries and muddle in syrup and honey. Add whiskey, juice, and bitters with ice and shake. Double strain on rocks, top with soda and garnish.",1,\N,2026-12-07 23:58:09
+557,Le Jardin de Mémé,Creamy,Sweet,Hard,1,Coupe,"Dry shake, shake with ice, double strain in a coupe, garnish with one basil leaf",1,\N,2026-12-07 23:58:09
+558,Bajito,Spirit-forward,Herbal,Medium,1,Rocks Glass,"Muddle leaves with lime and sugar, add rum, shake, strain into ice-filled rocks glass.",1,\N,2026-12-07 23:58:09
+559,Basil Lime Daiquiri,Sour,Herbal,Medium,1,Cocktail Glass,"Simmer water & basil until reduced to 2 1/2 tbsp. Strain, stir in sugar & 1 tsp fresh lime juice. Shake syrup with rum and 1/2 oz more lime, strain, straight up, cocktail glass, garnish.",1,\N,2026-12-07 23:58:09
+560,Green Beast,Sour,Herbal,Medium,1,Collins Glass,Build in an iced Collins glass. Stir and garnish with cucumber slices.,1,\N,2026-12-07 23:58:09
+561,The Osborn,Highball,Spicy,Hard,1,Rocks Glass,"Muddle two 1x1"" chunks of pineapple and 1-3 slices of jalapeno pepper in shaker. Add gin, lime, and simple and shake.Double strain into a rocks glass, top with ginger beer, and garnish with cucumber slice.",1,\N,2026-12-07 23:58:09
+562,Andalusian Aperitif,Spirit-forward,Sweet,Medium,1,Cocktail Glass,Muddle 3 slices cucumber in honey syrup. Pour sherry and add salt. Add ice and shake. Double strain into a small cocktail glass or wine glass. Garnish with 1 slice of cucumber.,1,\N,2026-12-07 23:58:09
+563,Fifth Stage,Sour,Herbal,Medium,1,\N,"Shake with 2 of the cucumber slices, double-strain, rocks, DOF. Garnish with 3rd slice.",1,\N,2026-12-07 23:58:09
+564,French Maid,Highball,Spicy,Hard,1,\N,"Muddle cukes and mint in simple, then combine all, shake, and strain. Garnish with a mint sprig through a cucumber wheel.",1,\N,2026-12-07 23:58:09
+565,Archangel,Spirit-forward,Herbal,Easy,1,\N,"Muddle cucumber, gin, and Aperol in mixing glass. Stir and strain. Lemon twist garnish.",1,\N,2026-12-07 23:58:09
+566,La Guêpe Verte,Sour,Sour,Medium,1,\N,"Muddle lightly cucumber and coriander leaves. Assemble and shake, double strain and serve on ice with a cucumber slice for garnish",1,\N,2026-12-07 23:58:09
+567,Dill or No Dill,Sour,Herbal,Medium,1,Coupe,"Shake all with ice, double strain into chilled coupe. Clip additional sprig of dill to glass as garnish.",1,\N,2026-12-07 23:58:09
+568,Pendennis Cocktail,Sour,Herbal,Easy,1,Cocktail Glass,"Shake, strain, straight up, cocktail glass",1,\N,2026-12-07 23:58:09
+569,The Urban Prairie,Sour,Sweet,Hard,1,Collins Glass,"Combine all ingredients except the beer in a cocktail shaker with ice, shake and double strain into a Collins glass. Float beer on top.",1,\N,2026-12-07 23:58:09
+570,Everyman Afterall,Sour,Fruity,Hard,1,Coupe,"Shake, strain, coupe, garnish with green cardamom-dusted lime wheel.",1,\N,2026-12-07 23:58:09
+571,Lincoln's Peach,Sour,Sweet,Hard,1,\N,"Chop half the peach into cubes for muddling and slice the other half for garnish. Muddle the peach in maple and vanilla, add other liquids and shake with five cubes, dump, top with more ice, garnish with peach slices, serve with straw.",1,\N,2026-12-07 23:58:09
+572,After All,Sour,Sour,Easy,1,\N,"Shake with ice, strain into glass.",1,\N,2026-12-07 23:58:09

@@ -1,0 +1,542 @@
+alias,ingredient_id
+cognac,118
+crème de cacao,130
+cream,127
+bitter campari,80
+sweet red vermouth,400
+soda water,380
+orange slice,297
+lemon zest,248
+gin,180
+apricot brandy,35
+calvados,79
+maraschino luxardo,271
+lemon juice,244
+crème de violette,135
+maraschino cherry,270
+dry gin,180
+honey syrup,219
+orange juice,294
+lemon,241
+orange zest,296
+prosecco,351
+white peach puree,319
+white rum,429
+triple sec,412
+vodka,421
+coffee liqueur,117
+tomato juice,409
+worcestershire sauce,432
+tabasco,402
+celery,89
+lemon wedge,251
+bourbon,72
+sugar syrup,378
+crème de mûre,134
+lemon slice,251
+blackberries,61
+brandy,75
+curacao,412
+simple syrup,378
+aromatic bitters,24
+cachaça,78
+lime cut into wedges,257
+white cane sugar,393
+cuban aguardiente,138
+lime juice,260
+honey,218
+water,423
+lime wedge,262
+dry vermouth,158
+old tom gin,285
+orange bitters,290
+champagne,94
+angostura bitters,24
+grand marnier,193
+sugar cube,395
+green chartreuse,203
+pineapple juice,335
+falernum,171
+mint leaves,280
+nutmeg,284
+raspberry syrup,356
+egg white,163
+raspberries,354
+cointreau,412
+lillet blanc,256
+absinthe,1
+vodka citron,107
+cranberry juice,125
+lemon twist,248
+cola,120
+white cuban ron,429
+superfine sugar,393
+goslings rum,147
+ginger beer,183
+gold jamaican rum,147
+cuban rum,429
+passion fruit syrup,312
+passion fruit,308
+green olives,286
+kahlúa,117
+strong espresso,170
+coffee beans,116
+fernet branca,172
+amaretto,12
+raspberry liqueur,355
+orange wedge,298
+italian basil leaves,46
+tequila,406
+lime slice,262
+crème de menthe,133
+mint leave,280
+london dry gin,180
+fernet,172
+rum,429
+grapefruit juice,197
+lime,257
+ginger ale,182
+rind of one lemon spiral,248
+ron profundo havana club,6
+licor amaretto,12
+licor frangelico,176
+passion fruit puree,311
+gengibre slice,181
+dehydrated pineapple slice,148
+espadin mezcal,169
+jamaica overproof white rum,230
+irish whiskey,224
+hot coffee,115
+sugar,393
+blackstrap rum,63
+campari,80
+demerara sugar syrup,150
+pineapple wedge,341
+dry white wine,159
+crème de cassis,131
+amber jamaican rum,147
+martinique molasses rhum,273
+orange curacao,412
+orgeat syrup,300
+pineapple spear,339
+lime peel,261
+rye whiskey,368
+cocktail cherry,270
+salt rim,372
+grenadine syrup,205
+orange twist,296
+bourbon whiskey,72
+mint sprigs,280
+powdered sugar,393
+peach brandy,316
+honey mix,219
+pineapple chunks,333
+pineapple slice,338
+smirnoff vodka,421
+mezcal,278
+yellow chartreuse,433
+aperol,25
+red wine,359
+cherry,270
+aged rum,6
+brut champagne,94
+salt,372
+pink grapefruit soda,344
+amaro nonino,19
+blended scotch whisky,66
+lagavulin 16y,238
+ginger,181
+candied ginger slices,81
+coconut cream,111
+pisco,345
+cloves,109
+jamaican rum,147
+sugar cane juice,394
+vanilla vodka,419
+passion fruit liqueur,310
+vanilla sugar,417
+champagne to serve on the side,94
+passion fruit cup,309
+red tawny port wine,350
+egg yolk,164
+sweet vermouth cinzano rosso,400
+cynar,143
+angostura,24
+orange flower water,293
+vanilla extract,415
+sweet vermouth,400
+cherry brandy luxardo,96
+sparkling wine,94
+scotch whisky,373
+drambuie,155
+peychaud's bitters,329
+peach schnapps,320
+amontillado sherry,21
+palo cortado,304
+orange wheel,297
+lemon wheel,251
+cherry sangue morlacco,99
+dom bénédictine,52
+pineapple,332
+vodka vanilla,419
+elderflower cordial,166
+monin honey syrup,219
+slices red chili pepper,357
+white crème de menthe,426
+mint spring,280
+rhum martinique agricole,364
+blended aged rum,6
+allspice saint elizabeth,11
+cherries,270
+rectangular chunk of pineapple,333
+agave nectar,5
+white smooth grappa,201
+chamomile cordial,93
+white grapes,194
+bénédictine,52
+jamaican dark rum,147
+gold puerto rican rum,6
+demerara rum,149
+donn's mix,154
+pernod,1
+agave syrup,5
+grenadine,205
+sparkling water,380
+peach nectar,318
+basil leaves,46
+tonic water,410
+iced tea,222
+lemonade,252
+black pepper,60
+cucumber slice,140
+heavy cream,127
+creme de banane,129
+orange peel,296
+pilsner,330
+maraschino liqueur,271
+parfait d'amour liqueur,307
+cherry bitters,95
+aromatized wine,40
+rye,368
+bonal gentiane quina,71
+elderflower liqueur,167
+cassis,87
+suze,396
+blanco tequila,406
+blackberry,61
+loganberry liqueur,263
+india pale ale,223
+light rum,429
+bitters,24
+batavia arrack,49
+trinidad rum,411
+lime cordial,259
+curry leaf,142
+strawberry preserves,390
+rhum agricole,363
+overproof rum,302
+cane syrup,82
+herbal liqueur,213
+barbados rum,45
+demerara syrup,150
+cinnamon syrup,105
+manzanilla sherry,268
+strawberry,389
+martinique rum,274
+highland scotch,217
+aveze,42
+cocoa powder,110
+anejo rum,22
+chocolate bitters,100
+mint sprig,280
+apple brandy,27
+coffee,115
+cinnamon,103
+heavy whipping cream,211
+palo cortado sherry,305
+oloroso sherry,287
+kirschwasser,235
+bird's eye chile tincture,57
+jig puerto rican rum,232
+port,349
+rich demerara syrup,365
+apricot liqueur,36
+plum eau-de-vie,347
+nocino,283
+orange liqueur,412
+lemon peel,248
+averna,41
+ramazzotti,353
+hibiscus syrup,215
+blood orange juice,68
+bianco vermouth,56
+navy strength rum,282
+reposado tequila,360
+grapefruit bitters,195
+fine sugar,173
+peach liqueur,317
+mint,280
+scotch,373
+amaro,13
+vanilla syrup,418
+grapefruit peel,199
+amaro montenegro,17
+germain-robin liqueur de poete,179
+gran classico,192
+genever,178
+dimmi,152
+pedro ximenez sherry,328
+brandied cherry,74
+grade b maple syrup,191
+guatemalan rum,206
+zucca,436
+walnut liqueur,422
+celery bitters,90
+hellfire habanero shrub,212
+club soda,380
+grapefruit cordial,196
+seltzer water,380
+grapefruit slice,200
+orchid,299
+basil sprig,48
+creme de framboise,132
+pink grapefruit juice,343
+sloe gin,379
+swedish punsch,398
+ginger slice,187
+islay scotch,225
+japanese whisky,231
+makrut lime leaf,265
+amaro meletti,16
+amaro dell'erborista,15
+amaro sibilla,20
+ciociaro,106
+orange cream citrate,292
+blueberry preserves,70
+allspice dram,10
+mint leaf,280
+cognac vsop,119
+sherry,375
+cherry liqueur,98
+select aperol campari cynar,374
+cappelletti aperitivo,84
+watermelon juice,424
+lemon leaf,245
+damiana liqueur,145
+bison grass vodka,58
+galliano,177
+branca menta,73
+hot chocolate,220
+orange cordial,291
+berry,55
+stout,388
+applejack,34
+pineapple rum,337
+pineapple leaf,336
+apple schnapps calvados,31
+sake,371
+spiced rum,386
+ginger liqueur,186
+lemon bitters,243
+kummel,237
+tea,404
+chambord,92
+cava,88
+orgeat,300
+milk,279
+orange,289
+cyprus brandy,144
+lemon squash,250
+carbonated water,380
+white grapefruit juice,427
+marmalade,272
+ale,9
+dry sherry,157
+apple vodka,33
+apple juice,29
+lemon-lime soda,247
+ginger syrup,188
+witbeer,431
+drinking vinegar,156
+yuzu sake,434
+shiso leaf,376
+thyme sprig,408
+basil,46
+pastis,313
+rich simple syrup,378
+basil eau de vie,47
+dominican rum,153
+apple cider,28
+rosemary sprig,367
+armagnac,39
+plum,346
+apple liqueur,30
+cranberry,123
+sage leaf,369
+anejo tequila,23
+mango puree,267
+thyme leaf,407
+strega,392
+raspberry,354
+cranberry syrup,126
+basil leaf,46
+peach slice,321
+zwack unicum plum,437
+cinnamon stick,104
+apple,26
+sweet sherry,399
+egg,162
+madeira,264
+jagermeister,228
+venezuelan rum,420
+candied ginger slice,81
+blended scotch,65
+aquavit,38
+pale ale,303
+mastika,276
+pamplemousse rose,306
+peanut milk,322
+coconut syrup,113
+coconut liqueur,112
+cherry heering,97
+jack daniel's,226
+sour mix,383
+lemon-lime,246
+pear liqueur,325
+albarino,8
+hard cider,209
+ginger juice,185
+pear,323
+dark rum,147
+over proofed rum,301
+sweetened lime juice,401
+zirbenz stone pine liqueur,435
+lavender syrup,240
+suze agrumes,397
+pear eau de vie,324
+pear wedge,327
+pineapple syrup,340
+ginger-honey syrup,184
+pineau des charentes,342
+cantaloupe cube,83
+rosato vermouth,366
+rhubarb shrub,362
+strawberry puree,391
+rhubarb bitters,361
+crema de mezcal,128
+creme yvette,136
+maple syrup,269
+coconut water,114
+celery stalk,89
+bergamot liqueur,53
+turmeric syrup,413
+bitter lemon soda,59
+blue curacao,69
+half-and-half,208
+vanilla ice cream,416
+baked apple bitters,44
+apple slice,32
+cider,101
+crispin cider,137
+licor 43,253
+agua fresca,7
+lemon balm sprig,242
+jalapeno slice,229
+maurin quina,277
+puerto rican rum,352
+muscadet wine,281
+citrus vodka,107
+kiwi wedge,236
+green tea,204
+eau de vie of douglas fir,161
+tabasco sauce,403
+celery salt,91
+kina lillet,234
+light creme de cacao,254
+sugar cubes,395
+dark creme de cacao,146
+cream of coconut,111
+malibu,266
+silver,377
+whiskey,425
+jack daniel's tennessee whiskey,227
+coca-cola,120
+lillet,255
+dubonnet,160
+hpnotiq,221
+amaro abano,14
+amaro nardini,18
+red vermouth,400
+st lucian rum,387
+acid phosphate,3
+brown sugar coffee syrup,77
+marzen beer,275
+blood orange bitters,67
+peach bitters,315
+beer,51
+high-proof liquor,216
+cranberry bitters,124
+espresso,170
+spanish brandy,384
+elderflower,165
+seltzer,380
+lemon sorbet,249
+pear puree,326
+corn milk,122
+soft drink,381
+sparkling sake,385
+plum wine,348
+hazelnut orgeat,210
+orange marmalade,295
+white wine,430
+glass of beer,189
+black rum,147
+gold rum,190
+bermuda falernum,54
+sage sprig,370
+umeshu,414
+pineapple gum syrup,334
+blended rum,64
+absinthe bitters,2
+key lime,233
+framboise,175
+activated charcoal,4
+becherovka,50
+cardamaro,86
+pimm's no 1 cup,331
+white port,428
+herbsaint,214
+blackberry syrup,62
+lime bitters,258
+carbonated lime soda,85
+guava nectar,207
+clear honey,108
+onion finely slice,288
+red hot chili pepper slice,358
+green bell pepper slice,202
+lambrusco,239
+grapefruit liqueur,198
+baileys irish cream,43
+curry,141
+cilantro leaf,102
+tennessee whiskey,405
+apricot preserves,37
+sorel liqueur,382
+brown sugar,76
+fino sherry,174
+coriander leaf,121
+elderflower syrup,168
+cucumber juice,139
+dill sprig,151
+peach puree,319
+peach,314
+candied ginger,81
+cherry brandy,96
+clove,109
+frangelico,176
+grape,194
+grappa,201
+olive,286
+pineapple chunk,333
+port wine,350
+red chili pepper,357

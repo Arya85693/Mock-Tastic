@@ -1,0 +1,1207 @@
+ingredient_name,rank,score,barcode,product_name,brands,quantity,kcal_100g,sugars_100g,countries
+1 4 Oz Jack Daniel's,1,10.5,4560409940883956976725,"LongHorn Steakhouse, Jack Daniels, 1.25 Oz",LongHorn Steakhouse,1.25 fl oz,0,0,en:united-states
+1 4 Oz Jack Daniel's,2,10.5,426425740517435484426310123,"LongHorn Steakhouse, Jack Daniels, 2 Oz",LongHorn Steakhouse,2 fl oz,0,0,en:united-states
+1 4 Oz Jack Daniel's,3,10.5,4318704728134357,"LongHorn Steakhouse, Jack Daniels, 1.25 Oz",LongHorn Steakhouse,1.25 fl oz,0,0,en:united-states
+1 4 Oz Jack Daniel's,4,10.5,662433304182587105447,"LongHorn Steakhouse, Jack Daniels, 2 Oz",LongHorn Steakhouse,2 fl oz,0,0,en:united-states
+7 Up,1,9.0,6111032004455,Dan up,Danone,170 g,46.4706,6.2353,en:morocco
+7 Up,2,9.0,8901764042911,Thums up,Thums Up,250 ml,39,9.5,en:india
+7 Up,3,9.0,6111032008705,Dan up,Danone,130 g,83.0769230769231,12,en:morocco
+7 Up,4,9.0,3948764042911,thums up,thumsup,250ml,39,9.5,en:india
+7 Up,5,9.0,6291003206139,Team up,Tiffany,24 g,500,54.1666666666667,en:morocco
+Albarino,1,8.0,8437008356020,Albarino,Paco & lola,,,,en:united-kingdom
+Albarino,2,5.0,8420612200001,Albarino Salneval 2016,salneval,750 ml,,,"en:spain,en:switzerland"
+Albarino,3,4.0,8429345003088,ALBARINO PAZO de San MAURO ,,750 g,,,en:switzerland
+Albarino,4,0.0,8437003519345,Vino do rias baixas xovial blanco albariño,Xovial,,0,0,"en:france,en:spain"
+Albarino,5,-4.0,8436024580013,Albariño,Mar de Frades,75 cl,,,"en:france,en:spain"
+Apple,1,12.0,5060482840179,Apple & raisin oat bars,Deliciously ella,150g,426,29,"en:france,en:ireland,en:united-kingdom"
+Apple,2,9.0,3175681270749,"Gerblé - No Sugar Added Apple Blackcurrant Cake Filling, 180g (6.4oz)",Gerblé,180 g,371,3.7,en:france
+Apple,3,4.0,5449000036964,Poms,Coca-Cola,"1,5 l",41,9.62,"en:france,en:morocco"
+Apple,4,3.5,3021769505626,Pom'Potes (Pomme/Poire),Pom'Potes,90g,57.7777777777778,10,en:france
+Apple,5,3.0,3254691592086,Jus de pomme,Pressade,1.5 l,39,8.9,en:france
+Apple Cider,1,15.5,0074305001161,Apple Cider Vinegar,Bragg,16 FL OZ (473 ml),0,0,"en:france,en:india,en:nigeria,en:united-states,en:world"
+Apple Cider,2,14.5,0196633965233,Apple cider vinegar,Kirkland Signature,,0,,en:united-states
+Apple Cider,3,14.0,0074305001321,12000436 Bragg Organic Apple Cider Vinegar,Bragg,32 Fl oz,0,,"en:france,en:united-states,en:world"
+Apple Cider,4,13.5,8032754439227,Apple cider vinegar,De Nigris,500ml,16,0.1,"en:germany,en:morocco,en:romania"
+Apple Cider,5,13.5,5012845032660,Apple Cider Vinegar,Aspall,500 mL,18,0.5,"en:france,en:united-kingdom"
+Apple Juice,1,17.0,20569105,Apple Juice,"Solevita, Naturis, Vitafit",1 l,45.3333333333333,9.86666666666667,"en:belgium,en:czech-republic,en:france,en:malta,en:poland"
+Apple Juice,2,13.5,5449000227409,100% Apple Juice,Appletiser,250 ml,46,10.2,en:united-kingdom
+Apple Juice,3,8.5,5034033000220,APPLE + ELDERFLOWER,VIT-HIT,500 ml,7,1.3,"en:belgium,en:france,en:ireland,en:luxembourg,en:mauritius,en:united-kingdom"
+Apple Juice,4,6.5,5010102245143,Double Strength Apple And Blackcurrent,Robinsons,,2,0,en:united-kingdom
+Apple Juice,5,5.5,5010102115491,Double Concentrate Apple & Blackcurrant Squash No Added Sugar,Robinsons,1.75L,18,2.4000000953674,"en:france,en:united-kingdom"
+Averna,1,13.5,8000400203782,Amaro Averna,"Averna, Mario Sicilano, Salvatore Averna",700ml,248,23,"en:germany,en:switzerland"
+Averna,2,9.0,8000400203799,Averna,,0.7l,,,en:germany
+Averna,3,8.0,8000400001111,Averna,,,,,en:italy
+Averna,4,5.0,8000400001210,Averna Amaro Siciliano,Averna,700ml,,,"en:germany,en:italy"
+Averna,5,4.5,8000400204468,Averna Cream,,,,,en:italy
+Aveze,1,9.0,3394210003430,AVEZE,Avèze,100cl,,,en:france
+Aveze,2,8.0,3394210005007,AVEZE,Avèze,,,,en:france
+Aveze,3,-4.5,3147699110454,Gentiane liqueur,Avèze,100cl,,,en:france
+Aveze,4,-5.0,3394210005038,Base pour spritz,Avèze,1 L,,,en:france
+Aveze,5,-5.5,3701373108528,l\'EFFéE Blé,BRASSERIE ARTISANALE D\'AVEZE,,,,en:france
+Basil,1,13.0,8001060375109,Classic BASIL PESTO,Saclà,190 gr,380,4.8,"en:australia,en:france,en:ireland,en:united-kingdom"
+Basil,2,13.0,3564707116459,Sauce tomate basilic,"Bio Village, Marque Repère",350 g,71,6,en:france
+Basil,3,13.0,5056053305727,Tomato & Basil,NEW COVENT GARDEN SOUP CO,560 g,36.0714285714286,3.67857142857143,en:united-kingdom
+Basil,4,12.5,8005110517006,Mutti Pastasaus met basilicum,Mutti,400g,56,4.5,"en:belgium,en:france,en:germany,en:netherlands,en:united-kingdom"
+Basil,5,12.5,4056489559795,Green Pesto with Basil,Baresa,190g,462,2.2,en:united-kingdom
+Becherovka,1,17.0,8594405101049,Becherovka,Karlovarská,0.7l,248,,"en:czech-republic,en:germany"
+Becherovka,2,13.5,0099990001567,Ликёр Becherovka,,100g,26.24,,en:russia
+Becherovka,3,9.0,8594405101537,Becherovka,Jan Becher,500ml,,,"en:czech-republic,en:germany"
+Becherovka,4,9.0,85917712,Becherovka,Becherovka,50ml,,,"en:czech-republic,en:germany"
+Becherovka,5,8.0,8594405103159,Becherovka,,,,,en:germany
+Berry,1,15.5,20000691,Raspberry conserve,Maribel,450g,239,57.1,"en:bulgaria,en:france,en:germany,en:united-states"
+Berry,2,13.5,3045320094008,Strawberry Conserve,Bonne Maman,370 g,241,59,"en:france,en:ireland,en:switzerland,en:united-kingdom"
+Berry,3,13.5,3045320094084,Raspberry Conserve,Bonne Maman,370 g e,239,57,"en:france,en:united-kingdom"
+Berry,4,13.5,1103086260005,Lingonberry jam,,400g,173,39,"en:belgium,en:croatia,en:france,en:germany,en:italy,en:poland,en:portugal,en:spa"
+Berry,5,13.0,5060088705148,Berry Delight Bars,Nakd,"140 g, 4 barres",388,47.4,"en:belgium,en:france,en:netherlands"
+Bitter Lemon Soda,1,10.67,5942321000343,Schweppes bitter lemon,Schweppes,1.5 l,37,8.9,en:romania
+Bitter Lemon Soda,2,10.67,5449000220950,Schweppes Bitter Lemon,Schweppes,330ml,33,7.8,en:greece
+Bitter Lemon Soda,3,10.67,7617500199177,Bitter Lemon,Schweppes,50cl,18,4.2,en:switzerland
+Bitter Lemon Soda,4,10.67,5449000044839,Bitter Lemon 1.L,Schweppes,1 L,32,7.6,en:united-kingdom
+Bitter Lemon Soda,5,10.67,4388810057718,Bitter Lemon,ja!,"1,5 l",38,9.1,en:germany
+Black Pepper,1,17.0,3175460000062,Black pepper,"Boursin, Boursin atartiner/core cheese",150 g,404,2.5,"en:belgium,en:france,en:germany,en:luxembourg,en:switzerland"
+Black Pepper,2,13.0,5050974503736,Cracked Black Pepper Crispbread,RYVITA,200 g,350,2.5,"en:france,en:united-kingdom"
+Black Pepper,3,13.0,20891336,Scottish black pepper oatcakes,Lidl,250 g,360,0.75,en:france
+Black Pepper,4,12.0,20472306,Black Pepper & Sea Salt Crackers,Rivercote,185 g,505,2.2,en:spain
+Black Pepper,5,11.5,5000168137605,Jacobs Savours Salt And Black Pepper Bakes,Jacobs,200 g,475.409836065574,1.63934426229508,"en:france,en:united-kingdom"
+Blackberry,1,14.5,0819215021409,Blackberry Lemonade Sparkling Water,Waterloo,12 FL OZ (355 ml),0,0,"en:united-states,en:world"
+Blackberry,2,14.0,0051500040416,Seedless Blackberry Jam,Smucker's,,58.8235294117647,0,"en:morocco,en:united-states"
+Blackberry,3,13.0,5411188119586,2x BLACKBERRY RASPBERRY-CRANBERRY,alpro,500 g,75,9.4,"en:belgium,en:france,en:germany,en:portugal,en:switzerland,en:united-kingdom"
+Blackberry,4,13.0,3608580062790,Raspberry & blackberry,Bonne Maman,450g,101,13.5,en:united-kingdom
+Blackberry,5,12.5,42400905,Somersby Cider - Blackberry,Somersby,"0,33 L",65,7.8,en:germany
+Blackberry Syrup,1,19.0,0041695335244,Blackberry Syrup,A.M. Braswell  Jr. Food Co. Inc.,60 ml,622.266666666667,97.2166666666667,en:united-states
+Blackberry Syrup,2,18.0,0738337056345,Blackberry syrup,Monin,,333.333333333333,76.6666666666667,en:united-states
+Blackberry Syrup,3,18.0,0733426026209,Blackberry syrup,Adriatic Sun,,367,83.33,en:united-states
+Blackberry Syrup,4,13.5,0746143002074,"Blackberry patch, blueberry syrup, blueberry",Blackberry Patch Inc.,,367,53.33,"en:france,en:united-states"
+Blackberry Syrup,5,13.0,0738337882777,"Monin, Gourmet Syrup, Blackberry Sangria Mix",Georges Monin S.A.,,333,76.67,en:united-states
+Blood Orange Juice,1,16.0,4304493268609,blood orange juice,Solevita,,45,9.8,en:croatia
+Blood Orange Juice,2,11.67,0041508152525,Ciao! Blood Orange Sparkling Water,San Pellegrino,11.15 fl oz,3.03030303030303,0.303030303030303,en:united-states
+Blood Orange Juice,3,11.67,0041508992688,Sanpellegrino Aranciata Rossa Blood Orange,San Pellegrino,330ml,20,4.27272727272727,en:united-states
+Blood Orange Juice,4,10.67,5060884851407,Blood orange,Trip,250 ml,10,1.7,en:united-kingdom
+Blood Orange Juice,5,8.17,5038862004558,"Blood orange, pomegranate, orange and lime",innocent,,44,9.2,"en:belgium,en:united-kingdom"
+Blueberry Preserves,1,15.5,0088702015669,Wild Blueberry Preserves,Bonne Maman,13oz (370g),250,65,"en:united-states,en:world"
+Blueberry Preserves,2,10.5,0084380957246,Blueberry Fruit Spread,"Charles Jacquin Et Cie Inc., St. Dalfour",284 g,200,48,"en:france,en:new-zealand,en:spain,en:united-states,en:world"
+Blueberry Preserves,3,10.0,0711381000083,Wild Maine Blueberry Jam,Stonewall Kitchen,12.5 oz.,210.526315789474,5.26315789473684,"en:united-states,en:world"
+Blueberry Preserves,4,9.5,0711381326329,Organic Wild Maine Blueberry Jam,Stonewall Kitchen,850 g,200,45,en:united-states
+Blueberry Preserves,5,9.0,0088702016413,Blueberry Jam,Bonne Maman,250ml,333.333333333333,86.6666666666667,"en:canada,en:france,en:world"
+Bottle,1,13.5,5000159565776,Celebrations Bottle,Mars,296g,495,55,"en:france,en:netherlands"
+Bottle,2,12.5,4335619113381,food in a bottle,Tasty,500ml,100,4.6,"en:france,en:portugal,en:spain,en:switzerland,en:united-kingdom"
+Bottle,3,12.0,4056489920014,Food in a bottle banana,"Milbona, Lidl, Tasty",500 g,500,23.5,"en:czech-republic,en:france,en:greece,en:portugal,en:slovenia,en:spain,en:united"
+Bottle,4,11.5,4056489920007,Tasty Chocolate Food in A Bottle,Tasty,500 ml,100,4.3,"en:belgium,en:france,en:germany,en:portugal,en:spain"
+Bottle,5,11.5,4056489920021,Food in a Bottle Berry Island,Tasty,500 ml,100,4.6,"en:belgium,en:france,en:greece,en:portugal,en:united-kingdom"
+Branca Menta,1,9.0,8004400002086,Branca Menta,Fratelli Branca,0.7l,,,"en:germany,en:italy"
+Branca Menta,2,9.0,8004400023951,Branca Menta,Fratelli Branca,700 ml,,,"en:italy,en:switzerland"
+Branca Menta,3,9.0,8004400023586,Branca Menta,Fratelli Branca,0.7 L,,,en:italy
+Branca Menta,4,8.0,8004400023807,Branca Menta,Fratelli Branca,,,,"en:france,en:italy"
+Branca Menta,5,5.5,8004400023579,Fernet branca menta,Fratelli Branca,1 L,,,en:italy
+Brown Sugar Coffee Syrup,1,16.0,9420055078983,Brown Sugar Coffee Syrup,Quarterpast,,353.728489483748,84,en:new-zealand
+Brown Sugar Coffee Syrup,2,16.0,6278432585455,Brown Sugar Coffee Syrup,Gourmet Inspirations,,333.333333333333,86.6666666666667,en:canada
+Brown Sugar Coffee Syrup,3,12.0,0055848501158,"Brown Sugar Cinnamon, Sugar-Free Coffee Syrup",Matteos,,0,,en:canada
+C Basil,1,13.5,8001060375109,Classic BASIL PESTO,Saclà,190 gr,380,4.8,"en:australia,en:france,en:ireland,en:united-kingdom"
+C Basil,2,13.5,3564707116459,Sauce tomate basilic,"Bio Village, Marque Repère",350 g,71,6,en:france
+C Basil,3,13.5,5056053305727,Tomato & Basil,NEW COVENT GARDEN SOUP CO,560 g,36.0714285714286,3.67857142857143,en:united-kingdom
+C Basil,4,13.0,8005110517006,Mutti Pastasaus met basilicum,Mutti,400g,56,4.5,"en:belgium,en:france,en:germany,en:netherlands,en:united-kingdom"
+C Basil,5,13.0,4056489559795,Green Pesto with Basil,Baresa,190g,462,2.2,en:united-kingdom
+C Ice,1,16.0,6111243860376,Ice Passion,ice,1.5 L,38.4,9.5,"en:morocco,en:united-states"
+C Ice,2,14.0,3168930170549,Ice tea,Lipton,1250 ml,13,3,en:france
+C Ice,3,14.0,3168930170570,Ice tea,Lipton,1250 ml,1,0,en:france
+C Ice,4,13.5,3168930159896,Ice Tea Pêche,Lipton,330 ml,19,4.3,"en:france,en:reunion"
+C Ice,5,13.5,6111243860352,ice cola strong,ice,1.5 L,45.1,11.2,"en:france,en:morocco"
+C Lemon Sorbet,1,13.0,01765014,Lemon sorbet,Sainsbury's,,117,23.1,en:united-kingdom
+C Lemon Sorbet,2,9.0,3560071436957,Sorbet Citron,"Carrefour BIO, Carrefour",900 ml 585 g,106,24,"en:belgium,en:france,en:kenya"
+C Lemon Sorbet,3,9.0,3292590516062,Sorbet citron limoncello,Thiriet,500 ml,124,25,en:france
+C Lemon Sorbet,4,9.0,20943417,Lemon & Ginger,Vitasia,490 gr,191,26,"en:france,en:switzerland"
+C Lemon Sorbet,5,8.5,0073321000233,Lemon & Strawberry Real Italian Ice,"J&J Snack Foods Corp, Luigi's",,71.9424460431655,14.3884892086331,en:united-states
+C Pear,1,4.0,3021769505626,Pom'Potes (Pomme/Poire),Pom'Potes,90g,57.7777777777778,10,en:france
+C Pear,2,4.0,4335619073289,Pom'&Go,Vergers Gourmands,20 x 90 g,55,12,en:france
+C Pear,3,3.5,3560071269968,Compote pomme poire,"Carrefour BIO, Carrefour",580 g,59,10,en:france
+C Pear,4,3.5,3021760404294,Pomme poire vanille,"Materne, Pom'Potes",90 g,64,11,en:france
+C Pear,5,3.5,3021760403327,Pom'potes Pomme Poire,Materne,90 g,61,11,en:france
+C Simple Syrup,1,11.0,0096619679133,Maple Syrup,Kirkland Signature,1000ml,366.66667,80,"en:canada,en:france,en:mexico,en:united-states"
+C Simple Syrup,2,9.0,5407003034752,Bio agave syrup,SYRUP,10 ml,300,76,"en:belgium,en:france,en:germany,en:italy,en:morocco"
+C Simple Syrup,3,9.0,5011273014903,Canadian maple syrup,Buckwud,250 g,271,61,"en:france,en:united-kingdom"
+C Simple Syrup,4,9.0,4088600225425,Canadian Maple Syrup,Specially Selected,250 ml,348,82,"en:ireland,en:united-kingdom"
+C Simple Syrup,5,9.0,4056489787136,Dark Maple Syrup,Maribel,250 ml,355,82,"en:bulgaria,en:lithuania,en:united-kingdom"
+C Sugar,1,13.5,5411188124689,Oat No Sugars,Danone Belux nv,1l,44,0,"en:belgium,en:bulgaria,en:france,en:germany,en:greece,en:ireland,en:italy,en:net"
+C Sugar,2,13.5,5449000133328,Coca-Cola zero sugar,"COCA-COLA SERVICES SA/NV, Coke ZERO",1 L,0.3,0,"en:algeria,en:belarus,en:belgium,en:bulgaria,en:france,en:georgia,en:germany,en:"
+C Sugar,3,12.5,8410376009392,gullon fibre zero sugar free,GALLETAS GULLON S.A.,170 g,431,5,"en:bulgaria,en:chile,en:france,en:hungary,en:morocco,en:portugal,en:romania,en:s"
+C Sugar,4,6.0,6111180000392,سكر الفانيلين,Idéal,75g,392,89.4,"en:france,en:morocco,en:united-states"
+C Sugar,5,4.0,7311070032611,KRISPROLLS Complets,Krisprolls,425 g,400,1.1,"en:france,en:switzerland"
+C Water,1,13.5,8002270014901,S. Pellegrino Water,San Pellegrino,1 L,0,0,"en:belgium,en:france,en:italy,en:latvia,en:luxembourg,en:netherlands,en:switzerl"
+C Water,2,7.0,6111035003035,Oulmes natural carbonated water,Oulmès,1L,,,"en:france,en:morocco,en:united-states"
+C Water,3,6.0,6111252421568,اكوافينا,AQUAFINA,33cl,0,0,"en:france,en:morocco,en:united-states"
+C Water,4,6.0,42104964,Ciel,Ciel,33cl,0,0,"en:italy,en:morocco,en:united-states"
+C Water,5,6.0,6111035001635,Ain Atlas,Ain Atlas,1.5 L,0,0,"en:morocco,en:united-states"
+Candied Ginger Slices,1,15.5,00611329,Crystallized Candied Ginger Slices,"Trader Joe's, Trader Joes",8 oz,263.15789473684,60.526315789474,en:united-states
+Candied Ginger Slices,2,12.67,0790429231498,Crystallized Ginger Slices,Valued Naturals,6 oz,375,82.5,en:united-states
+Candied Ginger Slices,3,11.67,0064777813454,Crystallized Ginger Slices,Johnvince Foods,,350,75,en:united-states
+Candied Ginger Slices,4,11.67,0076606821646,Crystallized Ginger Slices,Asian Gourmet,,333,80,en:united-states
+Candied Ginger Slices,5,11.67,0688267147067,Crystallized Ginger Slices,Ahold,,325,75,en:united-states
+Cane Syrup,1,15.5,0734492870055,Cane sugar syrup,Tate & Lyle Sugars,16 oz,310,76.19,en:united-states
+Cane Syrup,2,15.0,0011600000048,The Original Cane Syrup,Whitfield Foods  Inc.,30 ml,1333.33333333333,333.333333333333,en:united-states
+Cane Syrup,3,13.5,8710625001307,Cane Sugar Syrup,De Kuyper,70cl,301,75.2,en:germany
+Cane Syrup,4,12.5,5010115900367,Caramel Cane Syrup,,,240,60,en:united-kingdom
+Cane Syrup,5,12.5,0011600000017,"Alaga, The Original Cane Flavor Syrup, Cane",Whitfield Foods  Inc.,,400,100,en:united-states
+Carbonated Lime Soda,1,10.17,5060108455237,LIME & YUZU SODA,Fever-Tree,250ml,16,4,en:united-kingdom
+Carbonated Lime Soda,2,9.67,5070002633549,Watermelon & Lime All-natural Soda,Living Things,330ml,14,1.7,"en:switzerland,en:united-kingdom"
+Carbonated Lime Soda,3,9.33,0012000130274,Tropical Lime,Mountain Dew Baja Blast,20 fl oz,47.37733,73,en:united-states
+Carbonated Lime Soda,4,7.83,0819215021232,Cherry Lime Sparkling Water,Waterloo,,0,,"en:united-states,en:world"
+Carbonated Lime Soda,5,7.67,5000112651898,Carbonated softdrink with lemon and lime taste - Sprite,The Coca-Cola Company,2 l,37,9,en:lithuania
+Cassis,1,12.5,3124480186584,Oasis Pomme Cassis Framboise,Oasis,33 cl,34,8,"en:belgium,en:france,en:morocco"
+Cassis,2,12.0,3608580023562,Confiture myrtille et cassis intenses,Bonne Maman,335 g,166,39,en:france
+Cassis,3,12.0,5010477357298,"Country crisp framboises, cassis, cramberries",Jordans,400 g,427,19.7,en:france
+Cassis,4,11.5,3229820782560,"Muesli Superfruits Raisins, cassis, cranberry, myrtille",Bjorg,375 g,358.571428571429,13,"en:belgium,en:france,en:martinique,en:mexico,en:morocco,en:reunion,en:spain,en:s"
+Cassis,5,11.5,3564706604346,Granola baies de goji cranberries cassis,"Marque Repère, Grainéa",350 g,440,13,en:france
+Celery,1,16.0,01131963,Celery,Sainsburys SO Organic,,10,1.3,en:united-kingdom
+Celery,2,16.0,03488805,Celery,Tesco,,8,0.9,en:united-kingdom
+Celery,3,13.0,0854208005080,Apple Celery Cucumber Kale Collards Lemon Juice,suja ORGANIC,12 fl oz,25.4237288135593,5.08474576271186,"en:united-states,en:world"
+Celery,4,9.5,00869041,APPLE CELERY AND WALNUT SALAD WITH A CREAMY MAYONNAISE DRESSING,Marks & Spencers,200 g,172,8,en:united-kingdom
+Celery,5,9.5,00485340,M&S -FOOD- Gastro Cotta Milk Celery gastropub INGR,Marks & Spencers,,141,0.8,en:united-kingdom
+Celery Salt,1,19.0,0078742369952,Celery Salt,Great Value,124 x 1.2g,0,,en:united-states
+Celery Salt,2,17.0,00221627,Celery Salt,Sainsbury's,78g,97,0.5,en:united-kingdom
+Celery Salt,3,16.0,5054269551785,Celery Salt,Tesco,,93,0.2,en:france
+Celery Salt,4,16.0,5000169626085,CELERY SALT,Waitrose,,31,0.5,en:united-kingdom
+Celery Salt,5,13.0,93716734,MasterFoods Celery Salt 57g,MasterFoods,57 g,140,0,en:australia
+Celery Stalk,1,19.0,0033383653211,Celery Stalk,Dole,85 g,22.1647058823529,0,en:united-states
+Celery Stalk,2,15.0,2000000125294,Celery Stalks,"Houston Food Bank, USDA",Varies,16.2,1.8,en:united-states
+Celery Stalk,3,14.5,0021130287642,Trimmed celery stalks,,,18,0.91,en:united-states
+Celery Stalk,4,14.5,0041497074488,Celery hearts stalks,,,18,0,en:united-states
+Celery Stalk,5,10.5,0899049002577,Organic Celery Sticks,Jmb Organic,2.5 lb,17.6470588235294,1.17647058823529,en:united-states
+Chamomile Cordial,1,14.0,0735424574843,St. Steve’s Chamomile Cordial,,,200,53.333333333333,en:united-states
+Cider,1,15.0,0074305001161,Apple Cider Vinegar,Bragg,16 FL OZ (473 ml),0,0,"en:france,en:india,en:nigeria,en:united-states,en:world"
+Cider,2,13.5,0074305001321,12000436 Bragg Organic Apple Cider Vinegar,Bragg,32 Fl oz,0,,"en:france,en:united-states,en:world"
+Cider,3,13.0,8032754439227,Apple cider vinegar,De Nigris,500ml,16,0.1,"en:germany,en:morocco,en:romania"
+Cider,4,12.0,5060042641406,Sea salt & cider vinegar,Tyrell’s,150 g e,467,2.2,"en:france,en:netherlands,en:united-kingdom"
+Cider,5,12.0,5060042640690,Sea Salt & Cider Vinegar,Tyrrell's,40 g,502,2.5,"en:france,en:netherlands,en:united-kingdom"
+Cinnamon Stick,1,16.0,0016291441149,Cinnamon Sticks,Morton & Bassett Spices,30 g,0,0,en:united-states
+Cinnamon Stick,2,15.0,0041322377081,Cinnamon French Toast Sticks,FarmRich,114 g,300,15.4545454545455,en:united-states
+Cinnamon Stick,3,15.0,0078742020938,Cinnamon French Toast Sticks,Great Value,16 oz,300,15.4545454545455,en:united-states
+Cinnamon Stick,4,13.5,0705599019487,French Toast Sticks - Cinnamon,Kodiak Cakes,,300,9.09090909090909,en:united-states
+Cinnamon Stick,5,12.5,5701182012809,Chai Latte Stick - Cinnamon,Fredsted,208g,53,8.5,en:france
+Cinnamon Syrup,1,12.5,3052911633393,Cinnamon Roll Syrup,Monin,,324,80.1,en:france
+Cinnamon Syrup,2,11.5,0859100001307,Vanilla Cinnamon Chickpea Beverage with Maple Syrup,YoFiit,946 mL,33.3333333333333,1.25,en:canada
+Cinnamon Syrup,3,10.0,0030000169001,Apple Cinnamon Rice Cakes,Quaker,"185 g (6,53 oz)",384.615384615385,23.0769230769231,en:united-states
+Cinnamon Syrup,4,10.0,0016000103719,Chex Cinnamon gluten free,General Mills,12oz,400,20,en:united-states
+Cinnamon Syrup,5,9.0,0851100003176,Junkless Cheyw Granola Bars Cinnamon Roll,"Junkless, Junkless Foods",6.6 oz (186 g),419.354838709677,19.3548387096774,en:united-states
+Clear Honey,1,17.0,5052909732600,Clear Honey,Tesco,340 g,326,81,"en:france,en:ireland,en:united-kingdom"
+Clear Honey,2,17.0,5057545952931,Clear Honey,Tesco,340 g,331,82.4,en:united-kingdom
+Clear Honey,3,17.0,4088600233307,Clear Honey,Aldi,340 g,306.666666666667,76.6666666666667,en:united-kingdom
+Clear Honey,4,17.0,00369626,Clear Honey,Sainsbury's,454g,329,80.8,en:united-kingdom
+Clear Honey,5,16.0,01292619,Clear Honey,Stamford Street Co.,,326.666666666667,80.8,"en:france,en:united-kingdom"
+Clove,1,13.0,6111242801929,Cloves,,,323,2.4,en:morocco
+Clove,2,12.0,4056489223146,Garlic Cloves in Sunflower Oil,Lidl Italiamo,285 g (180g drained weight),91,0.6,en:france
+Clove,3,11.5,4056489210214,Ail à la marinade (Garlic Cloves),Sol&Mar,180g,391,0.6,"en:france,en:germany"
+Clove,4,11.5,5900396018625,Sunny orange with cinnamon and cloves,Loyd,40 g,0,0,en:france
+Clove,5,11.5,8001310006906,Garlic cloves in oil with herbs,Polli,190g,91,0.6,en:united-kingdom
+Coconut Cream,1,13.5,8886303210207,Natural Coconut Cream,Kara,15 ml,246,3,"en:france,en:hungary,en:world"
+Coconut Cream,2,13.5,5010338013714,Creamed Coconut Block,Blue Dragon,200g,685,5.8,en:united-kingdom
+Coconut Cream,3,9.0,5010338014339,COCONUT MILK,Blue Dragon,400ml,143,1.4,"en:spain,en:united-kingdom"
+Coconut Cream,4,9.0,5013635330010,Coconut Milk,ktc,400ml,109,1.3,"en:france,en:united-kingdom"
+Coconut Cream,5,8.5,8997212610412,Organic Coconut Milk,Kara,200 ml,178,1.8,"en:france,en:singapore"
+Coconut Syrup,1,18.0,0089036311656,Coconut Syrup,Torani,,300,76.666666666667,en:united-states
+Coconut Syrup,2,14.0,3760310820411,Bacanha Brut Coconut Syrup,Bacanha,,305,75,en:united-states
+Coconut Syrup,3,14.0,0089036321655,Sugar free coconut syrup,Torani,,0,0,en:united-states
+Coconut Syrup,4,13.5,5032722313606,Coconut Blossom Syrup,Biona,350 g e / 250 ml,302,69,"en:france,en:sweden"
+Coconut Syrup,5,13.0,0074566131300,"Ancel, grated coconut in heavy syrup",Ancel,,368,60.53,en:united-states
+Coconut Water,1,19.0,0898999000503,Coconut Water,"The Vita Coco Company Inc., Vita Coco",1l,13,2.2,"en:belgium,en:france,en:germany,en:netherlands,en:united-kingdom,en:united-state"
+Coconut Water,2,19.0,0898999010007,Coconut Water,Vita Coco,500 ml,18.75,4.58333333333333,"en:canada,en:france,en:united-kingdom,en:united-states,en:world"
+Coconut Water,3,19.0,0898999000022,Coconut Water,Vita coco,330 ml,18.2,2.2,"en:belgium,en:canada,en:china,en:france,en:germany,en:italy,en:switzerland,en:un"
+Coconut Water,4,19.0,0898999011288,Coconut Water,"Bamboo Tree, Vita Coco",1l,22,2.5,"en:france,en:germany,en:united-kingdom,en:united-states,en:world"
+Coconut Water,5,17.0,20082925,Coconut Water,Vitasia,500 ml,15,1.7,"en:czech-republic,en:france,en:italy,en:spain"
+Coffee,1,4.5,6111243002493,Samar Gusto Coffee 45g,samar,45g 26 dh,,,en:morocco
+Coffee,2,4.0,6111250470254,Classic,V.I.P,50 g,1,0,en:morocco
+Coffee,3,3.5,6111018903185,Nescafe classic,Nescafé,90g,10,0.5,"en:algeria,en:morocco"
+Coffee,4,2.0,3067140037898,Chicoree soluble nature bio 100g,Leroux,100 g,16,1.1,"en:france,en:switzerland"
+Coffee,5,-4.5,7613032568436,Cappuccino soluble,"Nescafé, Cappuccino",280 g,,,en:france
+Coffee Beans,1,11.0,8445290044877,Americano Intense Instant Coffee with Finely Ground Beans,Nescafé Azera,90g,126,3,"en:ireland,en:united-kingdom"
+Coffee Beans,2,6.0,0028000466312,NESCAFÉ CLÁSICO,Nescafé,7 oz (200g),0,0,en:united-states
+Coffee Beans,3,4.0,5601082022758,Lote Chávena,Delta,250 g,9,0.5,"en:france,en:portugal"
+Coffee Beans,4,2.0,8003753900520,Illy Espressokaffe Hel 250g 2yrs prod,"Illy, JACOBS DOUWE EGBERTS NORGE AS",250g,0,0,"en:belgium,en:france,en:germany,en:greece,en:netherlands"
+Coffee Beans,5,-1.5,0615357752665,Taylor’s of Harrogate Rich Italian Ground Coffee,Taylor’s of harrogate,200 g,,,en:united-kingdom
+Cola,1,17.0,54491472,Cola,Coca-Cola,500 ml,44,10.9,"en:austria,en:azerbaijan,en:belarus,en:belgium,en:bulgaria,en:croatia,en:czech-r"
+Cola,2,15.0,5449000054227,Coca-Cola Original Taste,Coca-Cola,1 L,42,10.6,"en:algeria,en:armenia,en:austria,en:azerbaijan,en:belarus,en:belgium,en:bulgaria"
+Cola,3,15.0,5449000214799,Coca-Cola sans sucres,Coca-Cola,330 mL,1,0,"en:belgium,en:cyprus,en:france,en:germany,en:greece,en:hungary,en:italy,en:serbi"
+Cola,4,14.0,5449000000439,Coca Cola Original Taste 1.5L,Coca-Cola,1.5 L,45,11.2,"en:albania,en:algeria,en:austria,en:belgium,en:cote-d-ivoire,en:croatia,en:czech"
+Cola,5,13.5,5449000214911,Coca-Cola Original,Coca-Cola,330ml,42,10.6,"en:belgium,en:croatia,en:cyprus,en:france,en:germany,en:greece,en:hungary,en:ita"
+Corn Milk,1,9.5,0810607020710,Sweet & Salty Kettle Corn,PopCorners,7 OZ,464.285714285714,0,"en:united-states,en:world"
+Corn Milk,2,8.0,20067281,Low Fat Fresh Milk,Woolworths Food,500 g,393,21.9,"en:france,en:united-kingdom"
+Corn Milk,3,6.0,0898248001077,Vanilla,Siggi's,"5.3 oz, 150 g",73.3333333333333,9,"en:hong-kong,en:united-states"
+Corn Milk,4,5.5,0860002152448,Three Wishes Cereal,Three Wishes,8.6 oz,371.428571428571,8.57142857142857,"en:united-states,en:world"
+Corn Milk,5,5.5,0015665624058,Aged White Cheddar,Pirate's Booty,340 g,500,0,en:united-states
+Cranberry,1,17.0,4056489651086,Cranberry,Mcennedy,1l,28,5.6,en:france
+Cranberry,2,13.0,3175681257542,Cranberry saveur amande,Gerblé,132 g (4 × 3 biscuits),436.363636363636,16.3636363636364,"en:france,en:reunion"
+Cranberry,3,13.0,1200101017955,Jus de cranberry,Ocean Spray,1 l,10,1.5,en:france
+Cranberry,4,12.5,5900617030788,Muesli cranberry blueberry goji,Sante,225 g,323,15,"en:france,en:italy,en:morocco"
+Cranberry,5,12.0,5900617002969,Granola fruit strawberry cranberry cherry,Sante,350 g,452,19,"en:france,en:morocco"
+Cranberry Syrup,1,17.0,5900397737716,Cranberry Syrup,Łowicz,400 ml,300,76.6666666666667,
+Cranberry Syrup,2,16.0,3088541000434,Cranberry Syrup,Maple Joe,340,260,63.4,en:france
+Cranberry Syrup,3,16.0,8716000968005,Cranberry Syrup,,,295,73,en:germany
+Cranberry Syrup,4,16.0,4056489616702,Cranberry syrup,McEnnedy,,371,91,"en:france,en:spain"
+Cranberry Syrup,5,14.5,0798304386585,Cranberry Maple Syrup,,,333.33333333333,81.666666666667,en:united-states
+Cream,1,14.0,6111246722084,cream-cheese,Cream cheese,500 g,333.333333333333,3.33333333333333,en:morocco
+Cream,2,13.5,6111246721964,Cream cheese,"Le Berger, الراعي",900 g,313,,en:morocco
+Cream,3,12.5,5053990155354,Sour Cream & Onion,Pringles,175 g,525,2.7,"en:france,en:germany,en:italy,en:martinique,en:mauritius,en:morocco,en:portugal,"
+Cream,4,12.5,5053990101597,Sour Cream & Onion,Pringles,165 g,517,2.1,"en:algeria,en:bulgaria,en:croatia,en:egypt,en:france,en:hungary,en:iraq,en:latvi"
+Cream,5,5.0,3451790988677,Le Beurre Tendre,Elle & Vire,250 g,744,0.8,"en:belgium,en:canada,en:france,en:switzerland,en:united-states"
+Cucumber Juice,1,14.5,00518543,Watermelon cucumber juice,Trader Joe's,,37.5,9.5833,en:united-states
+Cucumber Juice,2,13.5,0854208005080,Apple Celery Cucumber Kale Collards Lemon Juice,suja ORGANIC,12 fl oz,25.4237288135593,5.08474576271186,"en:united-states,en:world"
+Cucumber Juice,3,13.0,0700580717731,Cucumber Melon Kombucha With Cold-Presses Juice,Capital Soul  Llc.,,13,1.13,en:united-states
+Cucumber Juice,4,11.0,0628451439196,Apple Grapefruit Lemon Ginger Cucumber Juice,We’ll Juice,,42.042042042042,10.8108108108108,en:saudi-arabia
+Cucumber Juice,5,9.5,0082592634061,"Naked, bright greens juice, apple, cucumber, celery, romaine, lettuce, lemon, kale, spinach, wheatgrass","Naked, Naked Pressed",,31,6.48,en:united-states
+Demerara Syrup,1,18.0,0075496338210,Demerara Syrup,Angostura,,371.954621536173,87.9165469085499,en:united-states
+Demerara Syrup,2,18.0,0070491367074,Demerara Syrup,Master Of Mixes,,304.326508529596,77.7723299575634,en:united-states
+Demerara Syrup,3,14.5,0614409550167,Demerara Gum Syrup,Liber & Co,,300,73.3333333333333,en:united-states
+Demerara Syrup,4,14.5,5061029440241,Demerara Gum Syrup,Liber,,289.241622574956,7.05467372134039,en:united-states
+Demerara Syrup,5,14.5,0850074675082,Demerara Gum Syrup,Liber & Co,,273.333333333333,73.3333333333333,en:united-states
+Dimmi,1,11.5,8014190017719,Dimmi di sì juicing,,,43,10,en:italy
+Dimmi,2,11.5,8014190018457,Dimmi di sì insalatona,"Dimmidisì, La linea verde",,265,18,en:italy
+Dimmi,3,10.5,8014190010871,Dimmi di sì vellutata di patate e porri,"Dimmidisì, La linea verde",620g,41,0.4,en:italy
+Dimmi,4,3.5,8410510015692,Chocolat noir,Dimmi,100 g,542,32.3,en:morocco
+Dimmi,5,3.0,8014190021570,Pappa al pomodoro,Dimmi di sì,350 g,62.3804971319312,3,en:italy
+Dr Tea,1,15.0,0748252061430,Pineapple Tea,Dr. Ming,,0,0,en:united-states
+Dr Tea,2,14.5,0850044821174,ICED TEA LEMONADE,Brew Dr. Kombucha,,19.3223180018791,4.58905052544629,en:united-states
+Dr Tea,3,14.5,0850044821266,Iced Tea Lemonade,Brew Dr. Kombucha,,19.7248662935849,4.50854086710512,en:united-states
+Dr Tea,4,13.5,0770161093653,"Arbata Svarus Organizmas, Herb Tea",Dr. E. Simhunaife,,0,0,en:united-states
+Dr Tea,5,6.5,0081910508664,Bitter Karela Tea,Dr. Robert,,,,en:united-states
+Dr Vanilla Extract,1,14.0,5000254020323,Madagascan Vanilla Extract,Dr. Oetker,95ml,280,48,"en:france,en:united-kingdom"
+Dr Vanilla Extract,2,13.0,5000254021825,Vanilla Extract,Dr. Oetker,,287,55,en:united-kingdom
+Dr Vanilla Extract,3,13.0,15283979,Vanilla extract,Dr. Oetker,,286,53,en:ireland
+Dr Vanilla Extract,4,12.5,0721864939571,Madagascan Vanilla Natural Extract,Dr. Oetker,,287,55,en:lebanon
+Dr Vanilla Extract,5,5.5,0058336116209,Pure Organic Vanilla Extract,Dr. Oetker,100 mL,,,en:canada
+Drinking Vinegar,1,14.0,0854751003175,"Drinking vinegar soda, grapefruit",Naam Som Llc,,26,6.18,en:united-states
+Drinking Vinegar,2,13.5,0854649005137,"Pressery, Organic Coconut Drinking Vinegar",Pressery Llc,,17,2.92,en:united-states
+Drinking Vinegar,3,13.0,0815298020209,"Live, Sparkling Drinking Vinegars, Tart Cherry",Live Soda  Llc,,6,0.83,en:united-states
+Drinking Vinegar,4,13.0,0854751003168,"Tart & bubbly soda, drinking vinegar",Naam Som Llc,,29,6.76,en:united-states
+Drinking Vinegar,5,13.0,0854649005113,"Pressery, Coconut Drinking Vinegar Blueberry Lemonade",Pressery Llc,,21,4.58,en:united-states
+Dubonnet,1,4.5,3163933575001,Aperitivo Dubonnet,Dubonnet,750unknown,,,"en:france,en:germany"
+Egg,1,4.0,8718114724485,mayonnaise,Hellmann's,750 ml,726,1.3,"en:france,en:ireland,en:united-kingdom"
+Egg,2,3.5,3178530410112,Petites Madeleines,St Michel,1 kg (57 unités),441,23,"en:france,en:reunion"
+Egg,3,3.5,5000157076397,Heinz Mayonnaise,Heinz,400 ml,641,1.6,"en:france,en:morocco,en:united-kingdom"
+Egg,4,3.5,80310891,Kinder Joy,Kinder,20 g,550,51,"en:belgium,en:bulgaria,en:france,en:germany,en:greece,en:italy,en:poland,en:port"
+Egg,5,3.0,8480000512239,Queso blanco pasteurizado,MERCADONA,300g,130,4.8,"en:morocco,en:portugal,en:spain"
+Egg White,1,17.0,5060150940576,Egg White,two chicks,500grams,48,0,"en:france,en:netherlands,en:united-kingdom"
+Egg White,2,16.0,0096619106356,Egg whites,Kirkland Signature,16 oz (1 Lb),54.3478260869565,0,en:united-states
+Egg White,3,15.5,0078742127088,LARGE WHITE EGGS,Great Value,36 eggs (36 oz),140,0,en:united-states
+Egg White,4,15.0,0704863227306,Spinach Egg White Frittatas,Veggies Made Great,40 oz,104.477611940299,1.75438596491228,en:united-states
+Egg White,5,14.5,0078742127071,Large White Eggs,Great Value,12,140,0,en:united-states
+Elderflower Cordial,1,17.0,5010525108865,Elderflower Cordial,Morrisons,500 ml,19,4.6,en:united-kingdom
+Elderflower Cordial,2,16.0,4056489898139,Elderflower Cordial,Lidl Deluxe,,211.2,52.8,en:united-kingdom
+Elderflower Cordial,3,13.0,5022019010202,belvoir farm elderflower cordial,Belvoir,500ml,17,4.2,"en:australia,en:france,en:united-kingdom"
+Elderflower Cordial,4,13.0,5021812002742,Pomegranate and Elderflower Cordial,Bottle Green,500 ml,284.98575,67.49663,en:united-kingdom
+Elderflower Cordial,5,13.0,5022019150205,Farms Organic Elderflower Cordial,Belvoir,500 ml,22,5.3,en:netherlands
+Elderflower Syrup,1,13.5,5712872788768,Elderflower Syrup (Hyldeblomst),ØGO,500 ml,171,42,en:denmark
+Elderflower Syrup,2,12.0,3376370094503,Syrup Vedrenne Elderflower (6),Védrenne,,344,65,en:france
+Elderflower Syrup,3,9.0,3800218252201,Elderflower Cordial,harmonica,750 ml,239.6,57.73,en:bulgaria
+Elderflower Syrup,4,8.0,4056489898139,Elderflower Cordial,Lidl Deluxe,,211.2,52.8,en:united-kingdom
+Elderflower Syrup,5,7.0,5022019590209,Elderflower & Rose Cordial,"Belvoir, Belvoir farm",,16,3.3,"en:australia,en:qatar,en:united-kingdom"
+Framboise,1,13.5,3023290030547,Skyr framboise,Siggi's,2 x 140 g,87.8571428571429,8.4,"en:france,en:germany"
+Framboise,2,13.5,3608580823476,Framboise Intense,Bonne Maman,335g,171,38,en:france
+Framboise,3,13.5,3661344221796,Framboise délicate,Les 2 Vaches,460 g e (4x115g),90,12,en:france
+Framboise,4,13.5,3046920010603,Framboise Intense,Lindt,100g,522,49,"en:france,en:netherlands,en:united-kingdom"
+Framboise,5,13.5,3045320001570,Confiture Framboises,Bonne Maman,370g,239,57,"en:belgium,en:france,en:germany,en:switzerland"
+Genever,1,5.5,29009756,bessen genever,Niederländer,0.7l,,,en:germany
+Genever,2,5.5,8719324410199,Oude Genever,Wynand Fockink,700ml,,,en:germany
+Genever,3,5.5,8710194010915,Oude Genever,Wenneker,1000ml,,,en:germany
+Genever,4,4.5,8713947002212,JONGE Genever,,,,0,en:france
+Genever,5,4.5,4009415482193,Bessen Genever,Schwarze Johannisbeere,1pcs,,,en:germany
+Ginger,1,14.0,0716270001660,Ginger Crystallized In Dark Chocolate,Chocolove,3.2 g,500,40,"en:india,en:united-states,en:world"
+Ginger,2,13.5,3124480193698,Ginger Beer,Schweppes,1 litre,18,4.3,en:france
+Ginger,3,13.5,3770009345095,Ginger Beer,La French,1 L,26,6.4,en:france
+Ginger,4,13.5,06224017,GINGER ALE,Canada Dry,355 ml,36.6197183098592,9.57746478873239,"en:canada,en:france"
+Ginger,5,13.0,5060108450386,FEVER-TREE Ginger Beer,Fever-Tree,50cl,40,9,"en:australia,en:france,en:netherlands,en:switzerland"
+Ginger Ale,1,18.0,07811403,Ginger Ale,Canada Dry,355,36.6197183098592,9.29577464788732,"en:senegal,en:united-states"
+Ginger Ale,2,17.0,06224017,GINGER ALE,Canada Dry,355 ml,36.6197183098592,9.57746478873239,"en:canada,en:france"
+Ginger Ale,3,17.0,5060108450287,Ginger Ale,Fever-Tree,500 ml e,33,7.1,"en:australia,en:belgium,en:france,en:world"
+Ginger Ale,4,17.0,20385026,Ginger Ale,Freeway,1 l,33,8,en:netherlands
+Ginger Ale,5,17.0,3560071436780,Ginger ale,Carrefour,1 l,30,7.4,"en:france,en:spain"
+Ginger Beer,1,17.0,3124480193698,Ginger Beer,Schweppes,1 litre,18,4.3,en:france
+Ginger Beer,2,17.0,3770009345095,Ginger Beer,La French,1 L,26,6.4,en:france
+Ginger Beer,3,17.0,3760192492614,Ginger Beer,Biogroupe,750 ml,15,3.5,"en:france,en:united-kingdom"
+Ginger Beer,4,17.0,3119073707840,Ginger beer,KASKAD,1 l,39,7.9,en:france
+Ginger Beer,5,17.0,3760192493871,Ginger beer,Ucha,75cl,24,5.6,en:france
+Ginger Syrup,1,14.5,0734027904705,Fiji Ginger Syrup,The Ginger People,,380,88,en:united-states
+Ginger Syrup,2,14.5,0734027902701,Organic Ginger Syrup,Food Market Management  Inc.,,318.2759719065,74.5,en:united-states
+Ginger Syrup,3,13.5,0077101031356,"Champion, Steam Ginger In Syrup",Mee Chun Canning Co.  Ltd.,,233,46.67,en:united-states
+Ginger Syrup,4,12.5,5000169076057,Ginger in Syrup,Waitrose,,281,64,en:spain
+Ginger Syrup,5,12.5,29075287,Ginger in Syrup,Marks & Spencers,,286,63.2,en:united-kingdom
+Grade B Maple Syrup,1,15.5,0021130465378,Pure Grade A Maple Syrup,"Safeway  Inc., Signature Select",32 fl oz (946 mL),366.666666666667,86.6666666666667,"en:france,en:united-states"
+Grade B Maple Syrup,2,14.5,0021130465101,PURE GRADE A MAPLE SYRUP,Signature Select,,367,86.67,"en:france,en:united-states"
+Grade B Maple Syrup,3,13.0,0011110840431,Grade A Dark Color Robust Taste Maple Syrup,Simple Truth Organic,,350,88.33,"en:united-states,en:world"
+Grade B Maple Syrup,4,13.0,0041260332067,Grade A Amber Color Rich Taste Maple Syrup,Simple Truth Organic,,333.333333333333,90,"en:france,en:united-states,en:world"
+Grade B Maple Syrup,5,13.0,0765299000550,Maple valley organic maple syrup grade a amber,,,333.33333333333,80,en:united-states
+Gran Classico,1,12.5,8000050506301,Il mio gran ragù classico,Star,2 x 180 g,114,2.7,"en:france,en:germany,en:italy"
+Gran Classico,2,12.5,8076809501965,Grancereale classico mb 250 gr,Gran Cereale,250 g,461,17,"en:france,en:italy,en:switzerland"
+Gran Classico,3,12.5,8000050506103,Il Mio Gran Ragù Classico,Star,100g,114,2.5,"en:germany,en:italy"
+Gran Classico,4,12.5,8000050421697,Gran Ragù classico,Star,,113,2.5,en:france
+Gran Classico,5,12.5,8000050500200,Gran Ragu Classico,Star,,113,2.5,"en:france,en:italy"
+Grapefruit Cordial,1,14.0,0614409550198,Rio Red Grapefruit Cordial,Liber & Co,,253.333333333333,66.6666666666667,en:united-states
+Grapefruit Cordial,2,7.5,6001324113470,Low-Cal Grapefruit Squash,Brookes,,16,0.2,en:south-africa
+Grapefruit Cordial,3,7.0,5010102101791,Fruit & Barley Pink Grapefruit Squash,Robinsons,1L,15,0.8,"en:hong-kong,en:united-kingdom"
+Grapefruit Cordial,4,5.5,9349277000407,Pink Grapefruit Cordial,Bickford's,750 ml,,,"en:australia,en:new-zealand"
+Grapefruit Cordial,5,3.5,3092718613105,Le 0% Pink Grapefruit Sugar Free Cordial,Teisseire,60 cl,,,"en:france,en:switzerland"
+Grapefruit Juice,1,14.5,0031200276278,Ruby Red Grapefruit Juice Drink,"Ocean Spray, Ocean Spray Cranberries  Inc.",251 g,17.7848605577689,4.44621513944223,en:united-states
+Grapefruit Juice,2,12.5,5053947928697,Pink grapefruit juice,Tesco,,38,7.6,en:united-kingdom
+Grapefruit Juice,3,11.0,0025000051753,Simply Grapefruit,Simply Beverages,52oz,41.6666666666667,8.75,"en:united-states,en:world"
+Grapefruit Juice,4,6.0,4061459786552,Tropical Blast Zero Sugar - Pineapple & Grapefruit,Vive,330ml,3,0.5,"en:germany,en:united-kingdom"
+Grapefruit Juice,5,3.0,4056489029755,Jus de pamplemousse rose,Solevita,1l,43,8.9,en:france
+Green Tea,1,17.0,6923818812082,Green Tea,green tea,200 g,0.5,0.2,"en:france,en:morocco"
+Green Tea,2,17.0,5063270101766,Green tea,Lipton,32 g,4,,"en:france,en:greece,en:netherlands"
+Green Tea,3,13.5,0613008730758,Pomegranate green tea,Arizona,500ml,21,4.9,"en:austria,en:belgium,en:france,en:germany,en:switzerland"
+Green Tea,4,8.5,5000118047817,Peach Ice Tea,Lipton,500ml,13,3,en:united-kingdom
+Green Tea,5,4.0,3266191017648,Thé vert,La Vie Claire,100 g,0,0,en:france
+Grenadine,1,17.0,3092718637064,Grenadine,Teisseire,60 cl,330,78,en:france
+Grenadine,2,13.0,3092718637927,Sirop Grenadine Zéro,Teisseire,1000 ml,11,0.7,"en:belgium,en:france,en:netherlands"
+Grenadine,3,13.0,3265266075019,Sirop de grenadine,"La Maison Guiot, La",700 ml,337,83.2,"en:belgium,en:france,en:germany"
+Grenadine,4,11.5,4056489841234,Sirop grenadine zéro sucres,Lidl,,8,0.7,en:france
+Grenadine,5,5.5,6111242100930,رايبي جودة,Jaouda,165g,75.3,9,"en:france,en:morocco,en:united-states"
+Half-And-Half,1,19.0,0071580002111,Half-and-half,United Dairy,1 Pint or 16 fl oz,133.33333333333,3.3333333333333,en:united-states
+Half-And-Half,2,14.5,0085239005989,Half-And-Half Ultra-Pasteurized,Target Stores,,67,6.67,en:united-states
+Half-And-Half,3,14.5,0813868020130,Ultra-Pasteurized Half-And-Half,Farmland,,133,0,en:united-states
+Half-And-Half,4,14.5,0085239622087,Half-and-half ultra-pasteurized,,,67,6.67,en:united-states
+Half-And-Half,5,14.5,0077741558275,Fresh half-and-half,,,133,3.33,en:united-states
+Heavy Whipping Cream,1,19.0,0093966000283,Heavy Whipping Cream,Organic Valley,16oz,400,0,en:united-states
+Heavy Whipping Cream,2,19.0,0011110503121,Heavy Whipping Cream,Kroger,15 ml,333.333333333333,3.33333333333333,en:united-states
+Heavy Whipping Cream,3,18.0,0742365216855,Heavy Whipping Cream,Horizon Organic,,333.333333333333,,en:united-states
+Heavy Whipping Cream,4,18.0,0605388187185,Heavy Whipping Cream,Great Value,,333.333333333333,0,en:united-states
+Heavy Whipping Cream,5,18.0,0605388187178,Heavy Whipping Cream,Great Value,,333,0,en:united-states
+Hibiscus Syrup,1,14.5,93495028,"Wild Hibiscus, Flowers In Syrup",Wild Hibiscus,1 FLOWER + 1 TBSP SYRUP,45,9.99,"en:australia,en:united-states,en:world"
+Hibiscus Syrup,2,14.5,0850034176000,Molokai Hibiscus Syrup,,,300,80,en:united-states
+Hibiscus Syrup,3,13.5,9338520006006,Whole Flowers & Hibiscus Syrup,The Wild Hibiscus Flower Company,,204.54545454545,45.454545454545,en:united-states
+Hibiscus Syrup,4,13.5,0738337883828,"Monin, Premium Gourmet Syrup, Hibiscus",Georges Monin S.A.,,333,80,en:united-states
+Hibiscus Syrup,5,12.5,9120046470320,Wild hibiscus flowers in syrup,diverse,285g,227,49,"en:germany,en:ireland"
+Honey,1,17.0,3088540004440,Honey,Lune de Miel,250 g,320,80,"en:belgium,en:france,en:morocco,en:reunion,en:switzerland"
+Honey,2,17.0,5011273040698,honey,Rowse,340 g,329,80.8,"en:france,en:ireland,en:united-kingdom"
+Honey,3,14.0,0016000264694,Oats 'N Honey Granola Bars,Nature Valley,1.49oz (42 g),452.380952380952,26.6666666666667,"en:france,en:united-states"
+Honey,4,14.0,20333737,Roasted Cashew-Peanut-Mix Honey & Salt,"Alesto, Lidl, lidl Alesto",200g,533,35.5,"en:germany,en:united-states"
+Honey,5,13.5,5052909732600,Clear Honey,Tesco,340 g,326,81,"en:france,en:ireland,en:united-kingdom"
+Honey Syrup,1,18.0,0714706100109,Honey syrup,Broncolin,,285.71428571429,71.428571428571,en:united-states
+Honey Syrup,2,12.5,20616779,ice cream with honey syrup,Eridanous,270 g (450 ml),177,27,en:france
+Honey Syrup,3,10.5,0013764028418,OAT-RAGEOUS HONEY ALMOND,Dave's Killer Bread,7 oz (198 g),440,20,"en:united-states,en:world"
+Honey Syrup,4,9.5,7503006359033,Apiario Reyna HONEY BEE LIQUID,APIARIO REYNA,11.8 OZ,348,80,en:united-states
+Honey Syrup,5,8.5,0851100003336,Junkless Chewy Granola Bars Oats & Honey,"Junkless, Junkless Foods",6.6 oz (186 g),419.354838709677,19.3548387096774,en:united-states
+Hot Chocolate,1,13.5,5034660021537,Cadbury hot chocolate,Cadbury,250 g,404,73,"en:france,en:united-kingdom"
+Hot Chocolate,2,13.5,7622202017346,Organic hot chocolate,Green and blacks,250g,384,61,en:united-kingdom
+Hot Chocolate,3,13.5,7622201747558,Instant Hot Chocolate,Cadbury,300g,400,60.7142857142857,en:united-kingdom
+Hot Chocolate,4,13.0,5021991938771,Fairtrade Instant Hot Chocolate,Clipper,350 g,379,70.2,"en:france,en:switzerland,en:united-kingdom"
+Hot Chocolate,5,13.0,5039303006872,Costa Hot Chocolate Classic,Costa,300g,399,50,en:united-kingdom
+Hpnotiq,1,10.0,0736040012856,hpnotiq,,,,0,en:united-states
+Hpnotiq,2,8.0,3760119350010,Hpnotiq,brand new day,,,,en:germany
+Iced Tea,1,13.0,20068295,Iced tea saveur pêche,Freeway,2 l,18,4.3,"en:belgium,en:france"
+Iced Tea,2,13.0,3245412438523,Iced tea saveur pêche,Carrefour,"1,5 l",1,0,"en:belgium,en:france,en:italy,en:morocco,en:spain"
+Iced Tea,3,8.5,5000118047817,Peach Ice Tea,Lipton,500ml,13,3,en:united-kingdom
+Iced Tea,4,8.0,3168930176435,Ice tea,Lipton,,13,3,en:france
+Iced Tea,5,8.0,5449000236623,fuze Tea Peach Hibiscus,FuzeTea,500 ml,19,4.3,"en:belgium,en:bulgaria,en:france,en:hungary,en:poland,en:romania,en:switzerland"
+Kirschwasser,1,17.0,20232566,Kirschwasser,"BIMMERLE KG, ÖNDBACHER STRASSE 40 D-77855 ACHERM",0.7l,0,0,"en:france,en:germany"
+Kirschwasser,2,12.5,90084874,Beschwipstes Kirschwasser,,,247,58,en:belgium
+Kirschwasser,3,12.0,4000956133001,Flüssig gefüllte Pralinés Schwarzwälder Kirschwasser,Schladerer,127 g,430.4,49.6,en:germany
+Kirschwasser,4,11.5,3018253188007,"Mousse De Canard, Entenmousse Mit Kirschwasser",,180 g,378,0.6,en:france
+Kirschwasser,5,10.5,4000539003103,Lindt Kirsch mot fruchtigem Schwarzwälder Kirschwasser,Lindt & Sprungli (Schweiz) Ag,,468,57,en:france
+Kummel,1,9.0,8003240064087,kummel ,cannamela,30 g,,,en:italy
+Kummel,2,3.5,4005967533093,Dinkels kümmel,Rosengarten,100 g,359,1.7,en:luxembourg
+Kummel,3,3.5,40279701,Kümmel gemahlen-Gewürz,Fuchs,60g,125,13,"en:germany,en:ireland"
+Kummel,4,2.0,9100000832715,Knusper-sticks kümmel meersalz,Spar,,419,2.7000000476837,en:italy
+Kummel,5,1.0,8023401099079,"Mini Bauern Schüttelbrot, Traditionell Mit Kümmel ...",Fritz & Felix,125g,352,1.4,"en:france,en:germany"
+Lambrusco,1,13.0,20582166,Lambrusco dell'Emilia Rosato,"Bonaga, Villa Bonaga",75 cl,66,4.5,en:france
+Lambrusco,2,9.0,20067038,Lambrusco,Villa Bonaga,750ml,,,"en:france,en:germany"
+Lambrusco,3,8.0,8002550504603,Lambrusco,Cantine Riunite,,,0,en:italy
+Lambrusco,4,5.5,3180280414791,Lambrusco Emilia,Villa Veroni,75 cl,,,en:france
+Lambrusco,5,5.5,8000768900699,Lambrusco scuro,,1,,,en:hungary
+Lavender Syrup,1,15.0,0089036300230,Lavender naturally flavored syrup,Torani,25.4 oz,434,0,en:united-states
+Lavender Syrup,2,15.0,0738337893841,Sugar Free Lavender Syrup,Monin,33.8 fl oz,0,,en:united-states
+Lavender Syrup,3,14.5,0089036311977,Torani syrup lavender,Torani,,90,23,en:united-states
+Lavender Syrup,4,14.0,0850210004042,"Syrup, Tangerine Lavender Honey",Jo Snow,,321,85.71,en:united-states
+Lavender Syrup,5,14.0,0850210004097,Tangerine lavender honey syrups,Jo Snow,,321,85.71,en:united-states
+Lemon Juice,1,17.0,01180992,Lemon Juice,Sainsbury's,250 ml,11.5,0.9,en:united-kingdom
+Lemon Juice,2,17.0,5018374023513,Lemon Juice,Tesco,500ml,26,1.4,"en:ireland,en:united-kingdom"
+Lemon Juice,3,17.0,4088600099071,Lemon juice,Aldi,250 ml,20,0.5,"en:france,en:united-kingdom"
+Lemon Juice,4,9.0,5015285811123,PLJ Lemon,Rayner's,500ml,4,0.4,en:united-kingdom
+Lemon Juice,5,8.5,5010102113282,Barley Water Lemon,Robinsons,850 ml,18,3.8,"en:france,en:united-kingdom"
+Lemon-Lime,1,18.0,0049000061062,LEMON-LIME,Sprite,,9000,2400,"en:france,en:united-states"
+Lemon-Lime,2,15.5,04913207,Soda Lemon-lime,Sprite,12 FL OZ (355 mL),39.4366197183099,10.7042253521127,en:united-states
+Lemon-Lime,3,15.5,04976400,Sprite Lemon-Lime,Sprite,20oz,38.917089678511,10.6598984771574,en:united-states
+Lemon-Lime,4,15.0,0049000050158,Sprite Lemon-Lime Soda,Sprite,2 L,38.8888888888889,10.5555555555556,en:united-states
+Lemon-Lime,5,14.5,0049000037197,Sprite Zero Sugar Lemon-Lime,Sprite,20oz,0,0,"en:france,en:united-states"
+Lemon-Lime Soda,1,19.0,0049000024708,Lemon-Lime Soda,Sprite,6 x 16.9 fl oz,40.0168,10.6045,en:united-states
+Lemon-Lime Soda,2,16.0,04913207,Soda Lemon-lime,Sprite,12 FL OZ (355 mL),39.4366197183099,10.7042253521127,en:united-states
+Lemon-Lime Soda,3,15.5,0049000050158,Sprite Lemon-Lime Soda,Sprite,2 L,38.8888888888889,10.5555555555556,en:united-states
+Lemon-Lime Soda,4,11.0,04976400,Sprite Lemon-Lime,Sprite,20oz,38.917089678511,10.6598984771574,en:united-states
+Lemon-Lime Soda,5,10.0,0049000037197,Sprite Zero Sugar Lemon-Lime,Sprite,20oz,0,0,"en:france,en:united-states"
+Lemon Peel,1,15.0,0045255114966,Sweetened Dried Lemon Peels,Melissa's,10 g,3200,700,en:united-states
+Lemon Peel,2,12.5,0073007001479,"Columbus, pinot grigio wine salame, lemon peel",Columbus,,321,0,en:united-states
+Lemon Peel,3,12.5,0897865001019,"Ayala's Herbal Water, Ginger Lemon Peel Water",Herbal Water  Inc.,,0,0,en:united-states
+Lemon Peel,4,12.0,54123777000399,"Maison De Monaco, Preserves, Blueberry & Lemon Peel",Coco Guilhem Llc,,175,45,en:united-states
+Lemon Peel,5,8.5,0816088010363,"Soft nougat with lemon, lemon",Nougat,,467,60,en:united-states
+Lemon Squash,1,13.5,9350271004940,Lemon Squash Sodaly,Remedy,330ml,3.03030303030303,0,en:new-zealand
+Lemon Squash,2,13.0,4056489903390,Double Strength Squash Lemon,Lindhouse,1.5 L,1,0.01,en:united-kingdom
+Lemon Squash,3,12.5,5000147030651,Robinsons lemon Squash,Robinsons,1 ltr,10,0.3,"en:hong-kong,en:united-kingdom"
+Lemon Squash,4,12.5,5290040000206,Kean lemon squash,,1ltr,27,6.7,en:united-kingdom
+Lemon Squash,5,11.5,00464703,Orange Lemon and Pineapple Squash,Sainsbury's,,1,,en:united-kingdom
+Lemonade,1,17.0,20556341,Lemonade,"Solevita, Vitafit",750 ml,45,11,"en:france,en:spain"
+Lemonade,2,14.5,0709586514856,Strawberry Lemonade Prebiotic Soda,Poppi,355 ml / 12oz,8.4535141258221,1.40891902097035,"en:united-states,en:world"
+Lemonade,3,12.5,9350271000225,Organic Raspberry Lemonade Kombucha,Remedy,700 mL,2.14285714285714,0,"en:canada,en:united-kingdom"
+Lemonade,4,12.0,9350271002021,Kombucha Raspberry Lemonade,Remedy,,2,0,en:united-kingdom
+Lemonade,5,4.0,8002270706806,Chinò,"Nestlé, San Pellegrino",33cl,38,8.9,"en:france,en:italy"
+Licor 43,1,13.0,5774540132204,Dark chocolate licor 43,Anthon Berg,90 g,477,51,en:germany
+Licor 43,2,12.5,0029929115411,"Licor 43 Liqueur, 750 ML",Licor 43,750 ml,0,0,en:france
+Licor 43,3,12.5,8410221110112,"Licor 43,Cuarenta Y Tres,Spanish Liqueur,31%,50ML",Licor 43,50 ml,1500,0,en:france
+Licor 43,4,9.0,8410221801720,Licor 43,Diego Zamora,0.7l,,0,en:germany
+Licor 43,5,9.0,8410221110129,Licor 43,Licor 43,500 ml,,,en:germany
+Lime,1,13.0,5017764003395,Chipotle & lime,Manomasa,140g,513,2,en:united-kingdom
+Lime,2,13.0,5060489730657,Lime Sparkling Water,DASH,330ml,2,0,en:united-kingdom
+Lime,3,12.5,5022019310203,Sicilian Lemon & Lime,Belvoir Farm,500 gram,3,0.4,"en:netherlands,en:united-kingdom"
+Lime,4,12.5,00614207,Rolled Corn Tortilla Chips Chili & Lime Flavored,Trader Joe's,9 oz (255 g),535.714285714286,0,en:united-states
+Lime,5,12.0,5011157888163,Lime & Coriander Basmati Rice,Tilda Limited,250 g,133,0.6,"en:belgium,en:france,en:germany,en:new-zealand,en:spain,en:switzerland,en:united"
+Lime Cordial,1,17.0,5000169765715,Lime Cordial,Waitrose,1 litre,2,0.5,en:united-kingdom
+Lime Cordial,2,16.0,00173278,Lime cordial,Sainsbury's,,5,0.5,en:united-kingdom
+Lime Cordial,3,13.5,5022019130207,Belvoir Lime Cordial,Belvoir,500 ml,19,4.5,en:united-kingdom
+Lime Cordial,4,13.0,9300614001228,Zero sugar lime cordial,Cottee's,1L,1.2,0,en:australia
+Lime Cordial,5,12.5,5010525108902,"Lemon, lime & mint cordial",Morrisons,500 ml,20,4.5,en:united-kingdom
+Lime Juice,1,17.0,5000193140946,Lime Juice,Rose's,1 L,21.2,4.8,en:united-kingdom
+Lime Juice,2,17.0,01703535,Lime juice,Sainsbury's,250ml,20,0,en:united-kingdom
+Lime Juice,3,15.5,0041409000062,Concord lime juicereconstitutedset,"Concord Foods, Concord Foods Lime Juice",4.5 FL OZ (133ml),0,0,en:united-states
+Lime Juice,4,13.5,5051140152895,Tesco Lime Juice,Tesco,250ml,22,0.9,"en:france,en:united-kingdom"
+Lime Juice,5,11.0,5059697265211,Lime 40% fruit juice from concentrate,Tesco,,1,0.1,en:united-kingdom
+Lime Peel,1,13.0,8888026680077,Peel Fresh Lime Juice,Marigold,2 l,40,9.9,en:singapore
+Lime Peel,2,12.0,8888026570514,Peel Fresh Juice Drink - Lime,Marigold,1 l,44,,en:singapore
+Lime Peel,3,4.0,0873668003993,Lime Slices with peel,Nature's Touch,,,,en:world
+Lime Peel,4,-1.5,3585804000090,"Kusmi Tea 1867 Prince Vladimir black tea, orange peel, essential oils of bergamot, grapefruit and lime, flavouring","Kusmi Tea, Kusmi Tea 1867",125g,,,"en:france,en:germany,en:guadeloupe"
+Lime Peel,5,-4.0,5000299603932,Ballantine's Brasil,Ballantine's,1 l,,,en:france
+Lime Wedge,1,13.5,57942882994718789110,"Moe's Southwest Grill, Lime Wedge",Moe's Southwest Grill,1 serving(s),4,0,en:united-states
+Lime Wedge,2,13.5,67468718464784534976473,"Moe's Southwest Grill, Lime Wedge",Moe's Southwest Grill,1 serving(s),4,0,en:united-states
+Lime Wedge,3,13.0,29508143,Watermelon Wedges with Lime,Marks & Spencers,515g,31,6.5,en:united-kingdom
+Lime Wedge,4,11.5,29457038,WATERMELON BLACK GRAPE & POMEGRANATE SALAD WITH LIME WEDGES,M&S FOOD SUMMER EDIT,,12.8358208955224,2.80597014925373,en:united-states
+Lime Wedge,5,10.5,5099874354581,Smoky Chipotle Chilli Salmon With Lime Wedges,Dunnes Stores,,197,,en:ireland
+Mango Puree,1,13.5,4099100087697,apple mango baby food puree,little journey,,61.9469026548673,0,en:united-states
+Mango Puree,2,11.5,0815367010124,"Organic Peter Rabbit Banana, Mango & Orange Fruit Puree",Pumpkin Tree,,88.4955752212389,13.2743362831858,"en:united-states,en:world"
+Mango Puree,3,10.0,0815367010285,"Organic Peter Rabbit Banana, Mango, Broccoli & Kale Fruit & Vegetable Puree",Pumpkin Tree,,72,11.2,"en:united-states,en:world"
+Mango Puree,4,9.0,4056489431268,Mango purée,"Vitasia, Lidl",425g,63,13.7,en:belgium
+Mango Puree,5,8.5,8590014838086,Ovocná přesnídávka mango,Hello,190 g,76,14.8,en:czech-republic
+Maple Syrup,1,19.0,0096619679133,Maple Syrup,Kirkland Signature,1000ml,366.66667,80,"en:canada,en:france,en:mexico,en:united-states"
+Maple Syrup,2,17.0,4056489774747,Maple Syrup,MCENNEDY,250ml,355,82.3,"en:bulgaria,en:france,en:germany,en:italy,en:romania,en:spain,en:united-kingdom"
+Maple Syrup,3,13.5,5011273014903,Canadian maple syrup,Buckwud,250 g,271,61,"en:france,en:united-kingdom"
+Maple Syrup,4,13.5,4088600225425,Canadian Maple Syrup,Specially Selected,250 ml,348,82,"en:ireland,en:united-kingdom"
+Maple Syrup,5,13.5,4056489787136,Dark Maple Syrup,Maribel,250 ml,355,82,"en:bulgaria,en:lithuania,en:united-kingdom"
+Maraschino Cherry,1,14.0,04158345,"Cherry man, maraschino cherries",Cherry Man,,200,20,en:united-states
+Maraschino Cherry,2,14.0,0041580180027,Maraschino cherry flavored syrup,,,207,37.93,en:united-states
+Maraschino Cherry,3,12.0,0071943117131,"Oregon Cherry Growers Inc., The Royal Cherry Maraschino",Oregon Cherry Growers  Inc.,,200,40,en:united-states
+Maraschino Cherry,4,11.0,0041580860059,Maraschino Cherries,Cherry Man,6 g,2222,555.5,en:united-states
+Maraschino Cherry,5,10.5,0087848102196,"Cherry vanilla vanilla premium ice cream with maraschino cherries, cherry vanilla",,,207,19.57,en:united-states
+Mastika,1,14.0,0696859288869,Mastika water sparkling,Topo-Logic Systems  Inc.,,0,0,en:united-states
+Mastika,2,12.5,5283003710809,Mastika gum,,,137,0,en:qatar
+Mastika,3,8.0,07126987,Mastika,,,,,en:united-kingdom
+Mastika,4,8.0,5310037000306,mastika,,,,,en:north-macedonia
+Mint,1,13.5,87108019,Mentos mint,Mentos,"4x37,5g",390,69,"en:bulgaria,en:france,en:germany,en:italy,en:morocco,en:spain"
+Mint,2,12.5,80052043,TIC TAC Fresh Mint,"Tic Tac, tictac",18 g,398,94.5,"en:belgium,en:bulgaria,en:france,en:hungary,en:italy,en:romania"
+Mint,3,11.5,20706852,Chocolate Mints - Zartbitter Täfelchen Minze,,200g,461,61,"en:bulgaria,en:czech-republic,en:finland,en:france,en:germany,en:lithuania,en:sp"
+Mint,4,9.0,4009900544276,Kaugummi WRIGLEY'S Extra Fresh Strong Mint (blau) 70g Dose,"Mars GmbH, Wrigleys",50pcs,147,0,en:germany
+Mint,5,5.0,7622201430610,Lemon mint flavor,,14 g,,,en:morocco
+Mint Leave,1,15.0,0041695261338,Mint Jelly With Leaves,Braswell's,14 g,2040.85714285714,459.214285714286,en:united-states
+Mint Leave,2,13.5,0069624004641,Mint Jelly With Mint Leaves,Allied Old English  Inc.,,263,36.84,en:united-states
+Mint Leave,3,13.0,0070670000259,Jellied mint sauce with mint leaves,World Finer Foods  Inc.,,278,38.89,en:united-states
+Mint Leave,4,11.5,4012824600379,Hibiscus mint with raspberry leaves,Yogi Tea,,14,3.3,en:france
+Mint Leave,5,10.5,5055496708119,Lamb with garden peas & mint leaves,Daylesford,,72,1.2,en:united-kingdom
+Mint Spring,1,12.0,5060430950004,Spring Water Cucumber & Mint 500ML,No&More,500 mL,1,0,en:france
+Mint Spring,2,10.5,0837152009212,"Trickling Springs Organic, Orgamic Chip 'N' Mint Super Premium Ice Cream",Trickling Springs Creamery  Llc,,230,21.24,en:united-states
+Mint Spring,3,10.0,0840277001368,Organic Flavoured Mineral Spring Water Cucumber + Mint,Flow,,0,0,en:canada
+Mint Spring,4,9.5,0850055470217,Spring & Mulberry,Mint Leaf,,533.333333333333,20,en:united-states
+Mint Spring,5,9.5,0850013884070,Cucumber Jalapeno Mint,Spring Branch,,19.7183098591549,4.22535211267606,en:united-states
+Mint Springs,1,10.5,0837152009212,"Trickling Springs Organic, Orgamic Chip 'N' Mint Super Premium Ice Cream",Trickling Springs Creamery  Llc,,230,21.24,en:united-states
+Mint Springs,2,9.5,0850013884070,Cucumber Jalapeno Mint,Spring Branch,,19.7183098591549,4.22535211267606,en:united-states
+Mint Springs,3,7.0,5060430950004,Spring Water Cucumber & Mint 500ML,No&More,500 mL,1,0,en:france
+Mint Springs,4,6.0,2252000020818,Rosemary Mint And Garlic Lamb Shanks,Spring Grove,,258,3.44,en:australia
+Mint Springs,5,5.0,0840277001368,Organic Flavoured Mineral Spring Water Cucumber + Mint,Flow,,0,0,en:canada
+N a,1,15.5,6111246721261,Fromage Blanc Nature,"Milky Food Professional, SODIPOL",1 kg,80.6,4,"en:canada,en:france,en:morocco,en:united-states"
+N a,2,15.5,6111035000058,Eau minérale naturelle,Sidi Ali,"1,5 L",0,,"en:canada,en:france,en:germany,en:morocco,en:netherlands,en:united-kingdom,en:un"
+N a,3,15.5,6111242101180,Lait entier UHT,Jaouda,1L,58,,"en:democratic-republic-of-the-congo,en:mauritania,en:morocco,en:united-states"
+N a,4,14.5,6111266962187,Lait frais naturel demi écrémé,Jaouda,450 ml,45,0,"en:france,en:morocco,en:netherlands,en:united-states"
+N a,5,14.0,6111128000071,Ain Saïss,Aïn Saïss,1.5 l,0,0,en:morocco
+Nocino,1,11.0,0011246671923,A cooking connection selection nocino holiday glaze artisan recipe,,,188,43.75,en:united-states
+Nocino,2,8.0,8000330084215,Nocino,,,,,en:italy
+Nocino,3,8.0,8015130430001,Nocino,Rifugio Grucolo,,,,en:germany
+Nocino,4,5.0,8012666500123,Nocino di Modena,"Carrefour, Terre d'Italia",0.5 l,,,en:italy
+Nocino,5,4.5,8016676510080,Nocino riserva,,,,,en:italy
+Orange,1,14.0,3502110009449,Orangensaft,Tropicana,1000 ml,40,8.6,"en:belgium,en:france,en:luxembourg,en:reunion,en:switzerland"
+Orange,2,13.0,3175680011442,Biscuit soja orange,Gerblé,280 g,442.857142857143,18,"en:france,en:guadeloupe,en:martinique,en:reunion"
+Orange,3,12.5,3046920022705,Excellence Noir Orange Intense,Lindt,100 g,535,46,"en:canada,en:france"
+Orange,4,11.0,6111266962910,press up jaouda petit orange,jaouda,230,37,4.5,en:morocco
+Orange,5,10.5,9002515601018,Pago Ace - Orange - Carotte - Citron,Pago,75 cl,40,9.2,en:france
+Orange Cordial,1,17.0,5391521832023,Orange Cordial,Mi Wadi,1litre,15,1.3,en:ireland
+Orange Cordial,2,11.0,29234394,Cordial refreshingly zingly blood orange & passion fruit,Marks & Spencers,500 ml,20,4.9,en:united-kingdom
+Orange Cordial,3,7.5,4056489823438,Fruit Origins Orange & Mango,Lindhouse,1L,2,0.4,en:united-kingdom
+Orange Cordial,4,7.0,4056489423485,Double Concentrate Squash Orange,"Lidl, Lindhouse",,3,0.1,en:ireland
+Orange Cordial,5,6.5,20401818,Double Strength Squash Orange (No added sugar),"Lidl, Lidl Lindhouse, Lindhouse",1.5L,2,0.1,"en:france,en:ireland"
+Orange Flower Water,1,10.0,0842441162851,Orange Flower Water,Olive Nation,,,,en:united-states
+Orange Juice,1,9.0,3502110009449,Orangensaft,Tropicana,1000 ml,40,8.6,"en:belgium,en:france,en:luxembourg,en:reunion,en:switzerland"
+Orange Juice,2,9.0,8901764362804,Pulpy Orange,Minute Maid,250ml,52,12.7,en:india
+Orange Juice,3,8.5,6111251751888,Juper orange 1l,Juper,1 L,25,4.9,"en:france,en:morocco"
+Orange Juice,4,7.0,3560070167470,100% pur jus orange sans pulpe,Carrefour,"1,5 l",39,8.7,"en:france,en:italy,en:spain"
+Orange Juice,5,7.0,6111242107168,Jaouda Pressup orange 1l,Jaouda,,45.4,10.5,en:morocco
+Orange Peel,1,13.5,0716270001530,Orange Peel in Dark Chocolate,Chocolove,,500,43.33,"en:united-states,en:world"
+Orange Peel,2,13.0,6008459000606,Pick'n'Peel Orange,,,46,0,en:kenya
+Orange Peel,3,12.5,5420006331307,Dark Orange Peel,Leonidas,,519,,en:france
+Orange Peel,4,12.0,0060383002046,"Orri Mandarin Oranges, fresh, easy peel.",President's Choice/Le Choix du Président,907 g  (2 lbs),50,11,en:canada
+Orange Peel,5,12.0,00881937,No peel orange marmalade,Marks & Spencers,,261,64.6,en:france
+Orange Slice,1,18.0,0850063264051,Orange Slice,C4,,86.2068965517241,0,en:united-states
+Orange Slice,2,16.0,0075186021330,Orange slices,Zachary Confections Inc,32 oz,346.1538,15,en:united-states
+Orange Slice,3,15.0,0024354650605,Orange Slices,Candy Break,,333.333333333333,57.5757575757576,en:united-states
+Orange Slice,4,14.5,0011110587152,Orange Rind Muenster Cheese Slices,Kroger,21 g,380.952380952381,,en:united-states
+Orange Slice,5,14.5,0041415011168,Orange slices candy,,,345,55.17,en:united-states
+Orange Wedge,1,15.0,0618551601647,Dried mandarin orange wedges,,6 oz,363.63636363636,75.757575757576,en:united-states
+Orange Wedge,2,15.0,0819496026278,Orange Wedges,Nutty Fruity,,357.142857142857,64.2857142857143,en:united-states
+Orange Wedge,3,15.0,0810155482084,Chocolate covered orange wedges,Nutty & Fruity,8 oz,392.857142857143,57.1428571428571,en:united-states
+Orange Wedge,4,15.0,0819496027206,Orange Wedges,Nature To Go,,321.428571428571,67.8571428571429,en:united-states
+Orange Wedge,5,14.5,0812235022104,Candy Orange Wedges,Uncle Guiseppes,,333.333333333333,70.3703703703704,en:united-states
+Orchid,1,12.0,5200126401568,Orchid Milk Chocolate,,,565,44.4,en:luxembourg
+Orchid,2,4.5,0725341181200,Orange Juice,"Natalie's, Orchid Island Juice Company",,47.9032467129919,10.9895683635687,"en:united-states,en:world"
+Orchid,3,4.5,0725341181569,Orange Juice,"Natalie's, Orchid Island Juice Company",,46.4943276920216,8.87618983211321,en:united-states
+Orchid,4,4.5,0725341282563,Grapefruit Juice,"Natalie's, Orchid Island Juice Company",,42.2675706291105,,en:united-states
+Orchid,5,4.5,0725341431145,Orange Beet,"Natalie's, Orchid Island Juice Company",,45.8333333333333,8.75,"en:united-states,en:world"
+Palo Cortado,1,4.5,8413681306859,Cerveza palo cortado,,,,0,en:spain
+Pamplemousse Rose,1,16.0,3770009345286,Pamplemousse rose,,,109,6.4,en:france
+Pamplemousse Rose,2,14.0,3045320104158,Pamplemousses roses,Andros,1 L,35,7.9,en:france
+Pamplemousse Rose,3,13.0,4056489029755,Jus de pamplemousse rose,Solevita,1l,43,8.9,en:france
+Pamplemousse Rose,4,13.0,3560070278831,Jus de pamplemousse rose,"CMI (Carrefour Marchandises Internationales), Carrefour, Groupe Carrefour",1 l,37,8.5,"en:france,en:italy,en:spain"
+Pamplemousse Rose,5,13.0,3265266075484,Sirop de pamplemousse rose,La Maison Guiot,700ml,288,70.5,"en:france,en:germany"
+Passion Fruit,1,12.0,3700214617632,Noir Pérou Fruit de la Passion,Alter Eco,100 g,539,41,en:france
+Passion Fruit,2,11.0,5038862364508,"Smoothie mangue, fruit de la passion & pomme",innocent,75 cl,51,10,"en:france,en:guadeloupe"
+Passion Fruit,3,11.0,3021760403891,Pom'potes 5 fruits Pomme Goyave Mangue Ananas Passion,Pom'Potes,90 g,55.5555555555556,10,en:france
+Passion Fruit,4,10.5,5038862166508,Innocent jus ananas & fruit de la passion 900ml,innocent,900 ml,43,9.5,"en:france,en:switzerland"
+Passion Fruit,5,9.0,3273220082188,Framboise Passion,Sojasun,400 g (4×100 g),82,11.3,en:france
+Passion Fruit Cup,1,14.5,0068116107532,Passion fruit Chocolate Cups,Chocxo,,571.428571428571,35.7142857142857,en:united-states
+Passion Fruit Cup,2,14.5,0068116107488,Passion Fruit Chocolate Cup,Chocxo,,571.428571428572,35.7142857142857,en:united-states
+Passion Fruit Cup,3,13.5,0068116107495,Passion Fruit Chocolate Cups,Chocxo,420 g,571.428571428571,35.7142857142857,en:canada
+Passion Fruit Cup,4,13.0,00782197,Dark chocolate mango & passion fruit creme thin cups,Trader Joe's,30 g,566.666666666667,40,en:united-states
+Passion Fruit Cup,5,13.0,79129244,Dark Chocolate Passion Fruit Creme Thin Cups,Trader Joe's,,566.666666666667,,en:united-states
+Passion Fruit Puree,1,7.33,3297760097327,Pommes - Passion,Charles & Alice,388 g (4 x 97 g),50,10,en:france
+Passion Fruit Puree,2,7.33,3245414117259,Pomme mangue passion,Carrefour,400 g (4 x 100 g),60,12,en:france
+Passion Fruit Puree,3,6.83,3760091723741,Banane Mangue Passion bio,Ethiquable,400 g (4 x 100 g),82,16,en:france
+Passion Fruit Puree,4,6.83,3560071008932,Passion Mangue Saveur Citronnelle,"Carrefour, Carrefour Sélection",1 l,53,12,"en:france,en:spain"
+Passion Fruit Puree,5,6.83,3301597005551,Purée de pommes passion,Côteaux Nantais,630 g,58,11,en:france
+Passion Fruit Syrup,1,19.0,0022961009168,Passion Fruit Syrup,Sirop El Morro,31 g,499.483870967742,124.870967741935,en:united-states
+Passion Fruit Syrup,2,13.0,3092718638894,Zero Passion Fruit Martini Syrup,Teisseire,60 cl,17,0.5,"en:france,en:greece"
+Passion Fruit Syrup,3,13.0,9300601224807,Passion Fruit Pulp in Syrup,coles,170g,117.3300886494,20.1,en:australia
+Passion Fruit Syrup,4,10.67,8426967027355,Passion fruit cocktail,Goya,284 ml,64,16,en:spain
+Passion Fruit Syrup,5,10.17,8001780497839,Mixybar Passion Fruit Plus,Fabbri,1300 g,363,87,en:italy
+Peach,1,13.0,5000118047817,Peach Ice Tea,Lipton,500ml,13,3,en:united-kingdom
+Peach,2,12.5,6430056289731,35.5CL CELSIUS PEACH VIB,Celsius live fit,355ml,2.95775,0,"en:finland,en:france"
+Peach,3,12.5,5449000236623,fuze Tea Peach Hibiscus,FuzeTea,500 ml,19,4.3,"en:belgium,en:bulgaria,en:france,en:hungary,en:poland,en:romania,en:switzerland"
+Peach,4,12.0,9002490278229,The Summer Edition White Peach,Red Bull,250 ml,45,11,en:france
+Peach,5,11.5,6430056289779,Live Fit Sparkling Raspberry Peach Flavour,Celsuis,35.5cl,3,0,"en:france,en:spain"
+Peach Nectar,1,17.0,4056489158172,Peach Nectar,Solevita,1l,45,9.9,"en:bulgaria,en:hungary,en:romania"
+Peach Nectar,2,9.0,9006900014018,pfanner Peach,Pfanner,2l,47,11,"en:bulgaria,en:france,en:italy,en:romania"
+Peach Nectar,3,8.5,8410261653013,Peach Juice Drink,Don Simon,1.5l,44,10.5,"en:france,en:morocco"
+Peach Nectar,4,8.5,4099100224672,"Orange, Peach, Mango Juice Blend",Nature's Nectar,,50,10.833333333333,en:united-states
+Peach Nectar,5,4.0,8410707118670,Disfruta melocotón,"JUVER ALIMENTACION S.L., Juver",330ml,24,4.2,"en:morocco,en:spain"
+Peach Puree,1,14.5,0034742018047,Peaches in a peach puree,Wawona Frozen Foods,"907g, 32oz, 2lbs",57.142857142857,13.571428571429,en:united-states
+Peach Puree,2,13.5,0085239280720,apple peach fruit puree pouches,,,50,8.8888888888889,en:united-states
+Peach Puree,3,13.5,0052200011027,"Apple, Peach & Strawberry Puree",Beech-Nut,,60,11,"en:united-states,en:world"
+Peach Puree,4,13.0,4099100087574,apple banana peach with yogurt baby food puree,little Journey,4 oz. (113g),61.9469026548673,11.5044247787611,en:united-states
+Peach Puree,5,13.0,0023923320116,Organic Apple Peach Oatmeal Fruit & Grain Puree,Earth's Best,120 g,53.425,9.725,en:united-states
+Pear Puree,1,13.5,9300633268909,Apple Pear Puree,Macro,120 g,61,10.1,en:australia
+Pear Puree,2,13.0,4099100087468,apple pear spinach baby food puree,Little Journey,,53.097345132743,10.619469026549,en:united-states
+Pear Puree,3,12.5,4099100242843,pear mixed berry beet with flax baby food puree,little JOURNEY ORGANICS,4 oz. (113g),61.9469026548673,10.6194690265487,en:united-states
+Pear Puree,4,12.0,0052200011089,"Fruities On-The-G0, Banana, Pear & Sweet Potato Puree",Beech-Nut,,70.70707071,11.1111111111111,en:united-states
+Pear Puree,5,11.0,00286855,Organic pear & apple smooth puree,Sainsbury's,,57,7.1,en:united-kingdom
+Pilsner,1,17.0,4004160005338,Pilsner,Berliner,"0,5 l",40,0.5,en:germany
+Pilsner,2,13.5,8594404110110,Pilsner Urquell,PILSNER URQUELL,500 g,43,0.5,"en:czech-republic,en:germany,en:slovakia"
+Pilsner,3,13.5,4014388001036,Radeberger Pilsner,Radeberger,0.5l,41,0.5,en:germany
+Pilsner,4,13.5,4053400208527,Pilsner Alkoholfrei,Radeberger,500 ml,17,0.5,"en:germany,en:italy"
+Pilsner,5,13.5,41058145,Ur-Krostitzer Pilsner,Ur-Krostitzer,0.5l,40,0.5,en:germany
+Pineapple,1,15.5,0024000001645,Pineapple Chunks,"Del Monte, Del Monte Foods",350g,49.2,9.02,"en:france,en:germany,en:united-states"
+Pineapple,2,13.0,3503780004437,Granini pineapple imp,Granini,25 cl,45,11,en:france
+Pineapple,3,12.5,8711327576810,Twister Mini Pineapple Ananas,Ola,8x50ml,100,17,"en:france,en:germany"
+Pineapple,4,12.0,20093273,Pineapple juice. Saft Ananas Saft,Lidl,33.8 oz,50,11.5,"en:france,en:germany"
+Pineapple,5,3.0,3256220887991,Pur jus d'ananas,U,1 l,47,11,en:france
+Pineapple Chunk,1,16.0,0024000001645,Pineapple Chunks,"Del Monte, Del Monte Foods",350g,49.2,9.02,"en:france,en:germany,en:united-states"
+Pineapple Chunk,2,16.0,0038900004736,PINEAPPLE CHUNKS,Dole,567 g,57.3770491803279,12.2950819672131,"en:germany,en:united-states"
+Pineapple Chunk,3,15.0,0038900015862,Pineapple Chunks,Dole,,40.9836065573771,8.19672131147541,en:united-states
+Pineapple Chunk,4,14.5,0011110831415,Pineapple Chunks In Pineapple Juice,Kroger,122 g,57.3770491803279,12.2950819672131,en:united-states
+Pineapple Chunk,5,14.5,0038900004620,Pineapple Chunks in Heavy Syrup,Dole,123 g,89.4308943089431,20.3252032520325,en:united-states
+Pineapple Gum Syrup,1,18.0,5061029440180,Pineapple Gum Syrup,Liber & Co,,260,60,en:united-states
+Pineapple Gum Syrup,2,2.33,0038900022112,"Coconut granola topping + pineapple tidbits in sauce + coconut pudding protein parfait, coconut, pineapple",,,121,15.94,en:united-states
+Pineapple Juice,1,12.5,20093273,Pineapple juice. Saft Ananas Saft,Lidl,33.8 oz,50,11.5,"en:france,en:germany"
+Pineapple Juice,2,11.0,0024000001645,Pineapple Chunks,"Del Monte, Del Monte Foods",350g,49.2,9.02,"en:france,en:germany,en:united-states"
+Pineapple Juice,3,11.0,8410261642352,Pineapple & Coconut Juice Drink (1.5L),Don Simon,,18,4.3,en:france
+Pineapple Juice,4,4.0,0024000001669,Ananas Scheiben,Del Monte,140g,66,15,"en:belgium,en:france,en:germany,en:netherlands,en:switzerland"
+Pineapple Juice,5,4.0,3560070117345,Jus d’ananas,"Carrefour, Groupe Carrefour",1 l,46,11,"en:france,en:italy,en:spain"
+Pineapple Slice,1,16.0,0038900001438,Pineapple Slices,Dole,567 g,52.6315789473684,12.280701754386,"en:germany,en:united-states"
+Pineapple Slice,2,14.0,5000232825032,Pineapple slices,Princes,260 g,52.103,12,en:united-kingdom
+Pineapple Slice,3,13.0,5000232825230,Pineapple slices,Princes,,52,10,en:united-kingdom
+Pineapple Slice,4,13.0,00054379,Pineapple slices in juice,Sainsbury's,425 g (255 g),56,10.2,en:united-kingdom
+Pineapple Slice,5,13.0,6111069001267,Pineapple slices,,,64,16,en:france
+Pineapple Spear,1,16.0,0193968155216,Pineapple Spears,Member's Mark,42 oz,57.1428571428571,15.7142857142857,en:united-states
+Pineapple Spear,2,15.0,0717524513632,Pineapple spears,,,49.295774647887,7.0422535211268,en:united-states
+Pineapple Spear,3,15.0,0074641027061,Pineapple Spears,Country Fresh,,44,9.73,en:united-states
+Pineapple Spear,4,15.0,0077890251843,pineapple SPEARS,Wegmans,,49.2957746478873,10.71,en:united-states
+Pineapple Spear,5,15.0,0826766255771,Pineapple Spears,Renaissance Food Group  Llc,,50,10,en:united-states
+Pineapple Syrup,1,15.0,0024000001966,Pineapple Rings in syrup,Del Monte,435g,63,12,"en:france,en:germany,en:united-kingdom,en:united-states"
+Pineapple Syrup,2,14.5,0038900004620,Pineapple Chunks in Heavy Syrup,Dole,123 g,89.4308943089431,20.3252032520325,en:united-states
+Pineapple Syrup,3,11.0,0038900001438,Pineapple Slices,Dole,567 g,52.6315789473684,12.280701754386,"en:germany,en:united-states"
+Pineapple Syrup,4,9.0,0038900012441,Pineapple Slices,Dole,227 g,141.592920353982,12,"en:australia,en:new-zealand"
+Pineapple Syrup,5,8.0,5059512729492,Pineapple Chunks in Juice,Tesco,425g,51,12.2,en:united-kingdom
+Pineapple Wedge,1,16.0,0072036899507,Pineapple wedges,Harris Teeter,10 oz,500,64.285714285714,en:united-states
+Pineapple Wedge,2,16.0,0024000014140,Pineapple Wedges,Del Monte,122 g,45.672131147541,10.0819672131148,en:united-states
+Pineapple Wedge,3,16.0,0651433709987,Pineapple wedges,Dsd Merchandisers,8 oz,366.66666666667,76.666666666667,en:united-states
+Pineapple Wedge,4,16.0,0070327015933,Pineapple wedges,,8 oz,266.66666666667,53.333333333333,en:united-states
+Pineapple Wedge,5,16.0,0815569001791,Pineapple Wedges,Farmer's Own,30 oz,57.142857142857,10,"en:united-states,en:world"
+Pineau Des Charentes,1,12.0,3497800200063,Chipolatas au Pineau des Charentes,,,225,1.2,en:france
+Pineau Des Charentes,2,9.0,3304114231907,Pineau des Charentes,Moulin de la Grange,Vins et alcool,,,en:france
+Pineau Des Charentes,3,9.0,3044422100051,Pineau Des Charentes,Jules Gautret,75 cl,,,en:france
+Pineau Des Charentes,4,8.0,20445089,Pineau des Charentes,,,,,en:belgium
+Pineau Des Charentes,5,5.5,3560070815746,Monrillac pineau des charentes,"Carrefour, Monrillac","75 cl
+17% vol.",,,en:france
+Pink Grapefruit Juice,1,16.0,5053947928697,Pink grapefruit juice,Tesco,,38,7.6,en:united-kingdom
+Pink Grapefruit Juice,2,12.0,00173476,Pink Grapefruit High Juice Squash,Sainsbury's,,7,0.8,en:united-kingdom
+Pink Grapefruit Juice,3,11.5,00635974,Pink grapefruit juice with juicy bits,Sainsbury's,,35,7.2,en:united-kingdom
+Pink Grapefruit Juice,4,10.67,4048517742286,Pink Grapefruit,Granini,1000ml,37,8.2,en:germany
+Pink Grapefruit Juice,5,10.67,3045320104806,Pink Grapefruitsaft,Andros,1000 ml,35,7.9,"en:france,en:switzerland"
+Pink Grapefruit Soda,1,13.0,5060671000063,3 cents Pink Grapefruit Soda,,200ml,46,10.5,en:france
+Pink Grapefruit Soda,2,10.67,5000112626360,Pink Grapefruit,"Fanta, Coca-Cola",1.25l,3,0.4,en:germany
+Pink Grapefruit Soda,3,10.67,5060108454766,Sparkling pink grapefruit,Fever-Tree,500 ml,19,4.5,"en:australia,en:netherlands,en:united-kingdom"
+Pink Grapefruit Soda,4,10.67,5713794000136,Pink Grapefruit,NODA,330ml,19,3.9,en:france
+Pink Grapefruit Soda,5,10.67,5201309707149,Pink Grapefruit,Tuborg,6 x 330 ml,27,6.3,en:greece
+Plum,1,15.5,0096619983582,Dried Plums,Kirkland Signature,3.5 lbs,250,35,"en:france,en:united-states"
+Plum,2,15.0,03403112,BABY PLUM TOMATOES,Tesco,300 g,18,3.1,"en:united-kingdom,en:united-states"
+Plum,3,13.5,8076809582193,Plum Cake,Mulino Bianco,330g,393.939393939394,30,en:italy
+Plum,4,13.5,5900617015976,Crunchy Plum,,40 g,412,34,"en:france,en:morocco"
+Plum,5,13.5,8076809570275,PlumCake Integrale,Mulino Bianco Barilla,330 gr (10 x 33 gr),391,29,"en:france,en:italy"
+Q Half-And-Half,1,16.0,0071580002111,Half-and-half,United Dairy,1 Pint or 16 fl oz,133.33333333333,3.3333333333333,en:united-states
+Q Half-And-Half,2,15.0,0085239005989,Half-And-Half Ultra-Pasteurized,Target Stores,,67,6.67,en:united-states
+Q Half-And-Half,3,15.0,0813868020130,Ultra-Pasteurized Half-And-Half,Farmland,,133,0,en:united-states
+Q Half-And-Half,4,15.0,0085239622087,Half-and-half ultra-pasteurized,,,67,6.67,en:united-states
+Q Half-And-Half,5,15.0,0077741558275,Fresh half-and-half,,,133,3.33,en:united-states
+Q Milk,1,16.0,6111032009665,Semi-skimmed milk,Salim,470 ml,45,0,"en:france,en:morocco,en:united-states"
+Q Milk,2,5.5,3256540000698,Pains au lait,Pasquier,x10 (350g),353,11,"en:belgium,en:france,en:switzerland,en:united-kingdom,en:united-states"
+Q Milk,3,5.0,6111242100817,Le Lait demi écrémé,Jaouda,500 ml,45,0,"en:france,en:morocco,en:united-states"
+Q Milk,4,4.5,6111203006653,La Hollandaise Cheddar,la Hollandaise,,270,6,"en:france,en:morocco,en:united-states"
+Q Milk,5,4.0,6111259092495,Goldium crémeux,,1 kg,225,3,"en:france,en:morocco"
+Ramazzotti,1,13.0,4005971387323,Ramazzotti Aperitivo Rosato,"Pernod, Ramazzotti",700ml,191,,"en:germany,en:switzerland"
+Ramazzotti,2,9.0,8006550302016,Ramazzotti,Amaro,1l,,,en:germany
+Ramazzotti,3,9.0,11105008,Ramazzotti,Ramazzotti,700 ml,,,en:germany
+Ramazzotti,4,4.5,4006554301040,"Ramazzotti Amaro 0,7 LTR","Pernod Ricard, Ramazzotti","0,7l",,,en:germany
+Ramazzotti,5,4.0,4005971399432,Ramazzotti Crema Cappuccino,,,,,en:germany
+Raspberry,1,15.5,20000691,Raspberry conserve,Maribel,450g,239,57.1,"en:bulgaria,en:france,en:germany,en:united-states"
+Raspberry,2,13.5,3080216048543,Twist Raspberry,"Tourtel, TOURTEL Twist, Tourtel Twist Framboise",275 ml,28,4.9,"en:france,en:switzerland"
+Raspberry,3,13.5,3045320094084,Raspberry Conserve,Bonne Maman,370 g e,239,57,"en:france,en:united-kingdom"
+Raspberry,4,13.0,20276539,RASPBERRY fruit spread,"Maribel, Lidl Organic",260 g,250,56,"en:france,en:germany,en:italy"
+Raspberry,5,12.5,8410500023652,Protein Drink Raspberry Flavour,DANONE S.A.,300 g / 291 ml,84.3333333333333,5.2,"en:portugal,en:spain"
+Raspberry Syrup,1,17.0,5900397737594,Raspberry Syrup,Lowicz,400ml,311,78,"en:germany,en:ireland,en:united-kingdom"
+Raspberry Syrup,2,10.5,0047495013054,FIG BAR Raspberry,NATURE'S BAKERY,57 g,350.877192982456,33.33,"en:france,en:united-states,en:world"
+Raspberry Syrup,3,8.5,5010102244214,Lemon and raspberry,Robinsons,1L,5,0,en:united-kingdom
+Raspberry Syrup,4,8.5,4250519662763,Ultra vitamin syrup,Blue Raspberry Flavor,65ml,1,,en:germany
+Raspberry Syrup,5,7.5,4056489823452,Fruit Origins Peach & Raspberry,Lindhouse,1L,2,0.8,en:united-kingdom
+Red Chili Pepper,1,12.5,4003586002914,Kesselchips Sweet Chili & Red Pepper,funny-frisch,120g,490,4.2,en:germany
+Red Chili Pepper,2,11.0,5063089164655,"Chipotle chili, red pepper, tomato & herbe brisling sardines",Asda,105 g,260,0.5,en:united-kingdom
+Red Chili Pepper,3,10.17,0087703143210,Red pepper powder (coarse),Wang,227 g,330,0,en:france
+Red Chili Pepper,4,9.67,0011210600133,Tabasco Red Pepper Original Sauce,"McIlhenny Company, Tabasco",60 ml,16,0.1,"en:france,en:morocco"
+Red Chili Pepper,5,7.33,0860002359304,Mr bing mild chili crisp,Mr Bing,,625,6.25,"en:united-states,en:world"
+Rhum Agricole,1,13.5,3305108971007,Rhum blanc agricole,Bologne,1 l,214,,en:france
+Rhum Agricole,2,13.5,3267130032470,Rhum blanc agricole,Trois Rivières,70 cl,217,0,en:france
+Rhum Agricole,3,5.5,3255537505079,Rhum blanc agricole,Saint James,70 cl,,,"en:belgium,en:france"
+Rhum Agricole,4,5.5,3267130027933,Rhum ambré agricole,Trois Rivières,70 cl,,,"en:belgium,en:france"
+Rhum Agricole,5,5.5,3012993070776,Rhum blanc agricole,Dillon,70 cl,,,en:france
+Rhum Martinique Agricole,1,10.67,3267130032470,Rhum blanc agricole,Trois Rivières,70 cl,217,0,en:france
+Rhum Martinique Agricole,2,4.0,3107460004740,Rhum vieux agricole - Martinique,Clément,,,,en:france
+Rhum Martinique Agricole,3,2.67,3255537505079,Rhum blanc agricole,Saint James,70 cl,,,"en:belgium,en:france"
+Rhum Martinique Agricole,4,2.67,3267130027933,Rhum ambré agricole,Trois Rivières,70 cl,,,"en:belgium,en:france"
+Rhum Martinique Agricole,5,2.67,3012993070776,Rhum blanc agricole,Dillon,70 cl,,,en:france
+Rich Simple Syrup 2 1,1,11.67,0039059092223,Organic Maple Syrup Amber Rich,"B&G Foods North America  Inc., SpringTree",,366.666666666667,80,"en:united-states,en:world"
+Rich Simple Syrup 2 1,2,11.67,0053900020258,Pure Maple Syrup Amber Rich,"B&G Foods North America  Inc., Cary's",,350,88.33,"en:united-states,en:world"
+Rich Simple Syrup 2 1,3,11.67,0060501593821,Pure Maple Syrup Amber Rich,MacDonald's,,350,88.33,"en:united-states,en:world"
+Rich Simple Syrup 2 1,4,10.17,0833949000110,"Maple Syrup, Amber color, Rich Taste",The Maple Treat,540ml,210,50,"en:france,en:germany,en:world"
+Rich Simple Syrup 2 1,5,10.17,0041260332067,Grade A Amber Color Rich Taste Maple Syrup,Simple Truth Organic,,333.333333333333,90,"en:france,en:united-states,en:world"
+Salt,1,12.5,3609200010054,Rice crackers sea salt,N.A! Nature Addicts,85 g,429,0.8,"en:belgium,en:france,en:morocco"
+Salt,2,12.0,5060042641406,Sea salt & cider vinegar,Tyrell’s,150 g e,467,2.2,"en:france,en:netherlands,en:united-kingdom"
+Salt,3,10.5,3046920029674,Lindt Excellence A Touch of Sea Salt Dark,LINDT SPRUNGLI SAS,100 g,535,47.1,"en:belgium,en:denmark,en:france,en:germany,en:italy,en:morocco,en:netherlands,en"
+Salt,4,4.0,20267605,Cashews,Alesto,200 g,600,6.5,"en:austria,en:belgium,en:croatia,en:france,en:germany,en:hungary,en:italy,en:pol"
+Salt,5,4.0,5010029000016,Weetabix,Weetabix,430 g,354,4.2,"en:france,en:ireland,en:united-kingdom"
+Silver,1,13.5,0305730514262,Centrum Silver Men 50+,Centrum,275 Tablets,382.352941176471,5.88235294117647,en:united-states
+Silver,2,11.0,4088600061108,pickled Sweet Silver Skin Onions,Aldi,,54,10.5,en:united-kingdom
+Silver,3,8.0,6111248553549,silver,thon entier,,,,en:morocco
+Silver,4,5.0,0055991040160,The Big 16,Silver Hills,615 g,263.888888888889,4.16666666666667,"en:canada,en:france,en:united-states,en:world"
+Silver,5,4.0,5010067331509,Sugar,Silver spoon,1kg,400,100,en:united-kingdom
+Simple Syrup,1,11.0,0096619679133,Maple Syrup,Kirkland Signature,1000ml,366.66667,80,"en:canada,en:france,en:mexico,en:united-states"
+Simple Syrup,2,9.0,5010115902941,Golden Syrup,Lyle's,454 g,317,79,"en:france,en:sudan,en:united-kingdom"
+Simple Syrup,3,8.5,5407003034752,Bio agave syrup,SYRUP,10 ml,300,76,"en:belgium,en:france,en:germany,en:italy,en:morocco"
+Simple Syrup,4,8.5,5011273014903,Canadian maple syrup,Buckwud,250 g,271,61,"en:france,en:united-kingdom"
+Simple Syrup,5,8.5,4088600225425,Canadian Maple Syrup,Specially Selected,250 ml,348,82,"en:ireland,en:united-kingdom"
+Sli Peach,1,9.5,0852750003110,Fredericksburg Peach Tea,Texas Tea Sli.,,0,0.211416490486258,en:united-states
+Soda Water,1,9.0,8906017290774,Soda,Bisleri,750 ml,0,0,en:india
+Soda Water,2,8.0,3700703700500,Melon Flavoured Sparkling Water,DADA,250ml,15,3.5,en:france
+Soda Water,3,4.0,50112784,Lemon,,500 ml,19.2,4.4,"en:belgium,en:france,en:morocco,en:portugal,en:spain"
+Soda Water,4,4.0,3124480186850,INDIAN TONIC,Schweppes,33 cl,19,5.8,"en:belgium,en:france"
+Soda Water,5,4.0,8901764042911,Thums up,Thums Up,250 ml,39,9.5,en:india
+Soft Drink,1,6.0,42105220,Coca Cola,Coca-Cola,450 ml,42,10.6,"en:france,en:germany,en:italy,en:morocco,en:north-macedonia,en:switzerland,en:un"
+Soft Drink,2,5.5,5449000054227,Coca-Cola Original Taste,Coca-Cola,1 L,42,10.6,"en:algeria,en:armenia,en:austria,en:azerbaijan,en:belarus,en:belgium,en:bulgaria"
+Soft Drink,3,4.5,5449000000439,Coca Cola Original Taste 1.5L,Coca-Cola,1.5 L,45,11.2,"en:albania,en:algeria,en:austria,en:belgium,en:cote-d-ivoire,en:croatia,en:czech"
+Soft Drink,4,4.0,5449000000996,Coca-Cola Original,COCA-COLA SERVICES SA/NV,330 ml,44,10.9,"en:albania,en:austria,en:bulgaria,en:canada,en:georgia,en:ghana,en:india,en:ital"
+Soft Drink,5,4.0,54491472,Cola,Coca-Cola,500 ml,44,10.9,"en:austria,en:azerbaijan,en:belarus,en:belgium,en:bulgaria,en:croatia,en:czech-r"
+Sour Mix,1,17.0,20304096,sour Mix,MCENNEDY,1100 g,342,53.2,en:Česko
+Sour Mix,2,13.0,8413178372503,Naturall sour fruit mix,Vidal,180g,342,59,en:spain
+Sour Mix,3,12.5,5000169213520,Sour Cream and Chive Mix,Waitrose,150 g,477,2.8,en:united-kingdom
+Sour Mix,4,12.0,5059604645785,Sour Cream & Chive Protein Mix,Holland & Barrett,210g,410,1.66666666666667,"en:ireland,en:united-kingdom"
+Sour Mix,5,11.0,8718537588527,Jelly beans sweet & sour mix,HEMA,,355,68.5,en:france
+Strawberry,1,13.5,3045320094008,Strawberry Conserve,Bonne Maman,370 g,241,59,"en:france,en:ireland,en:switzerland,en:united-kingdom"
+Strawberry,2,13.5,5056138201807,Suckies Strawberry,The Collective,90 g,76,7.9,en:united-kingdom
+Strawberry,3,13.0,4056489467953,Strawberry Milk Product,Milbona,200g,71,5.5,"en:bulgaria,en:croatia,en:france,en:germany,en:greece,en:hungary,en:italy,en:lit"
+Strawberry,4,12.0,5900617002969,Granola fruit strawberry cranberry cherry,Sante,350 g,452,19,"en:france,en:morocco"
+Strawberry,5,12.0,4056489723233,High Protein Drink Strawberry Flavour,Milbona,350 gram,65,5.3,"en:france,en:greece,en:netherlands,en:portugal,en:romania,en:spain,en:united-kin"
+Strawberry Puree,1,13.5,5060107330368,Strawberry apples puree,Jensen & co,120 g,45,9.8,"en:france,en:united-kingdom"
+Strawberry Puree,2,12.5,8901499011039,Kellogg's Corn Flakes  Strawberry Puree,Kellogg's,21 g,381,32.5,en:india
+Strawberry Puree,3,12.0,0015000044992,Purees strawberry banana yogurt toddler baby food pouches,Gerber,,90.9091,17.1717,en:united-states
+Strawberry Puree,4,9.0,3023290453674,STRAWBERRY VANILLA,Nestlé,340 g (4 x 85 g),92.9411764705882,10.7058823529412,"en:france,en:united-kingdom"
+Strawberry Puree,5,8.0,3700036908574,Puree de pomme fraise,Naturalia,705 g,59,12,en:france
+Sugar Cane Juice,1,19.0,0016229106102,Sugar Cane Juice,"Foco, Thai Agri Foods Co.  Ltd.",350 ml,12.4114285714286,3.02,en:united-states
+Sugar Cane Juice,2,14.5,0041331027847,Goya sugar cane juice,Goya,,42.857142857143,3.4285714285714,en:united-states
+Sugar Cane Juice,3,12.0,0862938000008,"Finest Kind, 1960 Black Tea, Lemon Juice, Cane Sugar",Maine Original Tea Co,,304,71.01,en:united-states
+Sugar Cane Juice,4,11.17,0045583000122,100% Dehydrated Cane Juice,,,350,78,en:united-states
+Sugar Cane Juice,5,6.0,0011150094528,Tomato Basil Soup,Roundy's Select,245 g,17.2530612244898,1.83265306122449,en:united-states
+Sugar Cube,1,13.0,9012501006550,Brown Cane Cube Sugar,Agrana,500 g,400,100,"en:hungary,en:romania"
+Sugar Cube,2,12.0,03484706,ICE BREAKERS ICE CUBES Spearmint Sugar Free Gum,Ice Breakers,,250,0,en:united-states
+Sugar Cube,3,11.5,03454501,Ice Breakers Ice Cubes Arctic Grape Sugar Free Gum,Icebreakers,,217.391304347826,0,en:united-states
+Sugar Cube,4,11.5,0034000402618,Ice Breakers Ice Cubes Strawberry Lemonade Sugar Free Gum,Ice Breakers,,217,0,en:united-states
+Sugar Cube,5,9.0,0717067230010,Pure Cane Rough Cubes,"Béghin Say, La Perruche",,400,100,"en:united-states,en:world"
+Suze Agrumes,1,0.5,3047100227835,Suze Agrumes - Apéritif a Base De Vin - 1L - 15 %,Pernod,100 cl,,,en:france
+Sweetened Lime Juice,1,18.0,0071017048910,Sweetened lime juice,,,150,36.67,en:united-states
+Sweetened Lime Juice,2,18.0,0016600000739,Sweetened lime juice,,,20,40,en:united-states
+Sweetened Lime Juice,3,18.0,0070491351073,Sweetened Lime Juice,,,100,40,en:united-states
+Sweetened Lime Juice,4,18.0,0011110807342,Sweetened lime juice,,,11.25,30,en:united-states
+Sweetened Lime Juice,5,18.0,0085239261323,Sweetened lime juice,,,200,40,en:united-states
+T Activated Charcoal,1,15.0,0850009559005,"Iced Matcha Tea, Activated Charcoal",Cha Cha Matcha,11.5 fl oz,9,1.18,en:united-states
+T Activated Charcoal,2,15.0,0865504000235,"Water, activated charcoal",,,2,,en:united-states
+T Activated Charcoal,3,13.0,5060456320744,Restore activated charcoal,,,28,3.7,en:belgium
+T Activated Charcoal,4,12.0,0653341365415,"Vitox drinking vinegar, lemon, ginger, activated charcoal, cayenne pepper",,,12,2.34,en:united-states
+T Activated Charcoal,5,10.5,5060456320409,Dark Detox Cold Pressed Raspberry Activated Charcoal Drink,,,18,3.5,en:france
+T Apricot Preserves,1,10.5,3324499990060,"Les Comtes de Provence - Apricot Preserves, 350g (12.3oz) Jar",Les Comtes de Provence,350 g,175,42,en:france
+T Apricot Preserves,2,9.0,5014271300429,thick apricot,St. Dalfour,284 g,204,46,"en:czech-republic,en:france,en:italy,en:romania,en:united-kingdom"
+T Apricot Preserves,3,8.5,4335619167162,Apricot Bio Fruit Spread,Maribel,240 g,155,36.3,"en:france,en:italy"
+T Apricot Preserves,4,8.0,4056489593133,Reduced Sugars Apricot Fruit Spread,Maribel,400 g,107,24.3,"en:france,en:portugal"
+T Apricot Preserves,5,8.0,3045320094022,Bonne maman apricot extra jam,Bonne Maman,370 g,241,59,en:united-kingdom
+T Brown Sugar,1,15.5,0030000064412,Oatmeal Squares Brown Sugar,Quaker,411 g,392.857142857143,16.0714285714286,"en:france,en:united-states"
+T Brown Sugar,2,4.0,3165433724019,Cassonade pure canne,Daddy,750 g,400,100,en:france
+T Brown Sugar,3,4.0,3564700659076,Cassonade pure canne,"Marque Repère, Tablier Blanc",750 g,396,99,"en:france,en:netherlands"
+T Brown Sugar,4,4.0,5010044002552,Original Seeded Batch,Warburtons,800g,292.576419213974,2.6,"en:france,en:united-kingdom"
+T Brown Sugar,5,4.0,3560071462864,Cassonade,Carrefour,750 g,396,99,"en:france,en:italy,en:spain"
+T Cinnamon Syrup,1,13.0,3052911633393,Cinnamon Roll Syrup,Monin,,324,80.1,en:france
+T Cinnamon Syrup,2,12.0,0859100001307,Vanilla Cinnamon Chickpea Beverage with Maple Syrup,YoFiit,946 mL,33.3333333333333,1.25,en:canada
+T Cinnamon Syrup,3,10.5,0030000169001,Apple Cinnamon Rice Cakes,Quaker,"185 g (6,53 oz)",384.615384615385,23.0769230769231,en:united-states
+T Cinnamon Syrup,4,10.5,0016000103719,Chex Cinnamon gluten free,General Mills,12oz,400,20,en:united-states
+T Cinnamon Syrup,5,9.5,0851100003176,Junkless Cheyw Granola Bars Cinnamon Roll,"Junkless, Junkless Foods",6.6 oz (186 g),419.354838709677,19.3548387096774,en:united-states
+T Curry,1,14.0,3175681281936,Curry thaï,Céréal Bio,240g,107.5,1.5,en:france
+T Curry,2,13.0,3259011046300,CROQ'SOJA Curry et Pavot,Céréal Bio,200 g,182,1.9,en:france
+T Curry,3,12.5,3175681085398,Recette indienne quinoa et curry,Céréal Bio,220g,145,1.3,en:france
+T Curry,4,12.5,3487400006776,Riz au curry et légumes,Ben's Original,220 g,168,1.2,en:france
+T Curry,5,11.0,3248832940539,Poulet🐔 au Curry et Noix de Coco 🥥,"Weight Watchers, Weight Watchers",300 g,90,2.5,en:france
+T Demerara Syrup,1,15.0,0614409550167,Demerara Gum Syrup,Liber & Co,,300,73.3333333333333,en:united-states
+T Demerara Syrup,2,15.0,5061029440241,Demerara Gum Syrup,Liber,,289.241622574956,7.05467372134039,en:united-states
+T Demerara Syrup,3,15.0,0075496338210,Demerara Syrup,Angostura,,371.954621536173,87.9165469085499,en:united-states
+T Demerara Syrup,4,15.0,0070491367074,Demerara Syrup,Master Of Mixes,,304.326508529596,77.7723299575634,en:united-states
+T Demerara Syrup,5,15.0,0850074675082,Demerara Gum Syrup,Liber & Co,,273.333333333333,73.3333333333333,en:united-states
+T Ginger Juice,1,9.0,5060490010496,GINGER SHOTS,MOJU,420mL,47,8.6,en:united-kingdom
+T Ginger Juice,2,9.0,5949026105175,Bio Ginger Shot,Solevita,150 ml,35,7.9,en:romania
+T Ginger Juice,3,9.0,5410013809500,Lime ginger,Spa,40cl,12,2.6,en:belgium
+T Ginger Juice,4,9.0,96147450,fresh root ginger,"Booster, Muju",60ml,49,9.9,"en:france,en:united-kingdom"
+T Ginger Juice,5,9.0,00300339,GINGER DEFENCE,Marks & Spencers,100ml,41,9.3,"en:france,en:united-kingdom"
+T Ginger Syrup,1,15.0,0734027904705,Fiji Ginger Syrup,The Ginger People,,380,88,en:united-states
+T Ginger Syrup,2,15.0,0734027902701,Organic Ginger Syrup,Food Market Management  Inc.,,318.2759719065,74.5,en:united-states
+T Ginger Syrup,3,14.0,0077101031356,"Champion, Steam Ginger In Syrup",Mee Chun Canning Co.  Ltd.,,233,46.67,en:united-states
+T Ginger Syrup,4,13.0,5000169076057,Ginger in Syrup,Waitrose,,281,64,en:spain
+T Ginger Syrup,5,13.0,29075287,Ginger in Syrup,Marks & Spencers,,286,63.2,en:united-kingdom
+T Grade B Maple Syrup,1,16.0,0021130465378,Pure Grade A Maple Syrup,"Safeway  Inc., Signature Select",32 fl oz (946 mL),366.666666666667,86.6666666666667,"en:france,en:united-states"
+T Grade B Maple Syrup,2,15.0,0021130465101,PURE GRADE A MAPLE SYRUP,Signature Select,,367,86.67,"en:france,en:united-states"
+T Grade B Maple Syrup,3,13.5,0011110840431,Grade A Dark Color Robust Taste Maple Syrup,Simple Truth Organic,,350,88.33,"en:united-states,en:world"
+T Grade B Maple Syrup,4,13.5,0041260332067,Grade A Amber Color Rich Taste Maple Syrup,Simple Truth Organic,,333.333333333333,90,"en:france,en:united-states,en:world"
+T Grade B Maple Syrup,5,13.5,0765299000550,Maple valley organic maple syrup grade a amber,,,333.33333333333,80,en:united-states
+T Grenadine,1,14.0,3092718637064,Grenadine,Teisseire,60 cl,330,78,en:france
+T Grenadine,2,13.5,3092718637927,Sirop Grenadine Zéro,Teisseire,1000 ml,11,0.7,"en:belgium,en:france,en:netherlands"
+T Grenadine,3,13.5,3265266075019,Sirop de grenadine,"La Maison Guiot, La",700 ml,337,83.2,"en:belgium,en:france,en:germany"
+T Grenadine,4,12.0,4056489841234,Sirop grenadine zéro sucres,Lidl,,8,0.7,en:france
+T Grenadine,5,6.0,6111242100930,رايبي جودة,Jaouda,165g,75.3,9,"en:france,en:morocco,en:united-states"
+T Honey Syrup,1,15.0,0714706100109,Honey syrup,Broncolin,,285.71428571429,71.428571428571,en:united-states
+T Honey Syrup,2,13.0,20616779,ice cream with honey syrup,Eridanous,270 g (450 ml),177,27,en:france
+T Honey Syrup,3,11.0,0013764028418,OAT-RAGEOUS HONEY ALMOND,Dave's Killer Bread,7 oz (198 g),440,20,"en:united-states,en:world"
+T Honey Syrup,4,10.0,7503006359033,Apiario Reyna HONEY BEE LIQUID,APIARIO REYNA,11.8 OZ,348,80,en:united-states
+T Honey Syrup,5,9.0,0851100003336,Junkless Chewy Granola Bars Oats & Honey,"Junkless, Junkless Foods",6.6 oz (186 g),419.354838709677,19.3548387096774,en:united-states
+T Key Lime,1,16.0,0070470003214,key lime pie,Yoplait original,6 oz,82.3529411764706,11.1764705882353,en:united-states
+T Key Lime,2,16.0,0854074006105,KEY LIME SKYR,ICELANDIC PROVISIONS,150 g,93.3333333333333,6.66666666666667,en:united-states
+T Key Lime,3,16.0,0070470219882,key lime pie,Yoplait,5.6 OZ (158 g),63.2911392405063,2.1,en:united-states
+T Key Lime,4,15.5,0744473000463,Key Lime Coconut Yogurt,So Delicious,5.3oz,86.666666666667,10.666666666667,"en:united-states,en:world"
+T Key Lime,5,15.5,00603102,Key Lime Tea Cookies,Trader Joe's,10 oz,464.285714285714,42.8571428571429,en:united-states
+T Kummel,1,6.0,8003240064087,kummel ,cannamela,30 g,,,en:italy
+T Kummel,2,4.0,4005967533093,Dinkels kümmel,Rosengarten,100 g,359,1.7,en:luxembourg
+T Kummel,3,4.0,40279701,Kümmel gemahlen-Gewürz,Fuchs,60g,125,13,"en:germany,en:ireland"
+T Kummel,4,2.5,9100000832715,Knusper-sticks kümmel meersalz,Spar,,419,2.7000000476837,en:italy
+T Kummel,5,1.5,8023401099079,"Mini Bauern Schüttelbrot, Traditionell Mit Kümmel ...",Fritz & Felix,125g,352,1.4,"en:france,en:germany"
+T Lemon Juice,1,14.0,01180992,Lemon Juice,Sainsbury's,250 ml,11.5,0.9,en:united-kingdom
+T Lemon Juice,2,14.0,5018374023513,Lemon Juice,Tesco,500ml,26,1.4,"en:ireland,en:united-kingdom"
+T Lemon Juice,3,14.0,4088600099071,Lemon juice,Aldi,250 ml,20,0.5,"en:france,en:united-kingdom"
+T Lemon Juice,4,9.0,5015285811123,PLJ Lemon,Rayner's,500ml,4,0.4,en:united-kingdom
+T Lemon Juice,5,9.0,5010102113282,Barley Water Lemon,Robinsons,850 ml,18,3.8,"en:france,en:united-kingdom"
+T Lime Juice,1,16.0,0041409000062,Concord lime juicereconstitutedset,"Concord Foods, Concord Foods Lime Juice",4.5 FL OZ (133ml),0,0,en:united-states
+T Lime Juice,2,14.0,5000193140946,Lime Juice,Rose's,1 L,21.2,4.8,en:united-kingdom
+T Lime Juice,3,14.0,01703535,Lime juice,Sainsbury's,250ml,20,0,en:united-kingdom
+T Lime Juice,4,14.0,5051140152895,Tesco Lime Juice,Tesco,250ml,22,0.9,"en:france,en:united-kingdom"
+T Lime Juice,5,11.5,5059697265211,Lime 40% fruit juice from concentrate,Tesco,,1,0.1,en:united-kingdom
+T Maple Syrup,1,16.0,0096619679133,Maple Syrup,Kirkland Signature,1000ml,366.66667,80,"en:canada,en:france,en:mexico,en:united-states"
+T Maple Syrup,2,14.0,4056489774747,Maple Syrup,MCENNEDY,250ml,355,82.3,"en:bulgaria,en:france,en:germany,en:italy,en:romania,en:spain,en:united-kingdom"
+T Maple Syrup,3,14.0,5011273014903,Canadian maple syrup,Buckwud,250 g,271,61,"en:france,en:united-kingdom"
+T Maple Syrup,4,14.0,4088600225425,Canadian Maple Syrup,Specially Selected,250 ml,348,82,"en:ireland,en:united-kingdom"
+T Maple Syrup,5,14.0,4056489787136,Dark Maple Syrup,Maribel,250 ml,355,82,"en:bulgaria,en:lithuania,en:united-kingdom"
+T Nocino,1,11.5,0011246671923,A cooking connection selection nocino holiday glaze artisan recipe,,,188,43.75,en:united-states
+T Nocino,2,5.5,8012666500123,Nocino di Modena,"Carrefour, Terre d'Italia",0.5 l,,,en:italy
+T Nocino,3,5.0,8016676510080,Nocino riserva,,,,,en:italy
+T Nocino,4,5.0,8000330084215,Nocino,,,,,en:italy
+T Nocino,5,5.0,80044093,Nocino benvenuti,,,,,en:italy
+T Orgeat,1,14.0,3560071440114,SIROP Orgeat,"Carrefour, Carrefour Original",1 l,291,73,en:france
+T Orgeat,2,14.0,3242611000063,Sirop d'Orgeat,Eyguebelle,1 L,34,9,en:france
+T Orgeat,3,14.0,3265266075200,Sirop d'orgeat,Monin,70 cl,316,78.9,en:france
+T Orgeat,4,14.0,3564700003343,Sirop d'orgeat,"Marque Repère, Frucci",1 l,288,72,en:france
+T Orgeat,5,14.0,3596710455027,Sirop d'orgeat,Auchan,0.6 l,290,72,"en:france,en:world"
+T Pineapple Gum Syrup,1,15.0,5061029440180,Pineapple Gum Syrup,Liber & Co,,260,60,en:united-states
+T Pineapple Gum Syrup,2,2.83,0038900022112,"Coconut granola topping + pineapple tidbits in sauce + coconut pudding protein parfait, coconut, pineapple",,,121,15.94,en:united-states
+T Raspberry Syrup,1,14.0,5900397737594,Raspberry Syrup,Lowicz,400ml,311,78,"en:germany,en:ireland,en:united-kingdom"
+T Raspberry Syrup,2,11.0,0047495013054,FIG BAR Raspberry,NATURE'S BAKERY,57 g,350.877192982456,33.33,"en:france,en:united-states,en:world"
+T Raspberry Syrup,3,9.0,5010102244214,Lemon and raspberry,Robinsons,1L,5,0,en:united-kingdom
+T Raspberry Syrup,4,9.0,4250519662763,Ultra vitamin syrup,Blue Raspberry Flavor,65ml,1,,en:germany
+T Raspberry Syrup,5,8.0,4056489823452,Fruit Origins Peach & Raspberry,Lindhouse,1L,2,0.8,en:united-kingdom
+T Simple Syrup,1,11.0,0096619679133,Maple Syrup,Kirkland Signature,1000ml,366.66667,80,"en:canada,en:france,en:mexico,en:united-states"
+T Simple Syrup,2,9.0,5407003034752,Bio agave syrup,SYRUP,10 ml,300,76,"en:belgium,en:france,en:germany,en:italy,en:morocco"
+T Simple Syrup,3,9.0,5011273014903,Canadian maple syrup,Buckwud,250 g,271,61,"en:france,en:united-kingdom"
+T Simple Syrup,4,9.0,4088600225425,Canadian Maple Syrup,Specially Selected,250 ml,348,82,"en:ireland,en:united-kingdom"
+T Simple Syrup,5,9.0,4056489787136,Dark Maple Syrup,Maribel,250 ml,355,82,"en:bulgaria,en:lithuania,en:united-kingdom"
+T Strawberry,1,14.0,3045320094008,Strawberry Conserve,Bonne Maman,370 g,241,59,"en:france,en:ireland,en:switzerland,en:united-kingdom"
+T Strawberry,2,14.0,5056138201807,Suckies Strawberry,The Collective,90 g,76,7.9,en:united-kingdom
+T Strawberry,3,13.5,4056489467953,Strawberry Milk Product,Milbona,200g,71,5.5,"en:bulgaria,en:croatia,en:france,en:germany,en:greece,en:hungary,en:italy,en:lit"
+T Strawberry,4,12.5,5900617002969,Granola fruit strawberry cranberry cherry,Sante,350 g,452,19,"en:france,en:morocco"
+T Strawberry,5,12.5,4056489723233,High Protein Drink Strawberry Flavour,Milbona,350 gram,65,5.3,"en:france,en:greece,en:netherlands,en:portugal,en:romania,en:spain,en:united-kin"
+T Strawberry Preserves,1,11.0,0084380957444,Strawberry Fruit Spread,St. Dalfour,284g,202,48,"en:australia,en:canada,en:france,en:greece,en:new-zealand,en:portugal,en:singapo"
+T Strawberry Preserves,2,9.0,3045320094008,Strawberry Conserve,Bonne Maman,370 g,241,59,"en:france,en:ireland,en:switzerland,en:united-kingdom"
+T Strawberry Preserves,3,9.0,4088600090849,Classic Strawberry,Aldi,340g,252,60.3,en:united-kingdom
+T Strawberry Preserves,4,8.0,4006424022365,Strawberry Extra Jam,STUTE,430,154,2.4,"en:france,en:morocco,en:united-kingdom"
+T Strawberry Preserves,5,7.0,3045320094015,Bonne Maman Strawberry And Wild Strawberry 370G,Bonne Maman,370g,241,59,"en:france,en:united-kingdom"
+T Sugar,1,13.5,5411188124689,Oat No Sugars,Danone Belux nv,1l,44,0,"en:belgium,en:bulgaria,en:france,en:germany,en:greece,en:ireland,en:italy,en:net"
+T Sugar,2,13.5,5449000133328,Coca-Cola zero sugar,"COCA-COLA SERVICES SA/NV, Coke ZERO",1 L,0.3,0,"en:algeria,en:belarus,en:belgium,en:bulgaria,en:france,en:georgia,en:germany,en:"
+T Sugar,3,12.5,8410376009392,gullon fibre zero sugar free,GALLETAS GULLON S.A.,170 g,431,5,"en:bulgaria,en:chile,en:france,en:hungary,en:morocco,en:portugal,en:romania,en:s"
+T Sugar,4,6.0,6111180000392,سكر الفانيلين,Idéal,75g,392,89.4,"en:france,en:morocco,en:united-states"
+T Sugar,5,4.0,7311070032611,KRISPROLLS Complets,Krisprolls,425 g,400,1.1,"en:france,en:switzerland"
+T Vanilla Extract,1,14.0,5000254020323,Madagascan Vanilla Extract,Dr. Oetker,95ml,280,48,"en:france,en:united-kingdom"
+T Vanilla Extract,2,14.0,0025638710022,Pure Vanilla Extract,Nielsen-Massey,60 ml,405,6.3,"en:netherlands,en:united-kingdom"
+T Vanilla Extract,3,13.5,9300641001079,Organic vanilla bean extract,Tailor & Colledge,100ml,191,0,"en:france,en:germany,en:united-kingdom"
+T Vanilla Extract,4,8.0,0085981916014,Pure Vanilla Extract,Costco,473 mL (16 fl. oz.),,,"en:france,en:united-states"
+T Vanilla Extract,5,8.0,5352101434501,VANILLA Culinary Essence,Foster Clark's,,212,0,en:united-kingdom
+T Vanilla Syrup,1,16.0,0089036242806,Vanilla Syrup,Torani,25.4 Fl. Oz.,0,0,en:united-states
+T Vanilla Syrup,2,14.5,0761720051108,Light Corn Syrup with Real Vanilla,Karo,"16 fl oz, 1 pint, 473mL",292.682926829268,24.390243902439,"en:spain,en:united-states"
+T Vanilla Syrup,3,14.5,0089036442800,Vanilla Naturally Flavored Syrup,Torani,,0,0,en:united-states
+T Vanilla Syrup,4,14.5,0761720051405,Light corn syrup with real vanilla,"Ach Food Companies  Inc., Karo",32 fluid ounce,400,33.333333333333,en:united-states
+T Vanilla Syrup,5,14.0,5060175390752,Vanilla syrup,Sweet Freedom,350 g,278,61,en:united-kingdom
+Tabasco,1,14.5,0011210000018,16000085 Tabasco Pepper Sauce,"Mc. Ilhenny Co., Tabasco",60ml,16,0,"en:croatia,en:france,en:germany,en:ireland,en:italy,en:switzerland,en:united-sta"
+Tabasco,2,13.5,0011210115644,Tabasco Rojo,McIlhenny Company,60 ml,16,0,"en:belgium,en:spain"
+Tabasco,3,13.5,8714100903544,Tabasco Chipotle,"McIlhenny Company, Tabasco",60 ml,50,7.2,en:france
+Tabasco,4,13.0,0011210006508,Tabasco Habanero Sauce,Tabasco,60 ml,100,20.8,"en:australia,en:belgium,en:france,en:germany,en:luxembourg,en:morocco,en:switzer"
+Tabasco,5,12.0,0011210600133,Tabasco Red Pepper Original Sauce,"McIlhenny Company, Tabasco",60 ml,16,0.1,"en:france,en:morocco"
+Tabasco Sauce,1,15.0,0011210000018,16000085 Tabasco Pepper Sauce,"Mc. Ilhenny Co., Tabasco",60ml,16,0,"en:croatia,en:france,en:germany,en:ireland,en:italy,en:switzerland,en:united-sta"
+Tabasco Sauce,2,13.5,0011210006508,Tabasco Habanero Sauce,Tabasco,60 ml,100,20.8,"en:australia,en:belgium,en:france,en:germany,en:luxembourg,en:morocco,en:switzer"
+Tabasco Sauce,3,12.5,0011210600133,Tabasco Red Pepper Original Sauce,"McIlhenny Company, Tabasco",60 ml,16,0.1,"en:france,en:morocco"
+Tabasco Sauce,4,12.5,0011210694002,Tabasco Sweet & Spicy Sauce,Tabasco,256 ml,280,58,"en:germany,en:united-kingdom"
+Tabasco Sauce,5,12.0,0011210115255,Tabasco - Red Pepper Hot Sauce,"Avery Island LA, McIhenny Company, Tabasco",57ml,16,0.1,"en:france,en:united-kingdom"
+Tea,1,13.5,6923818812082,Green Tea,green tea,200 g,0.5,0.2,"en:france,en:morocco"
+Tea,2,13.5,3168930170549,Ice tea,Lipton,1250 ml,13,3,en:france
+Tea,3,13.0,3168930159896,Ice Tea Pêche,Lipton,330 ml,19,4.3,"en:france,en:reunion"
+Tea,4,13.0,3168930171058,Pêche Ice Tea,Lipton,1750 ml,19,4.3,en:france
+Tea,5,12.5,5449000232250,fuzetea saveur pêche 1l25,Fuze Tea,1.25 L,19,4.4,en:france
+Tomato Juice,1,17.0,4056489602873,Tomato juice,Baresa (Lidl),500g,23,3.6,"en:cyprus,en:greece"
+Tomato Juice,2,12.5,01268423,CHOPPED TOMATOES in tomato juice,Sainsbury's,400g,24,3.5,en:united-kingdom
+Tomato Juice,3,12.5,20164072,Chopped Tomatoes In Tomato Juice,simply...,400g,20,3,"en:france,en:united-kingdom"
+Tomato Juice,4,12.5,20164027,PEELED TOMATOES in tomato juice,Baresa,240g,27.5,3.625,"en:belgium,en:germany,en:switzerland,en:united-kingdom"
+Tomato Juice,5,9.0,5010061001613,CHOPPED TOMATOES,Napolina,400g,23.5,3.6,"en:france,en:united-kingdom"
+Tonic Water,1,13.5,5060108450546,MEDITERRANEAN TONIC WATER,Fever-Tree,500ml,34,7.9,"en:australia,en:france,en:netherlands"
+Tonic Water,2,13.5,5060108450508,Mediterranean Tonic Water,Fever-Tree,200ml,34,7.9,"en:australia,en:france,en:netherlands"
+Tonic Water,3,13.5,5060108450324,Indian tonic water,Fever-Tree,500 ml,15,3.8,"en:australia,en:germany,en:new-zealand,en:united-kingdom"
+Tonic Water,4,13.0,5449000133380,Schweppes Slimline Tonic Water,Schweppes,4 x 250 ml,2,0,"en:france,en:united-kingdom"
+Tonic Water,5,12.5,5060108450959,Fever-Tree premium Indian tonic water,Waitrose,8 x 150 ml,30,7.4,"en:australia,en:france,en:new-zealand,en:united-kingdom"
+Turmeric Syrup,1,5.0,0092825112211,Pudding Cake,Brookshire Grocery Company,,316,31.58,en:united-states
+Turmeric Syrup,2,3.5,0044300121119,La Choy Chicken Chow Mein,,,40,0.8,en:united-states
+Turmeric Syrup,3,3.5,9420055041925,qtr turmeric lemon ginger syrup,QUARTERPAST,,,,en:australia
+Twst Orange,1,13.5,55830454491260833,"Papa John's, Tropicana TWST Orange, 20 Oz",Papa John's,20 fl oz,10.1442169509865,2.19791367271375,en:united-states
+Twst Orange,2,13.5,300668542814104802657067210,"Papa John's, Tropicana TWST Orange, 20 Oz",Papa John's,20 fl oz,10.1442169509865,2.19791367271375,en:united-states
+Twst Orange,3,12.5,35125076445738966204385330,"Papa John's, Tropicana TWST Orange, 2 Liter",Papa John's,1 serving(s),1116,254,en:united-states
+Twst Orange,4,12.5,1567723704193254969728212,"Papa John's, Tropicana TWST Orange, 2 Liter",Papa John's,1 serving(s),1116,254,en:united-states
+Umeshu,1,11.0,0781682114017,Umeshu,"Choya, チョーヤ, 蝶矢",750 ml,,,en:united-states
+Umeshu,2,10.0,0781682114024,Umeshu,,,,,en:united-states
+Umeshu,3,6.0,0781682114796,Umeshu Fruit Liquer,Choya,,,,en:united-states
+Umeshu,4,5.5,49337037,Umeshu classic,Choya,50 ml,,,en:switzerland
+Umeshu,5,5.0,4014990030066,Boisson Umeshu Japonaise,Takara,750ml,,,en:france
+Vanilla Extract,1,13.5,5000254020323,Madagascan Vanilla Extract,Dr. Oetker,95ml,280,48,"en:france,en:united-kingdom"
+Vanilla Extract,2,13.5,0025638710022,Pure Vanilla Extract,Nielsen-Massey,60 ml,405,6.3,"en:netherlands,en:united-kingdom"
+Vanilla Extract,3,13.0,9300641001079,Organic vanilla bean extract,Tailor & Colledge,100ml,191,0,"en:france,en:germany,en:united-kingdom"
+Vanilla Extract,4,7.5,0085981916014,Pure Vanilla Extract,Costco,473 mL (16 fl. oz.),,,"en:france,en:united-states"
+Vanilla Extract,5,7.5,5352101434501,VANILLA Culinary Essence,Foster Clark's,,212,0,en:united-kingdom
+Vanilla Ice Cream,1,17.0,3415581101928,Vanilla Ice Cream,Häagen-Dazs,460 ml / 400g,251,18.8,"en:france,en:ireland,en:united-kingdom"
+Vanilla Ice Cream,2,16.0,8901030735097,Vanilla Ice Cream,Kwality Wall's,,224.528301886792,22.4528301886792,en:india
+Vanilla Ice Cream,3,12.5,00393645,Taste the Difference vanilla ice cream,"Sainsbury's, Taste the difference",480g,220.588235294118,17.5,en:united-kingdom
+Vanilla Ice Cream,4,9.5,8711327373105,Cookie Dough Vanilla Ice Cream with Chunks of Chocolate Chip Cookie Dough,Magnum ICC Global Services B.V.,406 g,273,25,"en:belgium,en:france,en:germany,en:greece,en:netherlands,en:spain"
+Vanilla Ice Cream,5,9.0,5036589250838,Vanilla Ice Cream,Yeo Valley,500mL,,,en:united-kingdom
+Vanilla Sugar,1,10.5,3175681245075,"Gerblé - Sugar Free Vanilla Filled Cookie, 185g (6.6oz)",Gerblé,185 g,455,0,en:france
+Vanilla Sugar,2,10.0,0818290018571,Greek Yogurt Vanilla Flavored,Chobani Zero Sugar,32oz,41.1764705882353,0,"en:mexico,en:united-states"
+Vanilla Sugar,3,10.0,0643843714507,Premier Protein Vanilla Shake,premier protein,11 ounces,49.1840821866013,0.307400513666258,"en:france,en:united-states"
+Vanilla Sugar,4,9.5,0041570054161,Almond Breeze Unsweetened Vanilla almondmilk,Blue Diamond,240 ml,12.5,0,en:united-states
+Vanilla Sugar,5,8.5,0041570056189,Almond Breeze almondmilk UNSWEETENED Vanilla,Blue Diamond,,10.4166666666667,0,"en:united-states,en:world"
+Vanilla Syrup,1,19.0,0089036242806,Vanilla Syrup,Torani,25.4 Fl. Oz.,0,0,en:united-states
+Vanilla Syrup,2,17.0,5060175390752,Vanilla syrup,Sweet Freedom,350 g,278,61,en:united-kingdom
+Vanilla Syrup,3,14.0,0761720051108,Light Corn Syrup with Real Vanilla,Karo,"16 fl oz, 1 pint, 473mL",292.682926829268,24.390243902439,"en:spain,en:united-states"
+Vanilla Syrup,4,14.0,0089036442800,Vanilla Naturally Flavored Syrup,Torani,,0,0,en:united-states
+Vanilla Syrup,5,14.0,0761720051405,Light corn syrup with real vanilla,"Ach Food Companies  Inc., Karo",32 fluid ounce,400,33.333333333333,en:united-states
+Water,1,13.0,8002270014901,S. Pellegrino Water,San Pellegrino,1 L,0,0,"en:belgium,en:france,en:italy,en:latvia,en:luxembourg,en:netherlands,en:switzerl"
+Water,2,6.5,6111035003035,Oulmes natural carbonated water,Oulmès,1L,,,"en:france,en:morocco,en:united-states"
+Water,3,6.0,6111252421568,اكوافينا,AQUAFINA,33cl,0,0,"en:france,en:morocco,en:united-states"
+Water,4,6.0,42104964,Ciel,Ciel,33cl,0,0,"en:italy,en:morocco,en:united-states"
+Water,5,5.5,6111035001635,Ain Atlas,Ain Atlas,1.5 L,0,0,"en:morocco,en:united-states"
+White Grapefruit Juice,1,19.0,0041268112210,White Grapefruit Juice,"Hannaford, Hannaford Bros. Co.",64 fl Oz (2 QT),16.1969330650752,2.99254400054103,en:united-states
+White Grapefruit Juice,2,18.0,0074807252948,White Grapefruit Juice,"White Rose, White Rose Food Corp.",,42,10.42,en:united-states
+White Grapefruit Juice,3,14.5,0011213045931,100% juice white grapefruit,Spartan,,42,10,en:united-states
+White Grapefruit Juice,4,14.5,0021130314119,100% white grapefruit juice,"Safeway Kitchens, Safeway  Inc.",,42,8.75,en:united-states
+White Grapefruit Juice,5,14.5,0031200330055,"100% Juice, White Grapefruit","Ocean Spray, Ocean Spray Cranberries  Inc.",,36,6.77,en:united-states
+Worcestershire Sauce,1,19.0,0051600000013,Worcestershire Sauce,Lea & Perrins,10 fl oz,31.44654,6.91824,en:united-states
+Worcestershire Sauce,2,19.0,5000111001540,Worcestershire sauce,Lea & Perrins,296 ml,100,19,"en:belgium,en:denmark,en:france,en:mexico,en:united-states"
+Worcestershire Sauce,3,17.0,5000111041836,Worcestershire Sauce,Lea & Perrins,150 ml,96,18.8,"en:france,en:germany,en:united-kingdom"
+Worcestershire Sauce,4,17.0,5000111041843,Worcestershire Sauce,Lea & Perrins,290ml,96,18.8,"en:france,en:germany,en:ireland,en:spain,en:united-kingdom"
+Worcestershire Sauce,5,17.0,20635732,Worcestershire Sauce,BATTS,150 ml,114,22.3,"en:france,en:germany,en:switzerland"
+Zucca,1,13.0,20284404,Tortelloni con zucca,"Chef Select, Italiano",250 g,286,7.5,"en:france,en:spain"
+Zucca,2,12.5,4335619029682,Medaglioni alla zucca lidl,"Vemondo, Lidl",250 gr,259,4.7,"en:germany,en:italy"
+Zucca,3,12.0,8002590076870,Cornetti zucca carota e arancia,Misura,308 g,380,22,en:italy
+Zucca,4,11.0,8027890010386,Mini burger vegetale con zucca e carote,kioene,200 g,113.5,3.2,en:italy
+Zucca,5,10.5,20047429,Burger Vegetali Con Semi Di Lino E Zucca,Vemondo,160 g,268.75,0.6,"en:finland,en:italy"
+Acid Phosphate,1,6.0,0011110134905,Crunch Cake,King Soopers,78 g,203.794871794872,26.2948717948718,en:united-states
+Acid Phosphate,2,5.5,0030223010234,Classic Italian Sandwich,Ahold,220 g,234.940909090909,1.85909090909091,en:united-states
+Acid Phosphate,3,5.0,0011150111478,Deluxe Shells & Cheese,Roundy's,113 g,275.43695656008,3.12174817898023,en:united-states
+Acid Phosphate,4,5.0,0018894363644,Deluxe Shells & Cheddar,Big Y Foods  Inc.,113 g,276.407079646018,3.13274336283186,en:united-states
+Acid Phosphate,5,5.0,0021130506033,Shells & Cheese Dinner,"Safeway  Inc., Safeway Kitchens",113 g,318.58407079646,3.53982300884956,en:united-states
+Activated Charcoal,1,14.5,0850009559005,"Iced Matcha Tea, Activated Charcoal",Cha Cha Matcha,11.5 fl oz,9,1.18,en:united-states
+Activated Charcoal,2,14.5,0865504000235,"Water, activated charcoal",,,2,,en:united-states
+Activated Charcoal,3,12.5,5060456320744,Restore activated charcoal,,,28,3.7,en:belgium
+Activated Charcoal,4,11.5,0653341365415,"Vitox drinking vinegar, lemon, ginger, activated charcoal, cayenne pepper",,,12,2.34,en:united-states
+Activated Charcoal,5,10.0,5060456320409,Dark Detox Cold Pressed Raspberry Activated Charcoal Drink,,,18,3.5,en:france
+Agave Syrup,1,17.0,4047247992978,Agave syrup,Aldi,500g 360ml,304,73,en:france
+Agave Syrup,2,13.5,5407003034752,Bio agave syrup,SYRUP,10 ml,300,76,"en:belgium,en:france,en:germany,en:italy,en:morocco"
+Agave Syrup,3,10.5,0096619381555,Organic Blue Agave,Kirkland Signature,36 onz,285.714285714286,76.1904761904762,"en:france,en:mexico,en:spain,en:united-states"
+Agave Syrup,4,9.0,5060069170033,Agave Nectar,the-groovy-food-company,250 ml,298,66.11,en:united-kingdom
+Agave Syrup,5,9.0,4335619041257,Agave Dicksaft,Maribel,490g,305,75,"en:germany,en:netherlands"
+Agua Fresca,1,15.5,0025000131349,aguas frescas hibscus,Minute Maid,16fl oz (473mL),18.75,4.5833333333333,en:united-states
+Agua Fresca,2,14.5,0754177502538,Aguas frescas Maracugá,Klass,,81.818181818182,95.454545454545,en:united-states
+Agua Fresca,3,14.5,0025000131387,AGUAS FRESCAS MANGO Juice Beverage,Minute Maid,16fl oz (473mL),19.841619781654,4.40924884036755,en:united-states
+Agua Fresca,4,14.5,0195893525911,Horchata Agua Fresca,Salud,,375,25,en:united-states
+Agua Fresca,5,14.0,0754177508202,Cucumber limeade aguas frescas,Klass,,500,0,en:united-states
+Apple Slice,1,16.0,0882266110026,Apple Slices,Peterson Farms,57 g,52.6315789473684,6,"en:united-states,en:world"
+Apple Slice,2,15.5,0732313001701,Sweet Apple Slices,Crunch Pak,14 oz,173.913043478261,9.28571428571429,en:united-states
+Apple Slice,3,14.5,0085239276747,Freeze-Dried Apple Slices,Good & Gather,,342.85714285714,82.857142857143,en:united-states
+Apple Slice,4,14.0,0085239276730,Freeze-Dried Cinnamon Apple Slices,Good & Gather,,342.857142857143,80,en:united-states
+Apple Slice,5,13.0,5000168036991,Fruit Slices - Apple,Go Ahead,174g (4x3x14.5g),372.413793103448,25.6,"en:cyprus,en:united-kingdom"
+Apricot Preserves,1,10.0,3324499990060,"Les Comtes de Provence - Apricot Preserves, 350g (12.3oz) Jar",Les Comtes de Provence,350 g,175,42,en:france
+Apricot Preserves,2,9.0,5014271300429,thick apricot,St. Dalfour,284 g,204,46,"en:czech-republic,en:france,en:italy,en:romania,en:united-kingdom"
+Apricot Preserves,3,8.0,4335619167162,Apricot Bio Fruit Spread,Maribel,240 g,155,36.3,"en:france,en:italy"
+Apricot Preserves,4,7.5,4056489593133,Reduced Sugars Apricot Fruit Spread,Maribel,400 g,107,24.3,"en:france,en:portugal"
+Apricot Preserves,5,7.5,3045320094022,Bonne maman apricot extra jam,Bonne Maman,370 g,241,59,en:united-kingdom
+Brandied Cherry,1,11.5,4710250480434,Brandied Black Cherry Ice Cream,Lucky Royal Co. Ltd.,,284.444444444444,24.8888888888889,en:taiwan
+Brown Sugar,1,15.0,0030000064412,Oatmeal Squares Brown Sugar,Quaker,411 g,392.857142857143,16.0714285714286,"en:france,en:united-states"
+Brown Sugar,2,4.0,3560071462864,Cassonade,Carrefour,750 g,396,99,"en:france,en:italy,en:spain"
+Brown Sugar,3,4.0,5410256700008,Cassonade Graeffe,"Raffinerie Tirlemontoise, Tirlemont",1 kg,385,94,"en:belgium,en:france"
+Brown Sugar,4,3.5,3165433724019,Cassonade pure canne,Daddy,750 g,400,100,en:france
+Brown Sugar,5,3.5,3564700659076,Cassonade pure canne,"Marque Repère, Tablier Blanc",750 g,396,99,"en:france,en:netherlands"
+Candied Ginger,1,17.0,4056489607342,Candied ginger,Alesto,100 g,343,75.6,en:slovenia
+Candied Ginger,2,15.5,00586009,Uncrystallized. Candied ginger,Trader Joe's,8 oz,350,77.5,"en:france,en:united-states"
+Candied Ginger,3,13.0,5051007115889,Ginger Candied,Tesco,,376,93,en:czech-republic
+Candied Ginger,4,9.5,0716270001660,Ginger Crystallized In Dark Chocolate,Chocolove,3.2 g,500,40,"en:india,en:united-states,en:world"
+Candied Ginger,5,8.5,5010392005236,Crystallised stem ginger,Opies,200g,362,88,en:united-arab-emirates
+Cilantro Leaf,1,14.5,0646670318511,"Cilantro Leaf, Organic",Sprouts Farmers Market,,0,,"en:united-states,en:world"
+Cilantro Leaf,2,5.5,50019786,cilantro coriander leaf,Schwartz,7g,,,en:european-union
+Cilantro Leaf,3,4.5,0089836183248,Organic Cilantro Leaf,Frontier Co-op,,,,en:world
+Cilantro Leaf,4,4.5,0046567037509,Organic Cilantro Leaf,Raley's Purely Made,,,,en:world
+Cinnamon,1,15.0,0018627116011,organic cinnamon harvest,Kashi,510 g,200,9,en:united-states
+Cinnamon,2,14.5,0860479001522,Cinnamon Toast Protein Cereal,Catalina Crunch,225 g,416.666666666667,0,"en:united-states,en:world"
+Cinnamon,3,13.5,0850017468993,Catalina Crunch Cinnamon Toast Protein Cereal,Catalina Crunch,24 oz,416.666666666667,0,en:united-states
+Cinnamon,4,13.0,0819562022791,nut granola blueberry cinnamon sweet & crunchy,"Snacks Generation LLC, nútrail",624g,533.33333,6.66667,en:united-states
+Cinnamon,5,12.5,8410376040920,GULLÓN  Cinnamon Crips imp,Gullón,235 g,463,21,"en:bulgaria,en:france,en:morocco"
+Cocoa Powder,1,4.0,8445290157348,Nesquik,Nesquik,390g,386,75.1,"en:france,en:germany,en:morocco,en:portugal,en:spain"
+Cocoa Powder,2,3.0,6111017007013,Caobel,Aiguebelle,,366,79.9,en:morocco
+Cocoa Powder,3,-4.0,3033710065783,Le Chocolat,"Nestlé, Le chocolat",500 g,,,"en:belgium,en:france,en:guadeloupe,en:martinique,en:new-caledonia,en:reunion"
+Cocoa Powder,4,-4.0,3034470003107,Benco Original,Benco,400g,,,en:france
+Cocoa Powder,5,-4.0,3664346305983,Poulain,Poulain,250 g,,,"en:france,en:galmudug,en:morocco"
+Coriander Leaf,1,17.0,5010251607526,Coriander Leaf,"Morrisons, Morrison’s",10 g,38,0,en:united-kingdom
+Coriander Leaf,2,13.5,8906081380692,Coriander Leaf Spice Mix Powder,Swetha,,59.0344168260038,0,en:united-states
+Coriander Leaf,3,11.0,5060190390041,Smoked mackerel paté with coriander leaf and lemon,,115 g,373,0.3,en:united-kingdom
+Coriander Leaf,4,10.0,00221153,Coriander leaf,Sainsbury's,1pcs,,,"en:germany,en:united-states"
+Coriander Leaf,5,9.0,5052449065930,Coriander Leaf,Asda,13g,,,en:united-kingdom
+Cranberry Juice,1,16.0,20913403,Cranberry juice,Lidl,,9.33333333333333,1.53333333333333,en:ireland
+Cranberry Juice,2,15.5,0096619596447,Cranberry Juice Blend,Kirkland Signature Ocean Spray,2 x 96 fl oz,41.6667,10,"en:france,en:united-states"
+Cranberry Juice,3,15.0,0031200023339,Zero Sugar Cranberry Juice,Ocean Spray,64 oz,2.08333333333333,0,en:united-states
+Cranberry Juice,4,14.5,0031200200310,Diet Cranberry Flavored Juice Drink,Ocean Spray,1.89L,2.08333333333333,0.416666666666667,en:united-states
+Cranberry Juice,5,14.5,0031200034694,100% Juice Cranberry,Ocean Spray,,41.66667,23,en:united-states
+Cucumber Slice,1,14.5,0038259109250,Cucumber sandwich slices,,,89,21.43,en:united-states
+Cucumber Slice,2,12.5,0071450160231,"Sechler's, Cucumber Slices, Sweet Bread & Butter",Ralph Sechler & Son Inc.,,107,25,en:united-states
+Cucumber Slice,3,12.5,3703292254828389239233,"Jason's Deli, Cucumber Slice, For Salad Bar",Jason's Deli,1 serving(s),4,,en:united-states
+Cucumber Slice,4,11.5,9313839008651,Sandwich Stackers Long-Cut Cucumber Slices,,,44.666666666667,9.5,en:australia
+Cucumber Slice,5,11.5,4061463083654,Bread & Butter Cucumber Slices,Deli Originals,,62.938177182919,12.6666666666667,en:australia
+Curry,1,13.5,3175681281936,Curry thaï,Céréal Bio,240g,107.5,1.5,en:france
+Curry,2,12.5,3259011046300,CROQ'SOJA Curry et Pavot,Céréal Bio,200 g,182,1.9,en:france
+Curry,3,12.0,3175681085398,Recette indienne quinoa et curry,Céréal Bio,220g,145,1.3,en:france
+Curry,4,12.0,3487400006776,Riz au curry et légumes,Ben's Original,220 g,168,1.2,en:france
+Curry,5,10.5,3248832940539,Poulet🐔 au Curry et Noix de Coco 🥥,"Weight Watchers, Weight Watchers",300 g,90,2.5,en:france
+Curry Leaf,1,18.0,0859398005773,Curry leaf,,,0.30769230769231,0,en:united-states
+Curry Leaf,2,13.5,8906046144925,Curry leaf powder organic spices,,,250,0,en:united-states
+Curry Leaf,3,12.5,0060383080310,Banana Leaf Panang Curry Shrimp,President's Choice,2 x 200g (400g),90,3,en:canada
+Curry Leaf,4,12.0,5021185200059,Coconut Curry Leaf Sauce,Hertz’s,,112,1.7,en:united-kingdom
+Curry Leaf,5,11.0,0746160759081,"Lentil, Pea and Curry Leaf Burgers",,,187,2.4,en:australia
+Egg Yolk,1,13.5,5060156990476,Rich Yolk Eggs,St. Ewe,288 g,131,0,en:united-kingdom
+Egg Yolk,2,12.0,4056489198871,BRITISH GOLDEN YOLK FREE RANGE EGGS,Deluxe,328 g,131,,"en:germany,en:united-kingdom"
+Egg Yolk,3,12.0,5063334003289,Golden Yolk Free Range British Eggs,Taste The Difference,656g,143,0,en:united-kingdom
+Egg Yolk,4,12.0,5063089593479,Free Range 6 Golden Yolk Eggs,Exceptional,328 g,114.814814814815,,en:united-kingdom
+Egg Yolk,5,11.0,4088600141596,Free Range 6 Golden Yolk Eggs,Waitrose & Partners,6 Pack,131,0,en:united-kingdom
+Elderflower,1,16.0,3092718638986,Elderflower,Teisseire Zero,,2,0.5,"en:france,en:germany,en:united-kingdom"
+Elderflower,2,13.5,5070000120706,Elderflower Mint,Trip,250 ml,8,1.5,en:united-kingdom
+Elderflower,3,13.5,5060054134323,Elderflower Lemonade,Cawston Press,330ml,19,3.9,"en:belgium,en:united-kingdom"
+Elderflower,4,13.0,5034033000220,APPLE + ELDERFLOWER,VIT-HIT,500 ml,7,1.3,"en:belgium,en:france,en:ireland,en:luxembourg,en:mauritius,en:united-kingdom"
+Elderflower,5,12.5,5022019010202,belvoir farm elderflower cordial,Belvoir,500ml,17,4.2,"en:australia,en:france,en:united-kingdom"
+Espresso,1,17.0,3560071492755,Espresso,"Carrefour BIO, Carrefour",100 g,0,,"en:france,en:spain"
+Espresso,2,17.0,8003753900469,Espresso,Illy,250g,1,0,"en:france,en:italy,en:netherlands"
+Espresso,3,13.5,8480000111234,Espresso Creme,MERCADONA,80 g,285,0,en:spain
+Espresso,4,13.0,8711000705162,Café l’Or Espresso,L\'or espresso,260 g,1,0,en:france
+Espresso,5,12.5,8711000547281,Espresso Delizioso Intensity 5,L'Or,156 g (30 pcs),1,0,en:france
+Fine Sugar,1,14.0,0072100024002,Extra Fine Granulated Pure Cane Sugar,Imperial Sugar,10 lb,30,8,"en:france,en:united-states,en:world"
+Fine Sugar,2,11.5,01646016,Reduced Sugar Fine Cut Marmalade,Sainsbury's,,170,41.3,"en:france,en:united-kingdom"
+Fine Sugar,3,8.5,0061232200545,Fine Milled Oatcakes,nairn's,4 pouches of 8 oatcakes (250 g),514.285714285714,0.9,en:united-kingdom
+Fine Sugar,4,8.5,0061232202952,Fine Milled Oatcakes,Nairn's,218 g,466,0.7,"en:france,en:united-kingdom"
+Fine Sugar,5,8.5,9310061550101,Fine Desiccated Coconut,McKenzie's,250g,632,1.5,en:australia
+Ginger Juice,1,9.0,5060490010496,GINGER SHOTS,MOJU,420mL,47,8.6,en:united-kingdom
+Ginger Juice,2,9.0,5410013809500,Lime ginger,Spa,40cl,12,2.6,en:belgium
+Ginger Juice,3,9.0,00300339,GINGER DEFENCE,Marks & Spencers,100ml,41,9.3,"en:france,en:united-kingdom"
+Ginger Juice,4,8.5,5949026105175,Bio Ginger Shot,Solevita,150 ml,35,7.9,en:romania
+Ginger Juice,5,8.5,96147450,fresh root ginger,"Booster, Muju",60ml,49,9.9,"en:france,en:united-kingdom"
+Ginger Slice,1,15.5,0030684017285,Unsulphured Ginger Slices,Restaurant Item,28 g,1310.2171114129,226.776486357784,en:united-states
+Ginger Slice,2,15.5,0041130599323,Crystallized Ginger Slices,"Supervalu, Supervalu  Inc.",40 g,925,206.25,en:united-states
+Ginger Slice,3,14.5,0727915153378,Dried Ginger Slices,,,375,75,en:united-states
+Ginger Slice,4,14.5,0015953702086,"Hawaii's, Ginger Slices",Nature's World Llc,,357,71.43,en:united-states
+Ginger Slice,5,14.5,0064777813454,Crystallized Ginger Slices,Johnvince Foods,,350,75,en:united-states
+Grape,1,14.0,0041800501502,CONCORD GRAPE JELLY,Welch's,1,250,50,en:united-states
+Grape,2,13.0,10066140,Red seedless grapes,Tesco,500 g,73,17,en:united-kingdom
+Grape,3,13.0,01041859,Red Seedless Grapes,Sainsbury's,500g,70,16.2,en:united-kingdom
+Grape,4,13.0,20239305,Mixed Seedless Grapes,"Lidl, Oaklands",500 g,60,15,"en:germany,en:united-kingdom"
+Grape,5,12.5,6111251751338,Anti-Ox Nectar Red Grapes,VALENCIA ESSENTIEL,1 l,55.2,8,"en:france,en:morocco"
+Grapefruit Peel,1,13.0,0863473000362,"Grapefruit, Hibiscus & Orange Peel Kombucha",Elxir Kombucha,,19.7183098591549,4.22535211267606,en:united-states
+Grapefruit Peel,2,-1.5,3585804000090,"Kusmi Tea 1867 Prince Vladimir black tea, orange peel, essential oils of bergamot, grapefruit and lime, flavouring","Kusmi Tea, Kusmi Tea 1867",125g,,,"en:france,en:germany,en:guadeloupe"
+Grapefruit Slice,1,16.0,0810004957176,Grapefruit slices,,8 oz,333.33333333333,60,en:united-states
+Grapefruit Slice,2,16.0,0771665870825,Grapefruit Slice,Mondoux,,350,65,en:canada
+Grapefruit Slice,3,14.5,0023637427965,Grapefruit jelly slices,,,333,30.95,en:united-states
+Grapefruit Slice,4,10.0,0850065835105,Grapefruit Spritz,Slice,,9.85915492957746,1.12676056338028,en:united-states
+Grapefruit Slice,5,6.5,0258648501261,Gummy grapefruit slices,,,,,en:united-states
+Guava Nectar,1,17.0,5601151968864,Guava Nectar,Compal,5 x 200 ml,18,4,en:portugal
+Guava Nectar,2,17.0,4068706652486,Guava Nectar,Rio d'Oro,1l,46,10.2,en:france
+Guava Nectar,3,17.0,0067311268345,Guava Nectar,Del Monte,960ml,52,12.8,en:canada
+Guava Nectar,4,13.0,4056489439660,Pink guava fruit nectar,"Latin American Style, Lidl",1 l,49,11.3,"en:czech-republic,en:finland"
+Guava Nectar,5,9.5,4099100061482,Guava Mango Juice,Nature's Nectar,,45.8333,10.4167,en:united-states
+Hellfire Habanero Shrub,1,8.0,0856972005235,Hellfire Habanero Shrub,Bittermens,,,,"en:france,en:world"
+Jack Daniel's,1,13.5,3099873045369,Jack Daniel's No.7,Jack Daniel's,1 L,2190,,en:france
+Jack Daniel's,2,13.5,5099873017623,Jack daniel's pomme,Jack Daniel's,700ml,70,40,"en:france,en:germany"
+Jack Daniel's,3,7.0,5099873045367,Whisky  40% Jack Daniel‘s Tennessee Whiskey,"Jack Daniel's, Jack Daniel Destillery, Jack Daniel's",1000g,217,0,"en:bulgaria,en:france,en:germany,en:slovakia"
+Jack Daniel's,4,5.5,5099873089798,Jack Daniel's Whiskey,"Jack Daniel's, Jack Daniel's Old No. 7",700 ml,,,"en:belgium,en:bulgaria,en:france,en:germany,en:slovakia,en:united-kingdom"
+Jack Daniel's,5,5.0,0082184090466,Tennessee Whiskey,Jack Daniel's,,65,,"en:morocco,en:united-states"
+Jalapeno Slice,1,16.0,0009300000116,Jalapeno Slices,Mt. Olive,28 g,17.8571428571429,3.57142857142857,en:united-states
+Jalapeno Slice,2,15.0,0041268165131,Jalapeno slices,,,18,3.57,en:united-states
+Jalapeno Slice,3,14.0,0054100006769,"Vlasic, jalapeno pepper slices, hot, hot",Vlasic,12fl oz,18,0,en:united-states
+Jalapeno Slice,4,14.0,0009300002929,Sweet Heat Jalapeno Slices,Mt. Olive,,142.857142857143,32.142857142857,en:united-states
+Jalapeno Slice,5,13.5,5412514937188,Green jalapeno slices,Poco Loco,225 g,22,0.5,en:belgium
+Key Lime,1,15.5,0070470003214,key lime pie,Yoplait original,6 oz,82.3529411764706,11.1764705882353,en:united-states
+Key Lime,2,15.5,0854074006105,KEY LIME SKYR,ICELANDIC PROVISIONS,150 g,93.3333333333333,6.66666666666667,en:united-states
+Key Lime,3,15.5,0070470219882,key lime pie,Yoplait,5.6 OZ (158 g),63.2911392405063,2.1,en:united-states
+Key Lime,4,15.0,0744473000463,Key Lime Coconut Yogurt,So Delicious,5.3oz,86.666666666667,10.666666666667,"en:united-states,en:world"
+Key Lime,5,15.0,00603102,Key Lime Tea Cookies,Trader Joe's,10 oz,464.285714285714,42.8571428571429,en:united-states
+Lemon,1,17.0,50112784,Lemon,,500 ml,19.2,4.4,"en:belgium,en:france,en:morocco,en:portugal,en:spain"
+Lemon,2,13.5,5449000132277,fanta tops lemon 1.5l,,,20,4.8000001907349,"en:france,en:morocco,en:united-states"
+Lemon,3,13.0,6111252420240,7up lemon 1.5L,7UP,"1,5 L",19,5,"en:france,en:morocco"
+Lemon,4,12.5,5055958705427,Lemon Blueberry Oat Boosts,graze,120g,426.666666666667,13,en:united-kingdom
+Lemon,5,12.0,6111259347656,Soleil Lemon Pie,,,479,47.6,en:morocco
+Lemon Leaf,1,14.0,0012000286186,Lemon Pure Leaf Real Brewed Tea,Pure Leaf,18.5oz,27.027027027027,6.84684684684685,"en:france,en:united-states"
+Lemon Leaf,2,12.0,0011110884428,"Private selection, loose leaf herbal tea, peach lemon",Private Selection,,0,0,en:united-states
+Lemon Leaf,3,10.5,6281007068055,Almarai ice tea leaf lemon and elderflower,Almarai,,26,6.25,en:saudi-arabia
+Lemon Leaf,4,10.0,0028500100303,Premium Lemon Pie Filling,Lucky Leaf,85 g,160.564705882353,31.8352941176471,en:united-states
+Lemon Leaf,5,10.0,0042608125037,"Lakewood, fresh pressed, pure aloe vera with lemon, pure aloe whole leaf",Lakewood,,4,0,en:united-states
+Lemon Sorbet,1,16.0,01765014,Lemon sorbet,Sainsbury's,,117,23.1,en:united-kingdom
+Lemon Sorbet,2,9.0,3560071436957,Sorbet Citron,"Carrefour BIO, Carrefour",900 ml 585 g,106,24,"en:belgium,en:france,en:kenya"
+Lemon Sorbet,3,8.5,3292590516062,Sorbet citron limoncello,Thiriet,500 ml,124,25,en:france
+Lemon Sorbet,4,8.5,20943417,Lemon & Ginger,Vitasia,490 gr,191,26,"en:france,en:switzerland"
+Lemon Sorbet,5,8.0,0073321000233,Lemon & Strawberry Real Italian Ice,"J&J Snack Foods Corp, Luigi's",,71.9424460431655,14.3884892086331,en:united-states
+Marmalade,1,14.5,5035660138782,Fine cut Oxford marmalade,Frank Cooper's,454 g,250,56,"en:united-kingdom,en:united-states"
+Marmalade,2,13.0,8410134024957,Seville orange marmalade,La Vieja Fábrica,365g,263,65,en:united-kingdom
+Marmalade,3,12.5,5098732004835,Chivers Olde English marmalade,Chivers,340g,270,59,en:belgium
+Marmalade,4,12.0,3045320094053,Bitter Orange Fine Sliced Marmalade,Bonne Maman,370 g,240,59,"en:france,en:united-kingdom"
+Marmalade,5,11.5,5035660138775,Frank Cooper's 'Oxford' Original Oxford Marmalade,"Frank Cooper's, The Pantry",454 g,255,51,en:united-kingdom
+Milk,1,15.5,6111032009665,Semi-skimmed milk,Salim,470 ml,45,0,"en:france,en:morocco,en:united-states"
+Milk,2,5.0,3256540000698,Pains au lait,Pasquier,x10 (350g),353,11,"en:belgium,en:france,en:switzerland,en:united-kingdom,en:united-states"
+Milk,3,4.5,6111242100817,Le Lait demi écrémé,Jaouda,500 ml,45,0,"en:france,en:morocco,en:united-states"
+Milk,4,4.0,6111203006653,La Hollandaise Cheddar,la Hollandaise,,270,6,"en:france,en:morocco,en:united-states"
+Milk,5,4.0,6111206000733,Jebli,"Danone, Centrale, Jebli",190g,225,0,"en:france,en:morocco"
+Nutmeg,1,11.0,5000169023471,Pork Sausagemeat With Black Pepper & Nutmeg,Waitrose,450 g,245,0.5,en:united-kingdom
+Nutmeg,2,10.5,5000169135624,6 pork sausages with back pepper and nutmeg,Waitrose,400g,312,0,en:united-kingdom
+Nutmeg,3,6.0,0033844002176,Nutmeg Ground - 2 oz,"Badia, Badia Spices",2 oz,,,en:united-states
+Nutmeg,4,3.0,0615357122567,Decaf Bedtime Brew with Vanilla & Nutmeg,Yorkshire Tea,"40 teabags, 100g",,,en:united-kingdom
+Nutmeg,5,2.5,3564706501096,Muscade moulue - flacon,"Marque Repère, Rustica",32 g,503.2,3,en:france
+Olive,1,14.0,6111024004746,Huile d'olive vierge de Maroc,ALHORRA,1l,900,0,"en:france,en:morocco,en:united-states"
+Olive,2,13.5,6111099000247,Hule D'olive,زيت الزيتون واد سوس,500ml مل,822,0,"en:france,en:morocco"
+Olive,3,13.5,6111099000254,Huile d'olive,oued souss,1 L,900,0,"en:france,en:morocco"
+Olive,4,12.0,3019081238643,Sardines Huile d'Olive Vierge Extra,Parmentier,135 g (95 g égoutté),227,0,"en:france,en:germany,en:martinique,en:united-kingdom"
+Olive,5,11.5,8002470023727,Huile d'olive vierge extra Bio Classico,Carapelli,75 cl,821,0,en:france
+Orange Cream Citrate,1,8.0,0856972005211,Orange Cream Citrate,Bittermens,,,,en:world
+Orange Marmalade,1,15.0,0043647440013,Orange Marmalade Fine Cut,"Tiptree, Wilkin sons ltd",340 g,285.71,64.29,"en:france,en:united-kingdom,en:united-states,en:world"
+Orange Marmalade,2,13.5,8410134024957,Seville orange marmalade,La Vieja Fábrica,365g,263,65,en:united-kingdom
+Orange Marmalade,3,13.0,0043647380012,Orange Medium Cut Marmalade,Tiptree,12 oz,273,66,"en:france,en:switzerland,en:united-kingdom,en:world"
+Orange Marmalade,4,12.5,3045320094053,Bitter Orange Fine Sliced Marmalade,Bonne Maman,370 g,240,59,"en:france,en:united-kingdom"
+Orange Marmalade,5,10.5,01187489,Taste the Difference Bitter Seville Orange Marmalade,"Sainsbury's, Taste the difference",,267,62.2,"en:france,en:united-kingdom"
+Orgeat Syrup,1,18.0,0070491363076,Orgeat syrup,,,333.33333333333,80,en:united-states
+Orgeat Syrup,2,14.5,0072271620027,Orgeat Almond Syrup,Trader Vic's,,113.333333333333,46.6666666666667,en:united-states
+Orgeat Syrup,3,13.5,0738337060137,"Monin, Almond Orgeat Gourment Syrup",Georges Monin S.A.,,0,0,en:united-states
+Orgeat Syrup,4,13.5,9420055050057,Almond (Orgeat) Flavored Coffee Syrup,Shott,,333.333333333333,76.6666666666667,en:united-states
+Orgeat Syrup,5,12.5,0744160200633,"Mai tai tropical orgeat syrup, mai tai",,,167,43.33,en:united-states
+Peanut Milk,1,13.0,8711299100174,Milk Chocolate Peanut Clusters,Choco Moment,150g,569,36.1,en:france
+Peanut Milk,2,12.5,5060367182110,Milk Chocolate Peanut Butter Cup,Pip & Nut,31g (2x servings),592,33,en:united-kingdom
+Peanut Milk,3,11.0,0044100156182,Oatmilk,Planet Oat,52 fl oz (1.54 l),37.5,1.25,en:united-states
+Peanut Milk,4,10.0,0044100156199,Extra Creamy Oatmilk Original,Planet Oat,52 fl oz (1.54 l),50.7210847549326,1.69070282516442,"en:bolivia,en:spain,en:united-states,en:world"
+Peanut Milk,5,10.0,0602652170560,Peanut Butter Dark Chocolate,KIND,1 bar (40g),500,22.5,en:united-states
+Pear,1,4.0,4335619073289,Pom'&Go,Vergers Gourmands,20 x 90 g,55,12,en:france
+Pear,2,3.5,3021769505626,Pom'Potes (Pomme/Poire),Pom'Potes,90g,57.7777777777778,10,en:france
+Pear,3,3.0,3560071269968,Compote pomme poire,"Carrefour BIO, Carrefour",580 g,59,10,en:france
+Pear,4,3.0,3021760404294,Pomme poire vanille,"Materne, Pom'Potes",90 g,64,11,en:france
+Pear,5,3.0,3021760403327,Pom'potes Pomme Poire,Materne,90 g,61,11,en:france
+Pineapple Leaf,1,14.0,0892458001421,"Pineapple Mint Leaf Soda, Pineapple Mint",Real soda,12 fl.oz/355 ml,45.0704225352113,10.9859154929577,en:united-states
+Pineapple Leaf,2,10.0,01289408,Pure Leaf Passionfruit & Pineapple Organic Hibiscus Tea,Pure Leaf,,70,17,en:france
+Pineapple Leaf,3,6.5,0817516020701,Mango Pineapple Collagen Infused Tea,Gloss Leaf,,2.8169014084507,,en:italy
+Pineapple Leaf,4,1.0,0087692023289,Hard Green Tea Pineapple,wild leaf,,,,en:united-states
+Rosemary Sprig,1,14.0,0851141006327,Rosemary Sprig Balsamic Dressing,Beekman 1802,,533,3.33,en:united-states
+Sage Leaf,1,14.5,0819005010422,Sage Leaf Tea,Buddha Teas,,1,0,"en:united-states,en:world"
+Sage Leaf,2,12.5,0857732002457,"Organic Guayusa Loose Leaf Tea, Sage Lavender",Runa,,0,0,en:united-states
+Sage Leaf,3,4.5,6251862868152,Dried sage leafs,,,,,en:united-kingdom
+Sage Leaf,4,4.5,0874875009112,"Sage Leaf, Organic",Sprouts Farmers Market,,,,en:world
+Sage Leaf,5,4.5,0089836184030,Sage Leaf Rubbed,Frontier Co-op,,,,en:world
+Strawberry Preserves,1,10.5,0084380957444,Strawberry Fruit Spread,St. Dalfour,284g,202,48,"en:australia,en:canada,en:france,en:greece,en:new-zealand,en:portugal,en:singapo"
+Strawberry Preserves,2,9.0,3045320094008,Strawberry Conserve,Bonne Maman,370 g,241,59,"en:france,en:ireland,en:switzerland,en:united-kingdom"
+Strawberry Preserves,3,9.0,4088600090849,Classic Strawberry,Aldi,340g,252,60.3,en:united-kingdom
+Strawberry Preserves,4,7.5,4006424022365,Strawberry Extra Jam,STUTE,430,154,2.4,"en:france,en:morocco,en:united-kingdom"
+Strawberry Preserves,5,6.5,3045320094015,Bonne Maman Strawberry And Wild Strawberry 370G,Bonne Maman,370g,241,59,"en:france,en:united-kingdom"
+Strega,1,12.5,8001975070908,Panettone Strega,,,403,23,en:italy
+Strega,2,12.5,8001975036744,Magie assortite allo strega,Strega,200g,510,44,en:italy
+Strega,3,12.5,8001975011505,Torroncini Strega,,,539,49.4,en:france
+Strega,4,12.0,8001975010317,Torrone Strega Ricoperto di Cioccolato,Strega Alberti,150g,528,50.9,en:france
+Strega,5,11.5,8001975045371,Alberti Croccantino Allo Strega,Strega Alberti,,525,37.1,en:france
+Sugar,1,13.0,5411188124689,Oat No Sugars,Danone Belux nv,1l,44,0,"en:belgium,en:bulgaria,en:france,en:germany,en:greece,en:ireland,en:italy,en:net"
+Sugar,2,13.0,5449000133328,Coca-Cola zero sugar,"COCA-COLA SERVICES SA/NV, Coke ZERO",1 L,0.3,0,"en:algeria,en:belarus,en:belgium,en:bulgaria,en:france,en:georgia,en:germany,en:"
+Sugar,3,12.0,8410376009392,gullon fibre zero sugar free,GALLETAS GULLON S.A.,170 g,431,5,"en:bulgaria,en:chile,en:france,en:hungary,en:morocco,en:portugal,en:romania,en:s"
+Sugar,4,5.5,6111180000392,سكر الفانيلين,Idéal,75g,392,89.4,"en:france,en:morocco,en:united-states"
+Sugar,5,3.5,7311070032611,KRISPROLLS Complets,Krisprolls,425 g,400,1.1,"en:france,en:switzerland"
+Suze,1,17.0,3047100055421,Suze,Pernod  sa,1 l,137,14,"en:france,en:switzerland"
+Suze,2,13.0,3163932332513,Suze Tonic Zéro,Suze,250 ml,23,5,en:france
+Suze,3,9.0,3047100600393,Suze,Suze,1 L,,,en:france
+Suze,4,9.0,3047100048119,Suze,Suze,100 cl,,,"en:belgium,en:france"
+Suze,5,9.0,3047100055506,Suze,Suze,"1,5 L",,,en:france
+Thyme Sprig,1,9.0,0288041008630,British Pork Ribeye Steaks With Sage Leaves And Thyme Sprigs,Waitrose,,233,,en:united-kingdom
+Watermelon Juice,1,14.5,0025000102110,Simply Watermelon Juice,Simply Beverages,,37.5,8.75,"en:united-states,en:world"
+Watermelon Juice,2,14.5,0613008720209,Arizona watermelon fruit juice cocktail,Arizona,22oz,29.16,25,"en:france,en:united-states"
+Watermelon Juice,3,10.5,8850624756355,Kato Watermelon Juice With Nata De Coco,KATO,,70,12,en:france
+Watermelon Juice,4,10.0,0853471004134,Real Fruit Strawberry Watermelon,Stur,48 ml,0,0,en:united-states
+Watermelon Juice,5,9.0,5060384262901,Sour Watermelon,Candy Kittens,140 g,344,60,en:united-kingdom

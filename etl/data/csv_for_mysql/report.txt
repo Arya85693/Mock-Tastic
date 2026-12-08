@@ -1,0 +1,91 @@
+Mock-Tastic ETL report - 2026-12-07 23:58:09
+
+Rows written (load in this order):
+  01_Sources.csv                   13
+  02_Users.csv                     63
+  03_Ingredients.csv              437
+  04_IngredientAliases.csv        541
+  05_Drinks.csv                   572
+  06_Recipes.csv                 2884
+  07_IngredientNutrition.csv      404
+  08_IngredientPrices.csv         258
+  09_Reviews.csv                  323
+  10_Favorites.csv                342
+  11_UserInventory.csv            601
+
+Drinks by source:
+  API Ninjas           453
+  IBA                  102
+  Curated mocktails    17
+  mocktails: 26
+  user-created (created_by set): 4
+
+Same drink in two sources (kept the first): 75
+  alexander: kept IBA, dropped API Ninjas
+  americano: kept IBA, dropped API Ninjas
+  angel face: kept IBA, dropped API Ninjas
+  aviation: kept IBA, dropped API Ninjas
+  bellini: kept IBA, dropped API Ninjas
+  between the sheets: kept IBA, dropped API Ninjas
+  black russian: kept IBA, dropped API Ninjas
+  bloody mary: kept IBA, dropped API Ninjas
+  boulevardier: kept IBA, dropped API Ninjas
+  bramble: kept IBA, dropped API Ninjas
+  brandy crusta: kept IBA, dropped API Ninjas
+  caipirinha: kept IBA, dropped API Ninjas
+  casino: kept IBA, dropped API Ninjas
+  champagne cocktail: kept IBA, dropped API Ninjas
+  corpse reviver #2: kept IBA, dropped API Ninjas
+  cosmopolitan: kept IBA, dropped API Ninjas
+  cuba libre: kept IBA, dropped API Ninjas
+  daiquiri: kept IBA, dropped API Ninjas
+  espresso martini: kept IBA, dropped API Ninjas
+  french 75: kept IBA, dropped API Ninjas
+  french connection: kept IBA, dropped API Ninjas
+  garibaldi: kept IBA, dropped API Ninjas
+  gin basil smash: kept IBA, dropped API Ninjas
+  grasshopper: kept IBA, dropped API Ninjas
+  irish coffee: kept IBA, dropped API Ninjas
+  john collins: kept IBA, dropped API Ninjas
+  jungle bird: kept IBA, dropped API Ninjas
+  kir: kept IBA, dropped API Ninjas
+  the last word: kept IBA, dropped API Ninjas
+  long island iced tea: kept IBA, dropped API Ninjas
+  manhattan: kept IBA, dropped API Ninjas
+  margarita: kept IBA, dropped API Ninjas
+  tommy's margarita: kept IBA, dropped API Ninjas
+  martinez: kept IBA, dropped API Ninjas
+  mary pickford: kept IBA, dropped API Ninjas
+  mimosa: kept IBA, dropped API Ninjas
+  mint julep: kept IBA, dropped API Ninjas
+  mojito: kept IBA, dropped API Ninjas
+  monkey gland: kept IBA, dropped API Ninjas
+  moscow mule: kept IBA, dropped API Ninjas
+
+Recipe lines with no amount: 25
+Garnish lines with no amount, set to 1 item / 1 g / 1 ml: 66
+Recipe lines where g and ml were treated as equal: 6
+Recipe lines whose unit did not fit the ingredient (amount left empty): 2
+  Espresso Martini: 1 strong Espresso (ingredient counted in ml)
+  Jezebel Sling: 1 ? Prosecco (ingredient counted in ml)
+
+Ingredients used in recipes with NO price: 189
+  Absinthe Bitters, Acid Phosphate, Activated Charcoal, Albarino, Allspice Saint Elizabeth, Amaro Abano, Amaro Dell'erborista, Amaro Meletti, Amaro Nardini, Amaro Sibilla, Apple, Apple Schnapps Calvados, Apple Slice, Armagnac, Aveze, Baked Apple Bitters, Basil Eau de Vie, Batavia Arrack, Becherovka, Bergamot Liqueur, Bermuda Falernum, Berry, Bird's Eye Chile Tincture, Bison Grass Vodka, Bitter Lemon Soda, Blackberry Syrup, Blackstrap Rum, Blended Rum, Blood Orange Bitters, Blood Orange Juice, Bonal Gentiane Quina, Brandied Cherry, Brown Sugar Coffee Syrup, Cantaloupe Cube, Cappelletti Aperitivo, Carbonated Lime Soda, Cardamaro, Cava, Celery Bitters, Celery Salt, Chambord, Chamomile Cordial, Cherry Bitters, Cherry Brandy, Cherry Heering, Cherry Sangue Morlacco, Cilantro Leaf, Ciociaro, Clear Honey, Coconut Liqueur, Coconut Syrup, Coffee Beans, Coriander Leaf, Corn Milk, Crema de Mezcal, Creme Yvette, Creme de Framboise, Crispin Cider, Crème de Mûre, Cuban Aguardiente, Cucumber Juice, Curry, Curry Leaf, Cyprus Brandy, Damiana Liqueur, Dark Creme de Cacao, Dimmi, Donn's Mix, Drinking Vinegar, Dry Sherry, Eau de Vie of Douglas Fir, Elderflower, Elderflower Cordial, Elderflower Syrup, Espresso, Fino Sherry, Framboise, Frangelico, Germain-Robin Liqueur de Poete, Ginger Juice, Ginger-Honey Syrup, Glass of Beer, Gran Classico, Grapefruit Cordial, Grapefruit Liqueur, Grapefruit Slice, Grappa, Green Bell Pepper Slice, Green Tea, Guatemalan Rum, Hard Cider, Hazelnut Orgeat, Hellfire Habanero Shrub, Herbsaint, Hibiscus Syrup, High-Proof Liquor, Highland Scotch, Hot Chocolate, Hpnotiq, India Pale Ale, Jagermeister, Jalapeno Slice, Jig Puerto Rican Rum, Kina Lillet, Kiwi Wedge, Lagavulin 16y, Lambrusco, Lavender Syrup, Lemon Balm Sprig, Lemon Squash, Lemon-Lime, Licor 43, Light Creme de Cacao, Lime Bitters, Loganberry Liqueur, Madeira, Makrut Lime Leaf, Malibu, Mango Puree, Martinique Molasses Rhum, Marzen Beer, Mastika, Maurin Quina, Muscadet Wine, Navy Strength Rum, Nocino, Onion Finely Slice, Orange Cordial, Orange Cream Citrate, Over Proofed Rum, Palo Cortado, Palo Cortado Sherry, Pamplemousse Rose, Parfait D'amour Liqueur, Passion Fruit Liqueur, Peach, Peach Bitters, Peach Slice, Peanut Milk, Pear, Pear Eau de Vie, Pear Liqueur, Pear Puree, Pimm's No 1 Cup, Pineapple Gum Syrup, Pineapple Syrup, Pineau Des Charentes, Pink Grapefruit Juice, Pink Grapefruit Soda, Plum Eau-De-Vie, Plum Wine, Puerto Rican Rum, Red Chili Pepper, Red Hot Chili Pepper Slice, Rhubarb Bitters, Rhubarb Shrub, Rosato Vermouth, Sage Leaf, Select Aperol Campari Cynar, Shiso Leaf, Silver, Soft Drink, Sorel Liqueur, Spanish Brandy, Sparkling Sake, St Lucian Rum, Stout, Strawberry Puree, Strega, Sugar Cane Juice, Sugar Cube, Suze Agrumes, Sweet Sherry, Tabasco Sauce, Thyme Leaf, Thyme Sprig, Trinidad Rum, Turmeric Syrup, Umeshu, Vanilla Sugar, Venezuelan Rum, Walnut Liqueur, White Crème de Menthe, White Port, Witbeer, Yuzu Sake, Zirbenz Stone Pine Liqueur, Zucca, Zwack Unicum Plum
+
+Ingredients with NO nutrition: 26
+  Acid Phosphate, Activated Charcoal, Berry, Bird's Eye Chile Tincture, Celery Salt, Coffee Beans, Corn Milk, Cucumber Juice, Curry, Curry Leaf, Donn's Mix, Drinking Vinegar, Ginger Juice, Hellfire Habanero Shrub, Jig Puerto Rican Rum, Lemon Balm Sprig, Lemon-Lime, Makrut Lime Leaf, Onion Finely Slice, Orange Cream Citrate, Orange Flower Water, Peanut Milk, Rhubarb Shrub, Sage Leaf, Shiso Leaf, Thyme Leaf
+
+Ingredients classified as alcoholic (check these):
+  Absinthe, Absinthe Bitters, Aged Rum, Ale, Amaretto, Amaro, Amaro Abano, Amaro Dell'erborista, Amaro Meletti, Amaro Montenegro, Amaro Nardini, Amaro Nonino, Amaro Sibilla, Amontillado Sherry, Anejo Rum, Anejo Tequila, Angostura Bitters, Aperol, Apple Brandy, Apple Liqueur, Apple Schnapps Calvados, Apple Vodka, Applejack, Apricot Brandy, Apricot Liqueur, Aquavit, Armagnac, Aromatized Wine, Baileys Irish Cream, Baked Apple Bitters, Barbados Rum, Beer, Bénédictine, Bergamot Liqueur, Bermuda Falernum, Bianco Vermouth, Bison Grass Vodka, Blackstrap Rum, Blended Rum, Blended Scotch, Blended Scotch Whisky, Blood Orange Bitters, Blue Curacao, Bourbon, Brandy, Cachaça, Calvados, Campari, Cava, Celery Bitters, Chambord, Champagne, Cherry Bitters, Cherry Brandy, Cherry Liqueur, Chocolate Bitters, Citrus Vodka, Coconut Liqueur, Coffee Liqueur, Cognac, Cognac Vsop, Cranberry Bitters, Crema de Mezcal, Creme de Banane, Creme de Cacao, Creme de Cassis, Creme de Framboise, Crème de Menthe, Crème de Mûre, Creme de Violette, Cynar, Cyprus Brandy, Damiana Liqueur, Dark Creme de Cacao, Dark Rum, Demerara Rum, Dominican Rum, Drambuie, Dry Sherry, Dry Vermouth, Dry White Wine, Elderflower Liqueur, Espadin Mezcal, Falernum, Fernet, Fino Sherry, Frangelico, Galliano, Germain-Robin Liqueur de Poete, Gin, Ginger Liqueur, Glass of Beer, Gold Rum, Grand Marnier, Grapefruit Bitters, Grapefruit Liqueur, Grappa, Green Chartreuse, Guatemalan Rum, Hard Cider, Herbal Liqueur, Highland Scotch, India Pale Ale, Irish Whiskey, Islay Scotch, Jack Daniel's Tennessee Whiskey, Jagermeister, Jamaica Overproof White Rum, Japanese Whisky, Jig Puerto Rican Rum, Kina Lillet, Lemon Bitters, Light Creme de Cacao, Lillet, Lillet Blanc, Lime Bitters, Loganberry Liqueur, Madeira, Malibu, Manzanilla Sherry, Maraschino Liqueur, Martinique Rum, Marzen Beer, Mezcal, Muscadet Wine, Navy Strength Rum, Old Tom Gin, Oloroso Sherry, Orange Bitters, Over Proofed Rum, Overproof Rum, Pale Ale, Palo Cortado Sherry, Parfait D'amour Liqueur, Passion Fruit Liqueur, Pastis, Peach Bitters, Peach Brandy, Peach Liqueur, Peach Schnapps, Pear Liqueur, Pedro Ximenez Sherry, Peychaud's Bitters, Pimm's No 1 Cup, Pineapple Rum, Pisco, Plum Wine, Port, Port Wine, Prosecco, Puerto Rican Rum, Raspberry Liqueur, Red Wine, Reposado Tequila, Rhubarb Bitters, Rosato Vermouth, Rye Whiskey, Sake, Scotch Whisky, Select Aperol Campari Cynar, Sherry, Sloe Gin, Sorel Liqueur, Spanish Brandy, Sparkling Sake, Spiced Rum, St Lucian Rum, Stout, Swedish Punsch, Sweet Sherry, Sweet Vermouth, Tennessee Whiskey, Tequila, Trinidad Rum, Triple Sec, Vanilla Vodka, Venezuelan Rum, Vodka, Walnut Liqueur, Whiskey, White Crème de Menthe, White Port, White Rum, White Wine, Yellow Chartreuse, Yuzu Sake, Zirbenz Stone Pine Liqueur
+
+Notes:
+  skipped drink with no instructions: third ward zombie (API Ninjas)
+  nutrition skipped for Celery Salt: counted per item and no item weight in EACH_WEIGHT_G
+  nutrition skipped for Curry Leaf: counted per item and no item weight in EACH_WEIGHT_G
+  nutrition skipped for Lemon-Lime: counted per item and no item weight in EACH_WEIGHT_G
+  nutrition skipped for Sage Leaf: counted per item and no item weight in EACH_WEIGHT_G
+  nutrition skipped for Jig Puerto Rican Rum: counted per item and no item weight in EACH_WEIGHT_G
+  nutrition skipped for Thyme Leaf: counted per item and no item weight in EACH_WEIGHT_G
+  kroger_products.csv: no usable price/size for Celery Salt ('3.75 oz', counted in each)
+  kroger_products.csv: no usable price/size for Green Tea ('40 ct', counted in ml)
+  kroger_products.csv: no usable price/size for Pear ('4 ct', counted in ml)

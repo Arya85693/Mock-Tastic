@@ -1,0 +1,65 @@
+ingredient_name,store_name,package_price,package_amount,package_unit,currency,recorded_at,url
+Maraschino Liqueur,Caskers,37.99,750,ml,USD,2026-12-07,https://www.caskers.com/luxardo-maraschino-originale/
+Absinthe,Caskers,57.99,750,ml,USD,2026-12-07,https://www.caskers.com/st-george-absinthe-verte/
+Old Tom Gin,Marketview Liquor,28.99,750,ml,USD,2026-12-07,https://www.marketviewliquor.com/product/spirit/haymans-old-tom-gin-750ml
+Cynar,Marketview Liquor,30.99,1,l,USD,2026-12-07,https://www.marketviewliquor.com/product/spirit/cynar-ricetta-originale-artichoke-liqueur-ltr
+Bénédictine,Caskers,37.99,750,ml,USD,2026-12-07,https://www.caskers.com/dom-benedictine-liqueur-750/
+Peychaud's Bitters,WebstaurantStore,12.49,10,fl oz,USD,2026-12-07,https://www.webstaurantstore.com/peychauds-aromatic-cocktail-bitters-10-fl-oz/999BITPC7010.html
+Falernum,Marketview Liquor,20.99,750,ml,USD,2026-12-07,https://www.marketviewliquor.com/product/spirit/john-dtaylors-velvet-falernum-liqueur-750-ml
+Creme de Cacao,Caskers,20.99,750,ml,USD,2026-12-07,https://www.caskers.com/hiram-walker-brown-creme-de-cacao-750/
+Pisco,Caskers,34.99,750,ml,USD,2026-12-07,https://www.caskers.com/barsol-pisco-primero-quebranta/
+Demerara Rum,Caskers,29.99,750,ml,USD,2026-12-07,https://www.caskers.com/el-dorado-8-year-old-rum/
+Aromatized Wine,Caskers,27.99,750,ml,USD,2026-12-07,https://www.caskers.com/giulio-cocchi-americano-aperitivo-750/
+Allspice Dram,Caskers,28.99,375,ml,USD,2026-12-07,https://www.caskers.com/st-elizabeth-allspice-dram-liqueur-375/
+Amontillado Sherry,ABC Fine Wine & Spirits,17.99,750,ml,USD,2026-12-07,https://abcfws.com/lustau-amontillado-los-arcos-solera-reserva-dry-sherry/685455
+Yellow Chartreuse,ReserveBar,47.99,750,ml,USD,2026-12-07,https://reservebar.com/products/chartreuse-yellow/GROUPING-33155.html
+Suze,Caskers,39.99,700,ml,USD,2026-12-07,https://www.caskers.com/suze-liqueur-700/
+Averna,ReserveBar,32.99,750,ml,USD,2026-12-07,https://www.reservebar.com/products/averna-amaro/GROUPING-42490
+Applejack,Hi-Time Wine,35.99,750,ml,USD,2026-12-07,https://www.hitimewine.net/lairds-straight-apple-jack-43-750ml-american-oldest-family-owned-distillery-199800
+Sloe Gin,ReserveBar,32.99,750,ml,USD,2026-12-07,https://www.reservebar.com/products/plymouth-sloe-gin/GROUPING-80867
+Chocolate Bitters,WebstaurantStore,13.49,5,fl oz,USD,2026-12-07,https://www.webstaurantstore.com/fee-brothers-5-fl-oz-aztec-chocolate-bitters/115BITFBCHOC.html
+Creme de Violette,ReserveBar,22.99,750,ml,USD,2026-12-07,https://www.reservebar.com/products/rothman-winter-creme-de-violette-liqueur/GROUPING-33257
+Creme de Cassis,Caskers,35.99,750,ml,USD,2026-12-07,https://www.caskers.com/lejay-creme-de-cassis/
+Cassis,Caskers,35.99,750,ml,USD,2026-12-07,https://www.caskers.com/lejay-creme-de-cassis/
+Cachaça,ReserveBar,21.99,750,ml,USD,2026-12-07,https://www.reservebar.com/products/leblon-cachaca/GROUPING-42208
+Creme de Banane,Hi-Time Wine,37.99,750,ml,USD,2026-12-07,https://www.hitimewine.net/giffard-banane-du-bresil-liqueur-750ml-103947
+Ginger Liqueur,Caskers,50.99,1,l,USD,2026-12-07,https://www.caskers.com/domaine-de-canton-ginger-cognac-liqueur-1000/
+Apricot Liqueur,ReserveBar,23.99,750,ml,USD,2026-12-07,https://www.reservebar.com/products/rothman-winter-orchard-apricot-liqueur/GROUPING-298418
+Pedro Ximenez Sherry,Hi-Time Wine,29.98,750,ml,USD,2026-12-07,https://www.hitimewine.net/lustau-pedro-ximenez-px-san-emilio-sherry-750ml-340380
+Calvados,ReserveBar,41.99,750,ml,USD,2026-12-07,https://www.reservebar.com/products/boulard-vsop-calvados-pays-dauge/GROUPING-70520
+Grand Marnier,Caskers,43.99,750,ml,USD,2026-12-07,https://www.caskers.com/grand-marnier-cordon-rouge-liqueur/
+Green Chartreuse,ReserveBar,47.99,750,ml,USD,2026-12-07,https://reservebar.com/products/chartreuse-green/GROUPING-43076.html
+Lillet Blanc,ReserveBar,20.94,750,ml,USD,2026-12-07,https://www.reservebar.com/products/lillet-blanc/GROUPING-112369
+Lillet,ReserveBar,20.94,750,ml,USD,2026-12-07,https://www.reservebar.com/products/lillet-blanc/GROUPING-112369
+Amaro Nonino,ReserveBar,44.99,750,ml,USD,2026-12-07,https://www.reservebar.com/products/amaro-nonino-quintessentia/GROUPING-35647
+Rhum Agricole,ReserveBar,38.67,750,ml,USD,2026-12-07,https://www.reservebar.com/products/rhum-clement-canne-bleue/GROUPING-134837.html
+Martinique Rum,ReserveBar,38.67,750,ml,USD,2026-12-07,https://www.reservebar.com/products/rhum-clement-canne-bleue/GROUPING-134837.html
+Rhum Martinique Agricole,ReserveBar,38.67,750,ml,USD,2026-12-07,https://www.reservebar.com/products/rhum-clement-canne-bleue/GROUPING-134837.html
+Grapefruit Bitters,WebstaurantStore,22.49,5,fl oz,USD,2026-12-07,https://www.webstaurantstore.com/scrappys-bitters-grapefruit-bitters-5-fl-oz/115BITSBGPFT.html
+Oloroso Sherry,Marketview Liquor,31.99,750,ml,USD,2026-12-07,https://www.marketviewliquor.com/product/wine/lustau-don-nuno-dry-oloroso-sherry-750-ml
+Manzanilla Sherry,Saratoga Wine Exchange,18.25,750,ml,USD,2026-12-07,https://www.saratogawine.com/product/lustau-manzanilla-papirusa-nv-750ml/
+Amaro Montenegro,San Francisco Wine Trading Co.,44.94,750,ml,USD,2026-12-07,https://www.sfwtc.com/spirit/7777-montenegro-amaro-bologna/7777-224950-750
+Branca Menta,Rare Reserve,43.99,750,ml,USD,2026-12-07,https://rare-reserve-production.onrender.com/products/branca-menta-mint-liqueur
+Aquavit,San Francisco Wine Trading Co.,29.94,750,ml,USD,2026-12-07,https://www.sfwtc.com/spirit/7777-aalborg-taffel-aquavit/7777-224842-750
+Dubonnet,ReserveBar,15.46,750,ml,USD,2026-12-07,https://www.reservebar.com/products/dubonnet-grand-aperitif-de-france-rouge-france/GROUPING-357767
+Bianco Vermouth,San Francisco Wine Trading Co.,19.94,750,ml,USD,2026-12-07,https://www.sfwtc.com/spirit/7777-dolin-vermouth-de-chambery-blanc/7777-224660-750/
+Galliano,ReserveBar,17.99,375,ml,USD,2026-12-07,https://www.reservebar.com/products/galliano-lautentico/GROUPING-39450.html
+Apricot Brandy,Saratoga Wine Exchange,19.27,750,ml,USD,2026-12-07,https://www.saratogawine.com/product/hiram-walker-brandy-apricot-750ml/
+Lemon Bitters,WebstaurantStore,13.49,5,fl oz,USD,2026-12-07,https://www.webstaurantstore.com/fee-brothers-5-fl-oz-lemon-bitters/115BITFBLEMN.html
+Demerara Syrup,WebstaurantStore,19.99,25,fl oz,USD,2026-12-07,https://www.webstaurantstore.com/twisted-alchemy-demerara-syrup-25-oz/103TWI1550.html
+Rich Demerara Syrup,WebstaurantStore,19.99,25,fl oz,USD,2026-12-07,https://www.webstaurantstore.com/twisted-alchemy-demerara-syrup-25-oz/103TWI1550.html
+Orgeat Syrup,WebstaurantStore,9.79,750,ml,USD,2026-12-07,https://www.webstaurantstore.com/monin-premium-almond-orgeat-flavoring-syrup-750-ml/999SYPAR001.html
+Ginger Syrup,WebstaurantStore,9.79,750,ml,USD,2026-12-07,https://www.webstaurantstore.com/monin-premium-ginger-flavoring-syrup-750-ml/999SYPAR018.html
+Cinnamon Syrup,WebstaurantStore,9.79,750,ml,USD,2026-12-07,https://www.webstaurantstore.com/monin-premium-cinnamon-flavoring-syrup-750-ml/999SYPAR012.html
+Passion Fruit Syrup,WebstaurantStore,9.79,750,ml,USD,2026-12-07,https://www.webstaurantstore.com/monin-premium-passion-fruit-flavoring-fruit-syrup-750-ml/999SYPAR035.html
+Cane Syrup,WebstaurantStore,8.79,750,ml,USD,2026-12-07,https://www.webstaurantstore.com/monin-premium-pure-cane-syrup-750-ml/999SYPAR000A.html
+Raspberry Syrup,WebstaurantStore,9.79,750,ml,USD,2026-12-07,https://www.webstaurantstore.com/monin-premium-raspberry-flavoring-fruit-syrup-750-ml/999SYPAR040A.html
+Lime Cordial,WebstaurantStore,12.99,1,l,USD,2026-12-07,https://www.webstaurantstore.com/roses-lime-juice-1-liter/999ROSELIME.html
+Orange Flower Water,WebstaurantStore,10.49,4,fl oz,USD,2026-12-07,https://www.webstaurantstore.com/nielsen-massey-4-oz-orange-blossom-water/104NM88004.html
+Passion Fruit Puree,WebstaurantStore,55.99,30,oz,USD,2026-12-07,https://www.webstaurantstore.com/concentrate-passion-fruit-30oz-perfect-puree/999PER100601.html
+Peach Puree,WebstaurantStore,24.49,30,oz,USD,2026-12-07,https://www.webstaurantstore.com/puree-white-peach-30oz-perfect-puree/999PER106236.html
+Tabasco,WebstaurantStore,4.69,5,fl oz,USD,2026-12-07,https://www.webstaurantstore.com/tabasco-5-oz-original-hot-sauce/999TB00028.html
+Kirschwasser,Saratoga Wine Exchange,38.94,750,ml,USD,2026-12-07,https://www.saratogawine.com/product/schladerer-brandy-kirschwasser-cherry-84-2000-750ml/
+Ramazzotti,ReserveBar,19.99,750,ml,USD,2026-12-07,https://reservebar.com/products/ramazzotti-amaro/GROUPING-33249.html
+Swedish Punsch,Hi-Time Wine,38.99,750,ml,USD,2026-12-07,https://www.hitimewine.net/kronan-swedish-punsch-750ml-104133
+Kummel,Nationwide Liquor,77.99,750,ml,USD,2026-12-07,https://www.nationwideliquor.com/185924/combier-kummel-extra-liqueur-saumur-france-750ml

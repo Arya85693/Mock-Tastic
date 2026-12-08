@@ -1,0 +1,1302 @@
+ingredient_name,rank,product_id,description,brand,size,regular_price,promo_price
+7 Up,1,0007800001180,7UP Lime Lemon Caffeine-Free Soda Cans,7UP,12 pk / 12 fl oz,11.99,
+7 Up,2,0007800000034,7UP Lime Lemon Caffeine-Free Soda Bottle,7UP,2 l,3.49,2.0
+7 Up,3,0007800001219,7UP Lime Lemon Caffeine-Free Soda Bottles,7UP,6 pk / 16.9 fl oz,7.49,7.49
+7 Up,4,0007800001182,7UP Cherry Flavored Caffeine-Free Soda Cans,7UP,12 pk / 12 fl oz,11.99,
+7 Up,5,0007800001280,7UP Lime Lemon Caffeine-Free Soda Bottles,7UP,8 pk / 12 fl oz,7.99,
+Activated Charcoal,1,0003367445171,Nature's Way Activated Charcoal Mess Free Capsules 560 mg Per 2 Capsule Serving,Nature's Way,100 ct,13.99,
+Activated Charcoal,2,0001111015247,Pet Pride® Fragrance Free Activated Charcoal Immediate Odor Control Multi Cat Scoopable Litter,Pet Pride,20 lb,9.49,
+Agave Syrup,1,0001111090441,Simple Truth Organic® Light Golden Blue Agave Nectar Syrup,Simple Truth Organic,23.5 oz,5.49,
+Agave Syrup,2,0001111011255,Simple Truth Organic® 100% Raw Blue Agave Nectar Amber Syrup,Simple Truth Organic,23.5 oz,5.49,
+Agave Syrup,3,0089723370903,Zarbee's Baby Agave Cough Syrup + Immune Support Grape,Zarbee's,2 fl oz,9.79,
+Agave Syrup,4,0030045066432,Zarbee's Baby Nighttime Cough Syrup + Immune Agave Taste,Zarbee's,2 fl. oz,9.79,
+Aged Rum,1,0008068696746,Cruzan® Aged Dark Rum,Cruzan,750 ml,10.99,
+Aged Rum,2,0008068696765,Cruzan® Aged Light White Rum,Cruzan,750 ml,10.99,
+Aged Rum,3,0008048098338,"BACARDÍ® Anejo Cuatro Aged Gold Rum, Gluten Free",Bacardi,750 ml,19.99,
+Aged Rum,4,0008068698204,Cruzan Aged Dark Rum 1.75 L,Cruzan,750 ml,,
+Aged Rum,5,0008068698205,Cruzan Aged Light Rum 1.75 L,Cruzan,750 ml,,
+Agua Fresca,1,0007640680097,Jumex Agua Fresca Strawberry,Jumex,11.3 fl oz,0.99,0.69
+Agua Fresca,2,0007640680098,Jumex Agua Fresca Hibuscus,Jumex,11.3 fl oz,0.99,0.69
+Agua Fresca,3,0007640680094,Jumex Agua Fresca Mango,Jumex,11.3 fl oz,0.99,0.69
+Agua Fresca,4,0007640680096,Jumex Agua Fresca Limon,Jumex,11.3 fl oz,0.99,0.69
+Agua Fresca,5,0003354400201,Modelo Spiked Aguas Frescas Variety Pack Flavored Malt Beverage,Modelo,12 cans / 12 fl oz,19.99,17.99
+Ale,1,0070436140024,Great Lakes Christmas Ale,Great Lakes Brewing Co.,6 ct / 12 fl oz,14.99,12.99
+Ale,2,0085002770246,"Olipop® Ginger Ale Prebiotic Soda Can, Refrigerated",Olipop,12 fl oz,2.49,
+Ale,3,0086063400026,Rhinegeist Truth India Pale Ale Craft Beer,Rhinegeist,12 cans / 12 fl oz,20.99,19.99
+Ale,4,0086262800003,Rhinegeist Franz Hoppy Holiday Ale Beer,Rhinegeist,6 cans / 12 fl oz,13.49,10.99
+Ale,5,0085002770279,"OLIPOP® Ginge Ale Prebiotic Soda Cans, Shelf Stable",Olipop,4 pk / 12 fl oz,9.49,
+Amaretto,1,0008292839982,Di Amore Amaretto Liqueur,Di Amore,750 ml,12.49,
+Amaretto,2,0008292823013,Di Amore Amaretto Liqueur,Di Amore,1 l,13.99,
+Amaretto,3,0005003701642,Disaronno Originale Amaretto Liqueur,Disaronno,1.75 l,,
+Amaretto,4,0001111000464,Private Selection® Amaretto Cherry Cordial Ice Cream Tub,Private Selection,48 oz,5.99,5.0
+Amaretto,5,0001111001420,Private Selection® Amaretto Cherry Cordial Ice Cream Pint,Private Selection,16 oz,3.99,
+Amaro,1,0008689105400,Nonino Quintessentia Amaro Liqueur,Nonino,750 ml,45.99,
+Amaro Nonino,1,0008689105400,Nonino Quintessentia Amaro Liqueur,Nonino,750 ml,45.99,
+Anejo Rum,1,0008048000691,"HAVANA CLUB® Anejo Clasico Rum, Gold Rum",Havana Club,750 ml,13.49,
+Anejo Rum,2,0008048000689,"HAVANA CLUB® Anejo Blanco Rum, White Rum",Havana Club,750 ml,19.99,
+Anejo Rum,3,0008048098338,"BACARDÍ® Anejo Cuatro Aged Gold Rum, Gluten Free",Bacardi,750 ml,19.99,
+Anejo Tequila,1,0067454500006,Don Julio Tequila Anejo,Don Julio,750 ml,56.99,
+Anejo Tequila,2,0081153801403,Gran Centenario Añejo Tequila,Gran Centenario,750 ml,42.99,
+Anejo Tequila,3,0067454500061,Don Julio Tequila Anejo,Don Julio,375 ml,32.99,
+Anejo Tequila,4,0067454500082,Don Julio 70 Tequila Anejo Cristalino Tequila,Don Julio,750 ml,64.99,
+Anejo Tequila,5,0008800403360,Cenzón Añejo 100% De Agave Tequila,Cenzon,750 ml,,
+Angostura Bitters,1,0007549633114,Angostura® Orange Bitters,Angostura,4 fl oz,11.49,
+Angostura Bitters,2,0007549600040,Angostura® Aromatic Bitters,Angostura,4 fl oz,11.49,
+Aperol,1,0072105900131,Aperol Aperitivo Aperitif,Aperol,750.0 ml,29.99,24.99
+Apple,1,0000000003283,Large Honeycrisp Apple – Each,Fresh Apples,1 lb,1.99,
+Apple,2,0000000004134,Large Gala Apple - Each,Fresh Apples,1 lb,1.49,
+Apple,3,0000000093283,Organic Large Honeycrisp Apple - Each,Fresh Apples,1 lb,2.79,
+Apple,4,0000000004131,Large Fuji Apple – Each,Fresh Apples,1 lb,1.99,
+Apple,5,0000000003507,Large Cosmic Crisp® Apple – Each,Fresh Apples,1 lb,2.89,
+Apple Brandy,1,0008500002404,E&J Apple Flavored Brandy,E&J,750 ml,9.99,
+Apple Brandy,2,0008800404554,Paul Masson Apple Grande Amber Brandy,Paul Masson,750 ml,7.99,
+Apple Cider,1,0001111048621,Kroger® Apple Cider,Kroger,1 gal,6.99,
+Apple Cider,2,0001111048625,Kroger® Apple Cider 100% Juice,Kroger,64 fl oz,3.99,
+Apple Cider,3,0004124400006,Martinelli's Sparkling Apple Cider,Martinelli's,1 ct / 25.4 fl oz,4.39,3.99
+Apple Cider,4,0001111069357,Kroger® Apple Pie Apple Cider,Kroger,64 oz,3.99,
+Apple Cider,5,0001111015377,Kroger® 100% Juice Spiced Apple Cider,Kroger,64 fl oz,2.99,
+Apple Juice,1,0001111003962,Kroger® 100% Apple Juice,Kroger,64 fl oz,2.99,
+Apple Juice,2,0001111009530,Simple Truth Organic® Apple Juice,Simple Truth Organic,64 fl oz,3.59,
+Apple Juice,3,0002870012131,Tree Top® Apple Grape 100% Juice,Tree Top,64 fl oz,4.29,
+Apple Juice,4,0001111014483,Kroger® 100% Apple Juice Bottle,Kroger,96 fl oz,4.39,
+Apple Juice,5,0001480000229,Mott's 100% Apple Juice Bottles,Mott's,6 pk / 8 fl oz,4.99,
+Apple Liqueur,1,0008800403494,99 Brand Apple Liqueur - 42 Proof,99 Brand,50 ml,1.99,1.0
+Apple Liqueur,2,0008068639540,DeKuyper® Pucker Sour Apple Schnapps Liqueur,DeKuyper,750 ml,15.99,12.99
+Apple Liqueur,3,0008068639520,DeKuyper® Pucker Sour Apple Schnapps Liqueur,DeKuyper,1 l,17.99,14.99
+Apple Liqueur,4,0085019200502,American Born Apple Pie Moonshine,American Born,750 ml,21.99,
+Apple Slice,1,0073231300209,Crunch Pak® Grab'N Go Sweet Apple Slice Snack Pack,Crunch Pak,6 ct / 2 oz,3.99,
+Apple Slice,2,0073231300172,Crunch Pak® Peeled Apple Slices,Crunch Pak,18 ct / 24 oz,6.99,
+Apple Slice,3,0008200079417,Captain Morgan Sliced Apple Rum,Captain Morgan,750 ml,17.99,
+Apple Slice,4,0085006583552,Slice Apple Healthy Soda Can,Slice,12 fl oz,2.49,
+Apple Slice,5,0073231300210,Crunch Pak® Grab 'N Go Organic Sweet Apple Slices,Crunch Pak,5 ct / 2.2 oz,4.49,
+Apple Vodka,1,0008807618045,Ciroc Vodka Apple,CIROC,750 ml,24.99,
+Apple Vodka,2,0008200000104,Smirnoff Green Apple Vodka,Smirnoff,750 ml,11.99,
+Apple Vodka,3,0008500002487,New Amsterdam Apple Flavored Vodka,New Amsterdam,750 ml,6.99,
+Apple Vodka,4,0009674920045,Burnett's Sour Apple Vodka,Burnett's,750 ml,8.43,
+Apple Vodka,5,0085764100223,BuzzBallz Forbidden Apple Cocktail Single Can,BuzzBallz,200 ml,3.99,3.5
+Applejack,1,0003800027003,Kellogg's Apple Jacks Original,Apple Jacks,23 oz,6.49,
+Applejack,2,0004119210037,Kellogg's Apple Jacks Original,Apple Jacks,8.9 oz,4.29,
+Applejack,3,0003800028188,Kellogg's Apple Jacks Original,Apple Jacks,13.2 oz,5.79,
+Applejack,4,0003800086350,Kellogg's® Apple Jacks Cereal Cup,Apple Jacks,1.5 oz,1.25,
+Applejack,5,0085006107401,Jack & Sun™ Apple Fruit Ribbon,Jack & Sun,0.56 oz,1.25,
+Apricot Brandy,1,0008954012547,Hiram Walker Apricot Flavored Grape Brandy,Hiram Walker,750 ml,,
+Apricot Liqueur,1,0008954012547,Hiram Walker Apricot Flavored Grape Brandy,Hiram Walker,750 ml,,
+Apricot Preserves,1,0008870201561,Bonne Maman® Apricot Preserves,Bonne Maman,13 oz,7.49,5.99
+Apricot Preserves,2,0001111012345,Private Selection® Apricot Preserves,Private Selection,13 oz,5.29,
+Aquavit,1,0008676752006,Rumple Minze Schnapps/Aquavit Peppermint Schnapps,Rumple Minze,750 ml,24.99,
+Aquavit,2,0008676752004,Rumple Minze Schnapps/Aquavit Peppermint Schnapps,Rumple Minze,1.000 l,30.99,
+Aveze,1,0007771175540,AVERY® Standard Sheet Protector 10ct,Avery,1 ea,1.99,
+Aveze,2,0007278211111,Avery® Big Tab™ Insertable Binder Dividers,Avery,1 ct,2.19,
+Aveze,3,0007771117018,Avery® 1in Durable View Binder Colors,Avery,1 ea,8.99,
+Aveze,4,0007771117012,Avery® 1IN DURABLE VIEW BINDER WHITE,Avery,1 ea,8.99,
+Aveze,5,0007771117032,Avery® 2in Durable View Binder White,Avery,1 ea,9.99,
+Baileys Irish Cream,1,0008676721004,Baileys Original Irish Cream Liqueur,Bailey's,1.000 l,36.99,29.99
+Baileys Irish Cream,2,0008676770548,Baileys Chocolate Irish Cream Liqueur,Bailey's,750 ml,29.99,21.99
+Baileys Irish Cream,3,0008676721006,Baileys Original Irish Cream Liqueur,Baileys,750 ml,29.99,21.99
+Baileys Irish Cream,4,0008676721002,Baileys Original Irish Cream Liqueur,Baileys,1.750 l,54.99,43.99
+Baileys Irish Cream,5,0008676770176,Baileys Salted Caramel Irish Cream Liqueur,Baileys,750 ml,29.99,21.99
+Barbados Rum,1,0069552115486,Planteray Barbados 5 years Rum,Planteray,25.4 oz,24.99,
+Basil,1,0001111001812,Simple Truth Organic® Basil,Simple Truth Organic,0.5 oz,2.49,
+Basil,2,0001111000876,Simple Truth Organic® Basil,Simple Truth Organic,3 oz,3.99,
+Basil,3,0085392700300,Gotham Greens® Fresh Basil,Gotham Greens,1.25 oz,4.0,
+Basil,4,0002198522213,Goodness Gardens Organic Basil Clamshell,Goodness Gardens,0.5 oz,2.49,
+Basil,5,0005210000696,McCormick Basil Leaves,McCormick,0.62 oz,3.19,
+Basil Sprig,1,0001111016958,Kroger® Basil Garlic Pork Spring Rolls Family Size,Kroger,27 oz,11.99,
+Basil Sprig,2,0001111016959,Kroger® Thai Basil Chicken Spring Rolls Family Size,Kroger,15 ct,11.99,
+Basil Sprig,3,0005735635038,Thai Basil Chicken Spring Rolls 12.35 oz,SUMM!,12.35oz,5.99,
+Beer,1,0078615000014,Stella Artois Premium Beer,Stella Artois,12 bottles / 11.2 fl oz,19.49,17.99
+Beer,2,0001820015030,Natural Light American Lager Beer,Natural Light,30 cans / 12 fl oz,21.99,19.99
+Beer,3,0008382012368,Guinness Draught Stout Import Beer,Guinness,8 - 14.9 fl oz,18.99,17.99
+Beer,4,0008769200358,Samuel Adams Winter Break Seasonal Variety Beer,Samuel Adams,12 cans / 12 fl oz,19.99,18.99
+Beer,5,0008066095615,Corona Extra Mexican Lager Import Beer,Corona,12 bottles / 12 fl oz,19.99,17.99
+Berry,1,0001111063055,Private Selection® Triple Berry,Private Selection,7 oz,,
+Berry,2,0001111003931,Private Selection® Fresh Colossal Blueberries,Private Selection,9.8 oz,5.99,4.99
+Berry,3,0003338324000,Fresh Blackberries - 6 OZ Clamshell,Fresh Berries,6 oz,3.39,
+Berry,4,0003338320027,Fresh Strawberries – 1 LB Clamshell,Fresh Berries,1 lb,4.99,
+Berry,5,0003338324001,Fresh Blackberries - 12 OZ Clamshell,Fresh Berries,12 oz,4.99,
+Black Pepper,1,0001111011742,Smart Way™ Ground Black Pepper,Smart Way,2.25 oz,1.25,
+Black Pepper,2,0001111000301,Kroger® Coarse Ground Black Pepper,Kroger,1.75 oz,2.49,2.49
+Black Pepper,3,0001111001054,Kroger® Pure Ground Black Pepper Shaker,Kroger,1.85 oz,3.29,3.29
+Black Pepper,4,0001111068318,Kroger® Pure Ground Black Pepper Shaker,Kroger,4 oz,4.99,
+Black Pepper,5,0001111000323,Kroger® Pure Ground Black Pepper Shaker,Kroger,7 oz,8.49,
+Blackberry,1,0085521800874,Humm® Blackberry Probiotic Kombucha Single Can,Humm Kombucha,12 fl oz,3.29,
+Blackberry,2,0081921502141,Waterloo® Blackberry Lemonade Sparkling Water,Waterloo,12 fl oz,5.79,
+Blackberry,3,0086000533228,Hiyo Blackberry Lemon Organic Social Tonic 4pk,Hiyo,4 pk / 12 fl oz,16.99,12.99
+Blackberry,4,0006647900125,Clearly Canadian® Original Mountain Blackberry Sparkling Water Cans,Clearly Canadian,6 pk / 12 fl oz,7.99,
+Blackberry,5,0071575610022,Fresh Organic Blackberries,Fresh Berries,6 oz,4.39,
+Blended Rum,1,0008723695003,Mount Gay Eclipse Heritage Blend Rum,Mount Gay,750 ml,19.99,
+Blended Rum,2,0072105900150,"Appleton Estate Signature Blend Jamaica Rum, 750 mL",Appleton Estate,750.0 ml,21.99,
+Blended Scotch,1,0008366412026,Clan MacGregor Blended Scotch Whisky,Clan MacGregor,1.75 l,18.99,
+Blended Scotch,2,0008807618836,Buchanan's Whisky - Blended Scotch Pineapple,Buchanan's,750 ml,29.99,
+Blended Scotch,3,0008366487254,Monkey Shoulder Blended Malt Scotch Whisky,Monkey Shoulder,750 ml,34.99,
+Blended Scotch,4,0008811001130,Johnnie Walker Black Label Blended Scotch Whisky - Blended Scotch,Johnnie Walker,750 ml,38.99,
+Blended Scotch,5,0008811002130,Johnnie Walker Red Label Blended Scotch Whisky - Blended Scotch,Johnnie Walker,750 ml,24.99,
+Blended Scotch Whisky,1,0008366412026,Clan MacGregor Blended Scotch Whisky,Clan MacGregor,1.75 l,18.99,
+Blended Scotch Whisky,2,0008807618836,Buchanan's Whisky - Blended Scotch Pineapple,Buchanan's,750 ml,29.99,
+Blended Scotch Whisky,3,0008366487254,Monkey Shoulder Blended Malt Scotch Whisky,Monkey Shoulder,750 ml,34.99,
+Blended Scotch Whisky,4,0008811001130,Johnnie Walker Black Label Blended Scotch Whisky - Blended Scotch,Johnnie Walker,750 ml,38.99,
+Blended Scotch Whisky,5,0008811002130,Johnnie Walker Red Label Blended Scotch Whisky - Blended Scotch,Johnnie Walker,750 ml,24.99,
+Blood Orange Juice,1,0081861702564,Suja Organic Detox Blood Orange Shot,Suja,2 fl oz,3.29,3.29
+Blood Orange Juice,2,0081861702685,"Suja Organic Detox Tropical Blood Orange Cold Pressed Juice Drink, 12 fl oz Bottle",Suja,12 fl oz (354ml),3.99,
+Blue Curacao,1,0008800403381,"Classica Blue Curaçao Liqueur Bottle – 15% ABV (30 Proof), Vibrant Citrus Liqueur",Classica,750 ml,10.88,6.99
+Blueberry Preserves,1,0001111012344,Private Selection® Blueberry Preserves,Private Selection,13 oz,5.29,
+Blueberry Preserves,2,0008870201566,Bonne Maman® Wild Blueberry Preserves,Bonne Maman,13 oz,7.49,5.99
+Blueberry Preserves,3,0081794401050,Murray's® Wild Blueberry Preserves,Murray's,10 oz,9.49,
+Bottle,1,0088877704307,Everyday Living® Dispenser Bottle,Everyday Living,12 fl oz,1.99,
+Bottle,2,0005200001478,Gatorade® Gx Black Water Bottle,Gatorade,30 oz,24.99,
+Bottle,3,0005200005391,Gatorade® Gx Frosted Camo Water Bottle,Gatorade,30 oz,24.99,
+Bottle,4,0005200004944,Gatorade® Gx Marble Blue Water Bottle,Gatorade,30 oz,24.99,
+Bottle,5,0084728008032,BlenderBottle Classic V2 Shaker Bottle - Black,BlenderBottle®,28 oz,11.99,
+Bourbon,1,0008524613943,Maker's Mark Bourbon Whisky,Maker's Mark,750 ml,26.99,
+Bourbon,2,0009674900006,Elijah Craig Small Batch Bourbon,Elijah Craig,750 ml,29.99,
+Bourbon,3,0008112800150,Woodford Reserve Kentucky Straight Bourbon Whiskey,Woodford Reserve,750 ml,37.99,
+Bourbon,4,0004006340031,Four Roses Small Batch Straight Bourbon,Four Roses,750 ml,36.99,
+Bourbon,5,0004006340002,"Four Roses Single Barrel OBSV Bourbon, 100 Proof",Four Roses,750 ml,49.99,
+Brandied Cherry,1,0081000250296,MusclePharm® Liquid L-Carnitine 3000 Sour Cherry,MusclePharm,16 fl oz,29.99,
+Brandy,1,0008800402598,Tuaca Brandy,Tuaca,750 ml,20.99,
+Brandy,2,0008500000426,E&J VS Brandy,E&J,375 ml,4.49,
+Brandy,3,0008500000413,E&J VS Brandy,E&J,750 ml,11.99,
+Brandy,4,0008603681559,Christian Brothers VS Brandy,Christian Brothers,750 ml,11.99,
+Brandy,5,0008500000415,E&J VS Brandy,E&J,1.75 l,23.99,
+Brown Sugar,1,0001111085585,Kroger® Light Brown Sugar,Kroger,32 oz,2.39,2.0
+Brown Sugar,2,0001111085325,Simple Truth Organic® Light Brown Sugar,Simple Truth Organic,24 oz,4.29,
+Brown Sugar,3,0001111083563,Kroger® Dark Brown Sugar,Kroger,32 oz,2.39,2.0
+Brown Sugar,4,0001111087660,Kroger® Dark Brown Sugar,Kroger,32 oz,2.29,2.0
+Brown Sugar,5,0001111085347,Simple Truth Organic® Powdered Sugar,Simple Truth Organic,16 oz,3.79,
+Bénédictine,1,0008048054540,BÉNÉDICTINE® B&B Liqueur,Dom Benedictine,750 ml,36.99,
+C Ice,1,0004138710240,4C® Peach Iced Tea Mix,4C,66.10 oz,9.99,
+C Ice,2,0004138761358,4C Instant Lemon Iced Tea Mix,4C,66.1 oz,9.99,
+C Sugar,1,0078616200373,vitaminwater® Zero Sugar Power-C Dragonfruit Flavored Water Beverage Bottle,Vitaminwater,20 fl oz,1.99,
+C Sugar,2,0031254663261,HALLS Defense Sugar Free Assorted Citrus Vitamin C Dietary Supplement Drops,HALLS,25 ct,2.79,
+C Sugar,3,0084259513926,C4 Energy Zero Sugar Cereal Killer Performance Energy Drink Can,C4,16 fl oz,3.29,2.99
+C Sugar,4,0084259513931,C4 Energy Zero Sugar Mango Fuego Performance Energy Drink Can,C4,16 fl. oz,3.29,2.99
+C Sugar,5,0084259512175,C4 Energy Zero Sugar Strawberry Blast Performance Energy Drink Can,C4,16 fl. oz,3.29,2.99
+C Water,1,0078616201000,vitaminwater® Power-C Dragonfruit Flavored Water Beverage Bottle,Vitaminwater,20 fl oz,1.99,
+C Water,2,0078616200355,vitaminwater® Power-C Dragonfruit Flavored Water Beverage Bottles,Vitaminwater,6 bottles / 16.9 fl oz,7.49,
+C Water,3,0078616200373,vitaminwater® Zero Sugar Power-C Dragonfruit Flavored Water Beverage Bottle,Vitaminwater,20 fl oz,1.99,
+C Water,4,0085027400749,C2O® The Original Coconut Water Carton,C2O,8 ct / 10.5 fl oz,11.99,
+C Water,5,0078616241190,vitaminwater® Zero Sugar Power-C Dragonfruit Flavored Water Beverage Bottles,Glaceau,6 pk / 16.9 fl oz,7.49,
+Campari,1,0001111091687,Private Selection® Campari Tomatoes,Private Selection,16 oz,3.99,
+Campari,2,0088734100709,Campari Negroni RTD,Campari,375 ml,11.99,
+Campari,3,0072105904100,"Campari Liqueur, 1L",Campari,1000.0 ml,37.99,
+Campari,4,0072105904750,"Campari Italian Liqueur, 750 ml",Campari,750.0 ml,31.99,
+Candied Ginger,1,0001111015771,Kroger® Crystallized Ginger,Kroger,8 oz,4.99,
+Cane Syrup,1,0003367406970,Nature’s Way Sambucus Traditional Elderberry Immune with Superfood Antioxidants Berry Flavored Syrup,Nature's Way,4 fl oz,16.99,
+Cane Syrup,2,0089611600110,Sambucol Black Elderberry Vegan Immune Support Syrup - 4 fl oz,Sambucol,4 fluid ounces,10.99,
+Carbonated Lime Soda,1,0004900004782,Sprite® Lemon-Lime Caffeine Free Soda Glass Bottle,Sprite,355 ml,2.79,2.5
+Carbonated Lime Soda,2,0009047821413,Jarritos® Mandarin Soda Bottles,Jarritos,4 pk / 12.5 fl oz,4.29,
+Carbonated Lime Soda,3,0004900004784,Fanta® Orange Mexico Soda Glass Bottle,Fanta,355 ml,2.79,2.5
+Carbonated Lime Soda,4,0084044220041,"Liquid Death, Severed Lime, Soda-Flavored Sparkling Water, 6-Pack (12oz Cans)",Liquid Death,6 ct / 12 fl oz,7.99,
+Carbonated Lime Soda,5,0081008995676,Vital Proteins Adult Nutrition Lemon Lime Sparkling Water,Vital Proteins,12 fl oz,3.19,2.99
+Cassis,1,0004132222451,Seapak Classic Shrimp Scampi,SeaPak,10 oz,9.99,
+Cassis,2,0001380010072,Stouffer's Classic Meatloaf Frozen Meal,Stouffer's,9.875 oz,3.69,
+Cassis,3,0002113100041,Marie Callender's Classic Chicken Parmigiana Bowl,Marie Callender's,12.5 oz,3.39,
+Cassis,4,0005100006514,Hungry-Man Selects Classic Fried Chicken,Hungry-Man,16 oz,5.99,
+Cassis,5,0004112907782,Classico Roasted Garlic Spaghetti Pasta Sauce,Classico,24 oz,3.29,2.5
+Cava,1,0003329369000,Segura Viudas Brut Cava Spain Sparkling Wine,Segura Viudas,750 ml,13.99,10.99
+Cava,2,0003329300300,Freixenet Brut Cordon Negro Cava Spain Sparkling Wine,Freixenet,750 ml,15.99,12.99
+Cava,3,0001111009010,Private Selection® Italian Cavatappi,Private Selection,16 oz,1.99,1.67
+Cava,4,0001111014164,Kroger® Cavatappi Noodles,Kroger,16 oz,1.33,1.0
+Cava,5,0002409407087,De Cecco Cavatappi 1 LB. Pasta,De Cecco,1 lbs,3.79,2.79
+Celery,1,0000000004070,Sleeved Celery,,1 ct,1.49,
+Celery,2,0001111065513,Kroger® Celery Bites,Kroger,20 oz,3.79,
+Celery,3,0007315065200,DANDY® Celery Stick 4in 8oz,Dandy,8 oz,2.49,
+Celery,4,0000000094070,Organic Celery,Fresh Celery,1 ct,2.99,
+Celery,5,0001111091635,Kroger® Celery Hearts,Fresh Celery,16 oz,3.99,
+Celery Salt,1,0001111000297,Kroger® Celery Salt Shaker,Kroger,3.75 oz,2.49,2.49
+Celery Salt,2,0001732400217,"Spice Islands Celery Salt, Kosher",Spice Islands,3 oz,7.49,7.49
+Chambord,1,0008330003452,Chambord Black Raspberry Liqueur,Chambord,375 ml,16.99,
+Champagne,1,0008470409132,Korbel Brut California Champagne,Korbel,750 ml,16.99,13.99
+Champagne,2,0008175381475,Veuve Clicquot Yellow Label Champagne,Veuve Clicquot,750 ml,79.99,74.99
+Champagne,3,0008469250164,Taittinger La Francaise Brut Champagne,Taittinger,750 ml,79.99,73.99
+Champagne,4,0008500000743,Andre Brut Champagne California Sparkling Wine,Andre,750 ml,9.99,7.99
+Champagne,5,0008175305020,Veuve Clicquot Brut Champagne France Sparkling Wine,Veuve Clicquot,750 ml,77.99,74.99
+Cherry Bitters,1,0088564505094,Bodycology® Cherry Blossom Shea Butter Body Cream,Bodycology,8 oz,5.99,
+Cherry Brandy,1,0008800404541,99 Brand Cherry Limeade Liqueur,99 Brand,50 ml,1.0,
+Cherry Brandy,2,0007631044011,Homemade Brand TM Cherry Cordial,Homemade Brand,front,6.79,5.99
+Cherry Brandy,3,0007631008010,Homemade Brand Cherry Cordial 16FO Ice Cream,Homemade Brand,front,4.29,
+Cherry Brandy,4,0007631008077,Homemade™ Brand Chocolate Cherry Cordial Ice Cream Pint,Homemade Brand,16 oz,4.29,
+Cherry Liqueur,1,0008800404541,99 Brand Cherry Limeade Liqueur,99 Brand,50 ml,1.0,
+Cherry Liqueur,2,0009674902185,Evan Williams Cherry Whiskey Liqueur,Evan Williams,750 ml,15.99,
+Cherry Liqueur,3,0008722912781,Luxardo Originale Cherry Maraschino,LUXARDO,375 ml,,
+Chocolate Bitters,1,0073149305010,Graeter's Bittersweet Chocolate Dessert Topping,Graeter's,10 oz,5.49,
+Chocolate Bitters,2,0074759961274,Ghirardelli Premium Baking 60% Cacao Bittersweet Chocolate Chips,Ghirardelli,10 ounces,7.99,6.99
+Chocolate Bitters,3,0074759961827,Ghirardelli Premium 60% Cacao Bittersweet Chocolate Baking Bar,Ghirardelli,4 ounces,5.99,4.5
+Chocolate Bitters,4,0074759961913,Ghirardelli 60% Cacao Bittersweet Chocolate Premium Baking Chips,Ghirardelli,20 ounces,14.29,12.79
+Cider,1,0001111048621,Kroger® Apple Cider,Kroger,1 gal,6.99,
+Cider,2,0001111048625,Kroger® Apple Cider 100% Juice,Kroger,64 fl oz,3.99,
+Cider,3,0004124400006,Martinelli's Sparkling Apple Cider,Martinelli's,1 ct / 25.4 fl oz,4.39,3.99
+Cider,4,0001111015377,Kroger® 100% Juice Spiced Apple Cider,Kroger,64 fl oz,2.99,
+Cider,5,0008769282102,Angry Orchard Crisp Apple Hard Cider Beer,Angry Orchard,6 bottles / 12 fl oz,11.99,10.99
+Cilantro Leaf,1,0063912388006,Fresh Cut In Store Chopped Cilantro & White Onions,Japanese Food Express Inc,5 oz,2.99,
+Cinnamon,1,0005210000438,McCormick Ground Cinnamon,McCormick,2.37 oz,3.49,
+Cinnamon,2,0005210000442,McCormick Cinnamon Sticks,McCormick,0.75 oz,6.99,
+Cinnamon,3,0001111000315,Kroger® Ground Cinnamon Shaker,Kroger,6.5 oz,4.99,4.99
+Cinnamon,4,0001111011748,Smart Way™ Ground Cinnamon,Smart Way,1.94 oz,1.25,
+Cinnamon,5,0001111072972,Private Selection® Ground Cinnamon Shaker,Private Selection,1.62 oz,3.49,
+Cinnamon Stick,1,0001111002561,Private Selection® Cinnamon Sticks,Private Selection,0.77 oz,4.49,
+Cinnamon Stick,2,0005210000442,McCormick Cinnamon Sticks,McCormick,0.75 oz,6.99,
+Cinnamon Stick,3,0001732400227,Spice Islands® Cinnamon Sticks,Spice Islands,0.7 oz,11.99,11.99
+Cinnamon Stick,4,0001111068399,Kroger® Cinnamon Sticks Container,Kroger,1 oz,3.99,3.99
+Cinnamon Stick,5,0005210000333,McCormick Gourmet Organic Saigon Cinnamon Sticks,McCormick,0.75 oz,8.99,4.49
+Cinnamon Syrup,1,0002400026127,"Del Monte® Fruit Delights Sliced Pears with Cinnamon in Extra Light Syrup, 15 oz. Can",Del Monte,15 onz,3.29,
+Citrus Vodka,1,0008200080384,Smirnoff Citrus Vodka,Smirnoff,1.750 l,13.99,
+Citrus Vodka,2,0009674920034,Burnett's Citrus Vodka,Burnett's,750 ml,4.96,
+Citrus Vodka,3,0008048028204,Grey Goose Le Citron Citrus Vodka,Grey Goose,750 ml,24.99,
+Citrus Vodka,4,0009674920033,Burnett's Citrus Vodka,Burnett's,1.75 l,,
+Citrus Vodka,5,0072105962750,"SKYY Infusions Citrus, 750ml",Skyy Vodka,750.0 ml,12.99,
+Citruses,1,0000000003632,Sumo Citrus® Mandarin Orange,Sumo Citrus,1 ct,2.99,
+Citruses,2,0072542200007,Sumo Citrus® Mandarin Bag,Sumo Citrus,2 lb,5.99,
+Citruses,3,0004900003105,Fresca® Grapefruit Citrus Soda Cans,Fresca,12 pk / 12 fl oz,11.99,
+Citruses,4,0001200000134,Diet Mountain Dew® Citrus Soda Bottle,Mountain Dew,20 fl oz,2.89,
+Citruses,5,0007800001616,Squirt Citrus Grapefruit Soda Cans,Squirt,12 pk / 12 fl oz,11.99,
+Clear Honey,1,0361630435485,CoverGirl Clean Invisible Liquid Foundation 163 Golden Honey,CoverGirl,1 fl oz,11.49,
+Clear Honey,2,0003700067510,Febreze Bathroom Air Freshener Gain Honey Berry Hula,Febreze,2 ct,7.49,
+Clear Honey,3,0007430501433,Bragg® Organic Apple Cider Vinegar Honey Cayenne Wellness Cleanse,Bragg,16 fl oz,7.99,
+Clear Honey,4,0080812417425,Mrs. Meyer's Clean Day Hand Soap Honeysuckle,Mrs. Meyer's Clean Day,12.5 fl oz,5.49,
+Clear Honey,5,0006233801347,"Air Wick Plug-In Scented Oil Refills, Lush Honeysuckle & Raspberry, 4 Count",Air Wick,4 ct,12.99,10.99
+Clove,1,0001732400229,Spice Islands® Ground Cloves,Spice Islands,1.9 oz,12.99,12.99
+Clove,2,0001111001057,Kroger® Whole Cloves Shaker,Kroger,1.25 oz,4.99,4.99
+Clove,3,0001111001583,Kroger® Ground Cloves Shaker,Kroger,1.70 oz,3.99,3.99
+Clove,4,0001111016152,Private Selection® Whole Cloves Shaker,Private Selection,1.38 oz,8.49,
+Clove,5,0001111072869,Private Selection® Ground Cloves Shaker,Private Selection,1.55 oz,5.99,
+Cocoa Powder,1,0001111012148,Simple Truth Organic® Dutch Process Unsweetened 100% Cocoa Powder,Simple Truth Organic,8 oz,7.99,
+Cocoa Powder,2,0003400005200,HERSHEY'S Natural Unsweetened Cocoa Powder Can,Hershey's,8 oz,6.79,5.99
+Cocoa Powder,3,0074759961703,GHIRARDELLI Premium Baking Cocoa 100% Cocoa Unsweetened Cocoa Powder,Ghirardelli,8 ounces,9.99,7.49
+Cocoa Powder,4,0074759940610,Ghirardelli Premium Baking Cocoa 100% Cocoa Dutch Process Unsweetened Cocoa Powder,Ghirardelli,8 ounces,9.99,7.49
+Cocoa Powder,5,0001111076927,BAKING COCOA - KROGER - 8 OZ,Kroger,8 oz,5.99,
+Coconut Cream,1,0061278110108,Marie Callender's® Coconut Cream Pie,Marie Callender's,30.3 oz,8.99,6.99
+Coconut Cream,2,0073762801092,Thai Kitchen Gluten Free Unsweetened Coconut Cream,Thai Kitchen,13.66 fl oz,6.79,
+Coconut Cream,3,0007049110009,Simply Squeeze Coco Real® Cream of Coconut Mixer,Simply Squeeze,21 oz,4.99,4.49
+Coconut Cream,4,0001111105487,Dove Replenishing Dragonfruit & Coconut Cream Bar Soap,Dove,4 ct / 3.75 oz,9.49,
+Coconut Cream,5,0007940051549,Dove ® Anti-Perspirant Aerosol Dragon Fruit & Coconut Cream,Dove,3.8 oz,9.99,
+Coconut Liqueur,1,0008954044901,Malibu Original Carribean Rum with Coconut Liqueur,Malibu,750 ml,17.99,
+Coconut Liqueur,2,0008500003576,Rum Chata Coconut Cream Liqueur,Rum Chata,750 ml,,
+Coconut Syrup,1,0001111013175,Private Selection® Pineapple Spears in Light Syrup With Coconut Water,Private Selection,35 oz,8.49,
+Coconut Water,1,0085907800215,Harmless Harvest ® Organic Coconut Water,Harmless Harvest,16 fl oz,5.49,4.49
+Coconut Water,2,0089899900050,Vita Coco® The Original Coconut Bottled Water,Vita Coco,1 liter,4.79,
+Coconut Water,3,0085027400749,C2O® The Original Coconut Water Carton,C2O,8 ct / 10.5 fl oz,11.99,
+Coconut Water,4,0089899901200,Vita Coco® Original Coconut Bottled Water,Vita Coco,4 cartons / 16.9 fl oz,11.49,
+Coconut Water,5,0089899900690,Vita Coco® Original Coconut Bottled Water,Vita Coco,12 bottles / 11.1 fl oz,19.99,
+Coffee,1,0002550030407,"Folgers Classic Roast Ground Coffee, Medium Roast",Folgers,25.9 oz,16.99,14.99
+Coffee,2,0001111015000,Kroger® Original Medium Roast Ground Coffee,Kroger,29 oz,14.49,12.99
+Coffee,3,0004300009422,"Maxwell House Original Roast Ground Coffee, Canister",Maxwell House,27.5 oz,15.49,
+Coffee,4,0076211120605,Starbucks® House Blend Medium Roast Ground Coffee,Starbucks,12 oz,12.99,9.99
+Coffee,5,0001291901206,Seattle's Best Coffee Breakfast Blend Medium Roast Ground Coffee,Seattle's Best,12 oz,9.79,8.99
+Coffee Beans,1,0076211120602,Starbucks® Espresso Roast Dark Roast Whole Bean Coffee,Starbucks,12 oz,12.99,9.99
+Coffee Beans,2,0001114110791,Eight O' Clock The Original Whole Bean Coffee 18 oz,Eight O'Clock,18 oz,13.99,8.49
+Coffee Beans,3,0076211193448,Starbucks® Pike Place Medium Roast Whole Bean Coffee,Starbucks,12 oz,12.99,9.99
+Coffee Beans,4,0088133400051,Dunkin’ Original Blend Medium Roast Whole Bean Coffee,Dunkin',12 oz,11.99,8.99
+Coffee Beans,5,0001114110790,Eight O'Clock Coffee™ Medium Roast Whole Bean Coffee - The Original,Eight O'Clock,11 oz,8.99,5.99
+Coffee Liqueur,1,0008800403393,Cafe Dulce Coffee Liqueur,Cafe Dulce,750 ml,12.88,9.99
+Coffee Liqueur,2,0008954044706,Kahlua Especial Coffee Liqueur,Kahlua,750 ml,21.99,
+Coffee Liqueur,3,0008954012271,Kahlua The Original Coffee Liqueur,Kahlua,750 ml,25.99,18.99
+Coffee Liqueur,4,0008954012269,Kahlua The Original Coffee Liqueur,Kahlua,1.75 l,54.99,
+Coffee Liqueur,5,0008954012270,Kahlua The Original Coffee Liqueur,Kahlua,1.0 l,29.99,24.99
+Cognac,1,0081011807006,Courvoisier Vs Cognac,Courvoisier,750 ml,29.99,
+Cognac,2,0008048000292,D'USSÉ® VSOP Cognac,D'usse,750 ml,44.99,
+Cognac,3,0008043240081,Martell Vs Cognac,Martell,750 ml,34.99,
+Cognac,4,0081011807005,Courvoisier Vs Cognac,Courvoisier,375 ml,16.99,
+Cognac,5,0008811015055,Hennessy Very Special Cognac,Hennessy,750 ml,39.99,
+Cognac Vsop,1,0008048000292,D'USSÉ® VSOP Cognac,D'usse,750 ml,44.99,
+Cognac Vsop,2,0008048000293,D'USSÉ® VSOP Cognac,D'usse,375 ml,27.99,
+Cognac Vsop,3,0008723600116,Remy Martin VSOP Cognac,Remy Martin,750 ml,46.99,
+Cognac Vsop,4,0081011807011,"Courvoisier VSOP Cognac, 750 ml",Courvoisier,750.0 ml,43.99,
+Cognac Vsop,5,0008800404549,Paul Masson VSOP Grande Amber Brandy,Paul Masson,375 ml,3.99,
+Cola,1,0001200080994,Pepsi Cola® Soda Cans,Pepsi,12 ct / 12 fl oz,11.99,
+Cola,2,0001111049680,Big K® Cola Soda Cans,Kroger,12 pk / 12 fl oz,5.0,
+Cola,3,0001111049180,Big K® Cola Soda Bottle,Kroger,2 liter,1.0,
+Cola,4,0001111049684,Diet Big K® Cola No Calorie Soda Cans,Kroger,12 pk / 12 fl oz,5.0,
+Cola,5,0001111000552,Kroger® Big K® Zero Sugar Zero Calorie Cola Soda Bottle,Kroger,2 liter,1.0,
+Cranberry,1,0001111013776,Kroger® 100% Cranberry Juice,Kroger,64 fl oz,4.29,
+Cranberry,2,0001111013772,Kroger® Cranberry Juice Cocktail,Kroger,64 fl oz,2.99,
+Cranberry,3,0003120020007,Ocean Spray® Cranberry Juice Cocktail,Ocean Spray,64 fluid ounces,3.79,
+Cranberry,4,0003120003469,Ocean Spray® 100% Juice Cranberry Juice Blend,Ocean Spray,64 fluid ounces,4.49,
+Cranberry,5,0003120020300,Ocean Spray® Cranberry Juice Cocktail,Ocean Spray,101.4 fluid ounces,5.49,5.0
+Cranberry Juice,1,0001111013776,Kroger® 100% Cranberry Juice,Kroger,64 fl oz,4.29,
+Cranberry Juice,2,0001111013772,Kroger® Cranberry Juice Cocktail,Kroger,64 fl oz,2.99,
+Cranberry Juice,3,0003120020007,Ocean Spray® Cranberry Juice Cocktail,Ocean Spray,64 fluid ounces,3.79,
+Cranberry Juice,4,0003120003469,Ocean Spray® 100% Juice Cranberry Juice Blend,Ocean Spray,64 fluid ounces,4.49,
+Cranberry Juice,5,0007468210350,R.W. Knudsen Just Cranberry 100% Juice Bottle,R.W. Knudsen,32 fl oz,8.99,6.99
+Cream,1,0001111050313,Kroger® Whipping Cream Pint,Kroger,1 pt,3.29,
+Cream,2,0074236521685,Horizon Organic Heavy Whipping Cream,Horizon Organic,1 pt,7.49,
+Cream,3,0001111016373,Kroger® Original Sour Cream,Kroger,24 oz,2.89,
+Cream,4,0001111050315,Kroger® Heavy Whipping Cream Pint,Kroger,1 pt,3.39,
+Cream,5,0001111050312,Kroger® Heavy Whipping Cream Quart,Kroger,1 qt,5.0,
+Creme de Banane,1,0008068633302,DeKuyper Créme De Banana Liqueur,DeKuyper,750 ml,12.99,
+Crème de Menthe,1,0004118617224,Andes® Creme De Menthe,Andes,7.6 oz,6.99,5.99
+Crème de Menthe,2,0004118618205,Andes® Creme De Menthe Baking Chips,Andes,10 oz,4.99,
+Crème de Menthe,3,0008068633940,DeKuyper Crème De Menthe Green Liqueur,DeKuyper,750 ml,12.99,
+Crème de Menthe,4,0004118600041,Andes Creme De Menthe Chocolate Thin Mints 4.67 ounce Box,Andes,4.67 oz,5.49,3.49
+Cucumber Juice,1,0086001375290,Huel RTD Daily Greens Apple Cucumber Mint Drink,Huel,355 ml,3.19,2.99
+Curry,1,0001111068368,Kroger® Curry Powder Shaker,Kroger,1.62 oz,4.99,4.99
+Curry,2,0073762800300,Red Curry Paste,Thai Kitchen,4 oz,5.99,5.79
+Curry,3,0001111015429,Simple Truth Organic® Curry Powder Shaker,Simple Truth Organic,1.70 oz,3.99,3.99
+Curry,4,0007488003004,S&B® Golden Curry® Mild Sauce Mix,S&B,3.2 oz,3.79,
+Curry,5,0001111012988,Private Selection® Thai Style Red Curry Paste,Private Selection,4.5 oz,3.59,
+Cynar,1,0007673731010,Clearfruit Strawberry Watermelon Flavored Bottled Water,Clearfruit,20 fl oz,1.25,
+Cynar,2,0038137001936,Clean & Clear Deep Action Exfoliating Face Wash,Clean & Clear,5 oz,7.49,6.74
+Cynar,3,0038137115349,Clean & Clear Essentials Oil-Free Foaming Face Wash Fragrance-Free Removes Oil,Clean & Clear,8 fl. oz,5.99,
+Cynar,4,0030065036340,Clear Care® Plus with HydraGlyde® 3% Hydrogen Peroxide Soft & RGP Lens Solution Twin Pack,Clear Care,2 ct / 12 fl oz,20.99,17.99
+Cynar,5,0038137001619,Clean & Clear Morning Burst Oil-Free Exfoliating Face Wash with Vitamin C & Pro-Vitamin B5,Clean & Clear,5 oz,6.79,6.04
+Dark Rum,1,0008800403654,Myers's Original Dark Rum,Myers's,750 ml,11.49,
+Dark Rum,2,0008068696746,Cruzan® Aged Dark Rum,Cruzan,750 ml,10.99,
+Dark Rum,3,0008048000526,Bacardi Black Dark Rum,Bacardi,750 ml,14.99,
+Dark Rum,4,0008681651744,Lady Bligh Authentic Spiced Dark Rum,Lady Bligh,750 ml,7.99,
+Dark Rum,5,0008068697013,Cruzan Black Cherry Dark Rum,Cruzan,750 ml,12.99,
+Dill Sprig,1,0002600000421,Elmer's® Craft Bond® Multi-Purpose Spray Adhesive,Elmer's,4 oz,5.99,
+Dominican Rum,1,0085644200508,Kirk and Sweeney Dominican Rum 12 Year,Kirk and Sweeney,750 ml,32.99,
+Dominican Rum,2,0085644200510,Kirk and Sweeney 23 Year Dominican Rum,Kirk and Sweeney,750 ml,52.99,
+Donn's Mix,1,0085002478251,Miss Jones Baking Co. Gluten Free Cinnamon Sugar Donut Muffin Kit,Miss Jones,14.5 oz,6.99,6.12
+Dr Bitters,1,0081002120727,Dr Teal's® Shea Butter & Almond Oil Shea Butter Scrub,Dr Teal's,19 oz,7.99,
+Dr Bitters,2,0081009559568,Dr. Squatch® Fresh Falls Scent Easy Glide Shave Butter,Dr. Squatch,6 fl oz,14.99,
+Dr Bitters,3,0081106801993,Dr Teal's® Moisturizing Bath & Body Oil with Shea Butter & Almond Oil,Dr Teal's,8.8 fl oz,5.99,
+Dr Bitters,4,0081106801769,Dr Teal's® With Shea Butter & Almond Oil Epsom Salt Magnesium Soak,Dr Teal's,3 lbs,6.0,
+Dr Bitters,5,0081009559567,Dr. Squatch® Wood Barrel Bourbon Scent Easy Glide Shave Butter,Dr. Squatch,6 fl oz,14.99,
+Dr Tea,1,0085004482160,Brew Dr.® Peach Iced Tea,Brew Dr.,12 fl oz,2.99,2.71
+Dr Tea,2,0085004482146,Brew Dr.@ Iced Tea Organic Raspberry,Brew Dr.,12 fl oz,2.99,2.71
+Dr Tea,3,0085004482143,Brew Dr Classic Iced Tea,Brew Dr.,12 fl oz,2.99,2.71
+Dr Tea,4,0085004482117,Brew Dr.® Kombucha Organic Iced Tea Lemonade,Brew Dr. Kombucha,14 fl oz,3.49,2.69
+Dr Tea,5,0085004482144,Brew Dr Iced Tea & Lemonade,Brew Dr.,12 fl oz,2.99,2.71
+Dr Vanilla Extract,1,0081010661604,"Dr Teal's® Body Wash with Pure Epsom Salt, Vanilla Comfort with Vanilla Extract",Dr Teal's,24 fl oz,6.0,
+Drambuie,1,0008366487362,Drambuie Scotch Whisky Liqueur,Drambuie,750 ml,39.99,
+Dry Vermouth,1,0008500000691,Gallo Dry Vermouth,Gallo Family Vineyards,750 ml,7.99,6.99
+Dry Vermouth,2,0001103442005,MARTINI & ROSSI Extra Dry Italy Vermouth Cocktail Mixer,Martini & Rossi,750 ml,12.99,
+Dry Vermouth,3,0007321400614,"Mezzetta Spanish Queen Martini Olives Marinated in Dry Vermouth, 10 oz",Mezzetta,10 oz,7.29,5.49
+Dry White Wine,1,0008858664289,Chateau Ste. Michelle Dry Riesling Washington White Wine,Chateau Ste Michelle,750 ml,12.99,9.99
+Dry White Wine,2,0018310300001,Dr. Loosen Dry Riesling Germany White Wine,Dr. Loosen,750 ml,15.99,10.99
+Dry White Wine,3,0008380404723,Cook's California Champagne Extra Dry White Sparkling Wine,Cook's,750 ml,12.99,8.99
+Dry White Wine,4,0008600331900,Drylands Sauvignon Blanc 2024 Marlborough New Zealand,Drylands,750 ml,20.99,18.99
+Ds Bitters,1,0018554410000,Gaucho Ranch Dulce De Leche Spread,Gaucho Ranch,15 oz,4.99,
+Ds Bitters,2,0084004471566,eos Crème de Pistachio Cashmere Lip Butter,EOS,.35 fl oz,7.99,
+Ds Bitters,3,0084004471535,eos Crème de Pistachio Cashmere Whipped Oil Butter,EOS,12 oz,14.99,
+Ds Chocolate Bitters,1,0073149305010,Graeter's Bittersweet Chocolate Dessert Topping,Graeter's,10 oz,5.49,
+Ds Chocolate Bitters,2,0074759961274,Ghirardelli Premium Baking 60% Cacao Bittersweet Chocolate Chips,Ghirardelli,10 ounces,7.99,6.99
+Ds Chocolate Bitters,3,0074759961827,Ghirardelli Premium 60% Cacao Bittersweet Chocolate Baking Bar,Ghirardelli,4 ounces,5.99,4.5
+Ds Chocolate Bitters,4,0074759961913,Ghirardelli 60% Cacao Bittersweet Chocolate Premium Baking Chips,Ghirardelli,20 ounces,14.29,12.79
+Ds Cinnamon,1,0007343500097,KING’S HAWAIIAN® Cinnamon Swirl Bites,King's Hawaiian,10.2 oz,7.99,6.99
+Ds Cinnamon,2,0001800000501,Pillsbury™ Cinnamon Rolls with Original Icing,Pillsbury,8 ct / 1.55 oz,3.39,3.0
+Ds Cinnamon,3,0001111062977,Bakery Fresh Cinnamon Rolls With Drizzled White Icing,Bakery Fresh,8 ct,5.99,
+Ds Cinnamon,4,0001800000507,Pillsbury™ Cinnamon Rolls with Original Icing,Pillsbury,5 ct / 1.46 oz,2.49,
+Ds Cinnamon,5,0001800000512,Pillsbury™ Cinnamon Rolls with Cream Cheese Icing,Pillsbury,8 ct / 1.55 oz,3.39,3.0
+Ds Cocoa Powder,1,0085079100237,PB2® Peanut Butter Powder with Cocoa,PB2,16 oz,9.99,
+Ds Cocoa Powder,2,0001111012148,Simple Truth Organic® Dutch Process Unsweetened 100% Cocoa Powder,Simple Truth Organic,8 oz,7.99,
+Ds Cocoa Powder,3,0003400005200,HERSHEY'S Natural Unsweetened Cocoa Powder Can,Hershey's,8 oz,6.79,5.99
+Ds Cocoa Powder,4,0074759961703,GHIRARDELLI Premium Baking Cocoa 100% Cocoa Unsweetened Cocoa Powder,Ghirardelli,8 ounces,9.99,7.49
+Ds Cocoa Powder,5,0005000049590,Nestle Hot Cocoa Rich Milk Chocolate Flavored Mix Powder,Nestle,6.82 oz,3.29,2.0
+Ds Egg White,1,0071514150349,Eggland's Best Classic Large White Eggs,Eggland's Best,12 ct,4.79,
+Ds Egg White,2,0071514111657,Eggland's Best Classic Large White Eggs,Eggland's Best,24 ct,8.99,
+Ds Egg White,3,0071514150121,"Eggland's Best Hard Cooked Eggs, Medium White",Eggland's Best,6 count,3.99,
+Ds Egg White,4,0001111060933,Kroger® Grade A Large White Eggs,Kroger,18 ct,2.65,
+Ds Egg White,5,0001111060903,Kroger® Grade A Large White Eggs,Kroger,12 ct,1.79,
+Ds Lemon Juice,1,0001111070205,Kroger® 100% Lemon Juice,Kroger,15 fl oz,1.79,
+Ds Lemon Juice,2,0001111070207,Kroger® 100% Lemon Juice,Kroger,32 fl oz,3.49,
+Ds Lemon Juice,3,0004260847094,Lakewood® Organic Pure Lemon Juice,Lakewood Organic,32 fl oz,8.99,
+Ds Lemon Juice,4,0004140901396,Italia™ Garden Lemon Juice,Italia Garden,4 fl oz,1.25,
+Ds Lemon Juice,5,0004140901397,Italia Garden Organic Perfectly Lemon Juice,Italia Garden,4 fl oz,1.65,
+Ds Lime Bitters,1,0007549600040,Angostura® Aromatic Bitters,Angostura,4 fl oz,11.49,
+Ds Lime Bitters,2,0007549633114,Angostura® Orange Bitters,Angostura,4 fl oz,11.49,
+Ds Lime Bitters,3,0074759961274,Ghirardelli Premium Baking 60% Cacao Bittersweet Chocolate Chips,Ghirardelli,10 ounces,7.99,6.99
+Ds Lime Bitters,4,0074759961827,Ghirardelli Premium 60% Cacao Bittersweet Chocolate Baking Bar,Ghirardelli,4 ounces,5.99,4.5
+Ds Lime Bitters,5,0074759961913,Ghirardelli 60% Cacao Bittersweet Chocolate Premium Baking Chips,Ghirardelli,20 ounces,14.29,12.79
+Ds Maraschino Liqueur,1,0018722912728,Luxardo Maraschino Cherry Cherries,LUXARDO,400 g,24.99,
+Ds Maraschino Liqueur,2,0008722912781,Luxardo Originale Cherry Maraschino,LUXARDO,375 ml,,
+Ds Nutmeg,1,0001111006709,Simple Truth Organic® Ground Nutmeg,Kroger,1.71 oz,6.99,6.99
+Ds Nutmeg,2,0001732400260,Spice Islands® Ground Nutmeg,Spice Islands,2.1 oz,11.49,11.49
+Ds Nutmeg,3,0001111072977,Private Selection® Ground Nutmeg Shaker,Private Selection,1.72 oz,5.99,
+Ds Nutmeg,4,0001111002401,Simple Truth Organic® Ground Nutmeg Shaker,Simple Truth Organic,1.72 oz,6.99,6.99
+Ds Nutmeg,5,0001111001055,Ground Nutmeg - Kroger - 1.85 Oz,Kroger,1.85 oz,4.99,4.99
+Ds Orange Bitters,1,0007549633114,Angostura® Orange Bitters,Angostura,4 fl oz,11.49,
+Ds Port,1,0029334550000,Private Selection® Pork Chops Boneless,PORK,1 lb,6.49,5.49
+Ds Port,2,0020322450000,Kroger® Fresh Natural Pork Loin Boneless,PORK,1 lb,2.99,0.99
+Ds Port,3,0021332000000,Private Selection® Pork Chops Bone In,PORK,1 lb,6.49,5.49
+Ds Port,4,0020324300000,Kroger® Natural Pork Baby Back Ribs,PORK,1 lb,4.49,
+Ds Port,5,0020346900000,Kroger® Natural St Louis Style Pork Spareribs,PORK,1 lb,3.99,
+Ds Simple Syrup,1,0001660000142,Rose's Simple Syrup,Rose's,12 fl oz,5.49,4.39
+Ds Simple Syrup,2,0001111014847,On the House Simple Syrup,On The House,25 fl oz,4.69,
+Ds Simple Syrup,3,0007049135207,Master of Mixes® Cocktail Essentials Simple Syrup,Master of Mixes,12.7 fl oz,3.99,3.49
+Ds Simple Syrup,4,0004126033206,Simple Truth Organic® Amber Color Maple Syrup,Simple Truth Organic,8 fl oz,5.79,
+Ds Simple Syrup,5,0001111085678,Simple Truth Organic® Dark Color Maple Syrup,Simple Truth Organic,8 fl oz,5.79,
+Egg,1,0001111060933,Kroger® Grade A Large White Eggs,Kroger,18 ct,2.65,
+Egg,2,0001111060903,Kroger® Grade A Large White Eggs,Kroger,12 ct,1.79,
+Egg,3,0001111060906,Kroger® Grade A Large White Eggs,Kroger,6 ct,1.15,
+Egg,4,0088742200008,Happy Egg Co.® Organic Free Range Large Brown Eggs,Happy Egg Co.,12 ct,6.99,6.09
+Egg,5,0088742200000,Happy Egg Co.® Free Range Large Brown Eggs,Happy Egg Co.,12 ct,5.99,
+Egg White,1,0001111011368,Simple Truth® Protein Red Pepper and Italian Cheese Egg White Bites,Simple Truth,4ct / 8.4oz,8.29,
+Egg White,2,0007590097122,Bob Evans 100% Liquid Egg Whites,Bob Evans,32 oz,6.99,
+Egg White,3,0071514150349,Eggland's Best Classic Large White Eggs,Eggland's Best,12 ct,4.79,
+Egg White,4,0001111004163,Simple Truth Organic® Cage Free 100% Liquid Egg Whites,Simple Truth Organic,16 oz,3.99,
+Egg White,5,0001111003987,Kroger® Cage Free 100% Liquid Egg Whites,Kroger,32 oz,6.49,
+Egg Yolk,1,0007173000718,No Yolks Fine Egg Noodles,No Yolks,12 oz,3.29,2.49
+Egg Yolk,2,0007173000715,No Yolks® Extra Broad Egg Noodles,No Yolks,12 oz,3.29,2.49
+Elderflower,1,0008048000666,ST-GERMAIN® Elderflower Liqueur,St. Germain,375 ml,23.99,19.99
+Elderflower,2,0089819500165,Fever-Tree Elderflower Tonic Water 4x200ml,Fever-Tree,4 bottles / 6.8 fl oz,6.79,5.99
+Elderflower,3,0081213603069,Fever-Tree Elderflower Tonic Water Mixer Soda,Fever-Tree,8 cans / 5.7 fl oz,8.99,7.99
+Elderflower Cordial,1,0008048000666,ST-GERMAIN® Elderflower Liqueur,St. Germain,375 ml,23.99,19.99
+Elderflower Liqueur,1,0008048000666,ST-GERMAIN® Elderflower Liqueur,St. Germain,375 ml,23.99,19.99
+Espadin Mezcal,1,0081153801362,400 Conejos Espadín Mezcal Joven,400 Conejos,750 ml,31.99,
+Espresso,1,0002800033830,Nescafé Black Espresso Coffee Concentrate,Nescafé,16.9 fl oz,7.99,
+Espresso,2,0076211120603,Starbucks® Espresso Roast Dark Roast Ground Coffee,Starbucks,12 oz,12.99,9.99
+Espresso,3,0002800019217,Nescafé Gold Espresso Blonde Instant Coffee,Nescafé,3.5 oz,11.49,
+Espresso,4,0002800066678,NESCAFE Gold Espresso Intense Instant Coffee,Nescafé,3.5oz,11.49,
+Espresso,5,0001111016357,Private Selection® Espresso Forte Espresso Style Coffee Pods,Private Selection,10 ct,6.49,5.49
+Fernet,1,0089856300262,Fernet-Branca Italian Liqueur,Fernet-Branca,750 ml,37.99,
+Fine Sugar,1,0005527084644,Grace® Fine Corn Meal,Grace,24 oz,2.79,
+Fine Sugar,2,0085073200600,Creminelli Fine Meats® Prosciutto,Creminelli Fine Meats,2 oz,6.99,
+Fine Sugar,3,0085606900513,Simple Mills® Almond Flour Crackers Fine Ground Sea Salt,Simple Mills,4.25 oz,4.99,
+Fine Sugar,4,0085606900590,Simple Mills® Fine Ground Sea Salt Almond Flour Crackers,Simple Mills,7 oz,7.99,6.49
+Fine Sugar,5,0007069001533,Fisher Toasted Finely Chopped Pecans,Fisher,10 oz / 2 1/2 cups,12.99,10.99
+Frangelico,1,0072105998750,"Frangelico Hazelnut Liqueur, 750 ml",Frangelico,750.0 ml,28.99,
+Galliano,1,0008091511211,Galliano Herbal Cordial,Galliano,375 ml,,
+Genever,1,0008860000000,Gordon's Gin/Genever Dry Gin,Gordon's,1.750 l,19.99,
+Genever,2,0008860000001,Gordon's Gin/Genever Dry Gin,Gordon's,1.000 l,14.99,
+Genever,3,0008811011030,Tanqueray Gin/Genever London Dry Gin,Tanqueray,750 ml,21.99,
+Genever,4,0008811011050,Tanqueray Gin/Genever London Dry Gin,Tanqueray,1.750 l,45.99,
+Genever,5,0008807616864,Tanqueray Gin/Genever Rangpur Lime,Tanqueray,750 ml,21.99,
+Gin,1,0008366499043,Hendrick’s® Gin,Hendrick's,750 ml,36.99,
+Gin,2,0008500001430,New Amsterdam Gin,New Amsterdam,1.75 l,25.99,
+Gin,3,0008500001431,New Amsterdam Gin,New Amsterdam,750 ml,11.99,
+Gin,4,0008366487548,Another Hendrick's® Gin,Hendrick's,750 ml,36.99,
+Gin,5,0008723670036,The Botanist Islay Dry Gin,The Botanist,750 ml,32.99,
+Gin 1,1,0008500001430,New Amsterdam Gin,New Amsterdam,1.75 l,25.99,
+Gin 1,2,0008043240126,Seagram's Extra Dry Gin,Seagram's,1.75 l,22.99,
+Gin 1,3,0008860000000,Gordon's Gin/Genever Dry Gin,Gordon's,1.750 l,19.99,
+Gin 1,4,0008048030100,Bombay Sapphire London Dry Gin,Bombay Sapphire,1.75 l,46.99,
+Gin 1,5,0008800403395,Four Freedoms Gin,Four Freedoms,1.75 l,,
+Ginger,1,0000000094612,Organic Ginger Root,,1 lb,3.49,
+Ginger,2,0001111022244,Simple Truth Organic® Ginger Container,Simple Truth Organic,2.5 oz,2.49,
+Ginger,3,0001111015598,Simple Truth Organic® Ground Ginger,Simple Truth Organic,1.37 oz,3.99,3.99
+Ginger,4,0001111068284,Kroger® Ground Ginger Shaker,Kroger,1.5 oz,4.99,4.99
+Ginger,5,0000000004612,Ginger Root,,1 ct,,
+Ginger Ale,1,0007800002945,Canada Dry Ginger Ale Soda Mini Cans,Canada Dry,10 pk / 7.5 fl oz,7.99,6.99
+Ginger Ale,2,0007800015616,Canada Dry Cranberry Ginger Ale Soda Cans,Canada Dry,12 pk / 12 fl oz,11.99,
+Ginger Ale,3,0007800015646,Canada Dry Cranberry Ginger Ale Soda Bottle,Canada Dry,2 l,3.49,2.0
+Ginger Ale,4,0007800015216,Canada Dry Ginger Ale Caffeine Free Soda Cans,Canada Dry,12 pk / 12 fl oz,11.99,
+Ginger Ale,5,0007800015246,Canada Dry Ginger Ale Caffeine Free Soda Bottle,Canada Dry,2 liter,3.49,2.0
+Ginger Beer,1,0085654400899,Q Mixers® Ginger Beer,Q Mixers,7.5 oz,7.99,7.29
+Ginger Beer,2,0009034165000,Reed's® Extra Ginger Beer,Reed's,4 pk / 12 oz,4.99,3.99
+Ginger Beer,3,0007937300014,Bundaberg 375mL 4pk Ginger Beer,Bundaberg,4 pk / 12.7 fl oz,8.79,
+Ginger Beer,4,0001111014124,Kroger® Non Alcoholic Ginger Beer Cans,Kroger,8 pk / 12 fl oz,4.49,3.5
+Ginger Beer,5,0081213603059,Fever-Tree Premium Ginger Beer Mixer Soda,Fever-Tree,8 cans / 5.7 fl oz,8.99,7.99
+Ginger Juice,1,0007468200017,R.W. Knudsen Organic Pineapple Ginger 100% Juice Bottle,R.W. Knudsen,32 fl oz,8.99,6.99
+Ginger Juice,2,0081861702578,Suja Organic® Ginger Love™ Cold Pressed Juice,Suja Organic,32 fl oz,8.99,7.99
+Ginger Juice,3,0007468220030,R.W. Knudsen Organic Carrot Ginger Turmeric 100% Juice Bottle,R.W. Knudsen,32 fl oz,7.99,6.99
+Ginger Juice,4,0081861702176,Suja Organic Ginger Love Cold Pressed Juice Drink,Suja,12 fl oz,3.99,
+Ginger Juice,5,0081861702370,Suja Organic Gut Health Elderberry Ginger Cold Pressed Juice Drink,Suja,12 fl oz,3.99,
+Ginger Liqueur,1,0009034165000,Reed's® Extra Ginger Beer,Reed's,4 pk / 12 oz,4.99,3.99
+Ginger Liqueur,2,0001111014124,Kroger® Non Alcoholic Ginger Beer Cans,Kroger,8 pk / 12 fl oz,4.49,3.5
+Ginger Liqueur,3,0081213603059,Fever-Tree Premium Ginger Beer Mixer Soda,Fever-Tree,8 cans / 5.7 fl oz,8.99,7.99
+Ginger Liqueur,4,0089819500127,Fever-Tree Premium Ginger Beer Mixer Soda,Fever-Tree,4 bottles / 6.8 fl oz,6.79,5.99
+Ginger Liqueur,5,0001111014127,Kroger® Zero Sugar Non Alcoholic Ginger Beer Cans,Kroger,8 pk / 12 fl oz,4.49,3.5
+Ginger Slice,1,0001732400243,Spice Islands® Ground Ginger,Spice Islands,1.9 oz,9.49,9.49
+Ginger Slice,2,0001111015598,Simple Truth Organic® Ground Ginger,Simple Truth Organic,1.37 oz,3.99,3.99
+Ginger Slice,3,0001111022244,Simple Truth Organic® Ginger Container,Simple Truth Organic,2.5 oz,2.49,
+Ginger Slice,4,0001111068284,Kroger® Ground Ginger Shaker,Kroger,1.5 oz,4.99,4.99
+Ginger Slice,5,0001111016157,Private Selection® Ground Ginger Shaker,Private Selection,1.34 oz,4.49,
+Glass of Beer,1,0008800401976,"Wheatley Vodka, Glass Bottle, 41% ABV",Wheatley,750 ml,14.99,
+Glass of Beer,2,0008112820143,Woodford Reserve Kentucky Straight Bourbon Whiskey with Rocks Glass,Woodford Reserve,750 ml,37.99,
+Glass of Beer,3,0008218423403,Jack Daniel's Tennessee Honey Flavored Whiskey Specialty with 2 Rocks Glasses,Jack Daniel's,750 ml,24.99,
+Glass of Beer,4,0008524650361,Maker's Mark Kentucky Straight Bourbon Whisky 750 ml with 2 Rocks Glasses,Maker's Mark,750 ml,26.99,
+Gold Rum,1,0008048002546,Bacardi Gold Rum,Bacardi,750 ml,14.99,
+Gold Rum,2,0008048002532,Bacardi Gold Rum,Bacardi,1.75 l,25.99,
+Gold Rum,3,0008800403290,Four Freedoms Gold Rum,Four Freedoms,1.75 l,,
+Gold Rum,4,0008048002520,"BACARDÍ® Gold Rum, Gluten Free",Bacardi,1.75 l,25.99,
+Gold Rum,5,0008048002540,"BACARDÍ® Gold Rum, Gluten Free",Bacardi,750 ml,14.99,
+Gran Classico,1,0001111014061,Kroger® Classic Grains Jasmine Rice,Kroger,2 ct / 10 oz,3.49,
+Gran Classico,2,0085006447603,Organic Mary's Gone Crackers™ Super Seed Classic Crackers,Mary's Gone Crackers,4.0 oz,4.49,3.99
+Gran Classico,3,0005000042944,Fancy Feast Salmon Feast Classic Grain Free Wet Cat Food Pate,Fancy Feast,3 oz.,1.0,
+Gran Classico,4,0005000042934,Fancy Feast Seafood Feast Classic Grain Free Wet Cat Food Pate,Fancy Feast,3 oz.,1.0,
+Gran Classico,5,0005000042954,Fancy Feast Tender Beef Feast Classic Grain Free Wet Cat Food Pate,Fancy Feast,3 oz.,1.0,
+Grand Marnier,1,0064918890046,Grand Marnier Cognac & Orange Cordon Rouge Brandy Liqueur,Grand Marnier,375.0 ml,21.99,
+Grand Marnier,2,0064918890047,Grand Marnier Cognac & Orange Cordon Rouge Brandy Liqueur,Grand Marnier,750 ml,36.99,
+Grape,1,0000000004023,Fresh Seedless Red Grapes,,1 lb,2.19,
+Grape,2,0000000004022,Fresh Seedless Green Grapes,Kroger,1 lb,2.19,
+Grape,3,0001111061375,Kroger® Fresh Seedless Green Grapes,,3 lb,6.99,
+Grape,4,0001111061356,Kroger® Seedless Tricolor Grapes,Kroger,3 lb,7.99,
+Grape,5,0001111061376,Kroger® Fresh Seedless Red Grapes,Kroger,3 lb,6.99,
+Grapefruit Juice,1,0002500005175,Simply® Grapefruit Juice Bottle,Simply,52 fl oz,5.49,
+Grapefruit Juice,2,0007468210761,R.W. Knudsen Organic Grapefruit 100% Juice Bottle,R.W. Knudsen,32 fl oz,7.99,6.99
+Grapefruit Juice,3,0001111012675,Simple Truth® Organic 100% Juice White Grapefruit Juice Bottle,Simple Truth,32 fl oz,6.49,
+Grapefruit Juice,4,0003120002999,Ocean Spray® No Sugar Added 100% Grapefruit Juice,Ocean Spray,60 fl oz,4.79,
+Grapefruit Juice,5,0003120027627,Ocean Spray® Original Ruby Red Grapefruit Juice Drink,Ocean Spray,64 fl oz,4.79,
+Grapefruit Liqueur,1,0083522901043,Absolut Grapefruit Flavored Vodka,Absolut Vodka,750 ml,17.99,
+Grapefruit Liqueur,2,0008500002356,New Amsterdam Grapefruit Flavored Vodka,New Amsterdam,750 ml,7.99,
+Grapefruit Liqueur,3,0085606500208,Deep Eddy Ruby Red Grapefruit Vodka,Deep Eddy,750 ml,18.99,
+Grapefruit Liqueur,4,0008515677500,Ketel One Vodka Botanical Grapefruit & Rose,Ketel One,750 ml,19.99,
+Grapefruit Liqueur,5,0081675102120,Cutwater Grapefruit Tequila Paloma,Cutwater,4 cans / 12 fl oz,14.99,11.99
+Grapefruit Peel,1,0086347300036,Elixir Grapefruit Hibiscus & Orange Peel Kombucha Beverage Can,Elixir,12 fl oz,3.99,
+Green Tea,1,0001111016586,Kroger® Green Tea Bags,Kroger,40 ct,2.79,
+Green Tea,2,0007231007848,Bigelow® Organic Green Tea Bags,Bigelow,40 ct,6.79,4.99
+Green Tea,3,0007231000847,Bigelow® Classic Green Tea Bags,Bigelow,0.91 oz,3.79,2.99
+Green Tea,4,0061300871512,Arizona® Green Tea with Ginseng and Honey,AriZona,128 fl oz,3.99,
+Green Tea,5,0007695045036,Yogi Super Antioxidant Green Tea Bags,Yogi,16 ct,4.69,3.99
+Grenadine,1,0001660000005,Rose's Grenadine Syrup,Rose's,12 fl oz,5.49,4.39
+Grenadine,2,0001111081683,On the House Grenadine Flavored Syrup,On The House,25 fl oz,4.69,
+Guava Nectar,1,0004133102808,Goya Guava Nectar,GOYA,33.8 fl oz,2.99,
+Half-And-Half,1,0001111050268,Kroger® Half and Half Quart,Kroger,1 qt,2.79,
+Half-And-Half,2,0001111050266,Kroger® Half and Half Pint,Kroger,1 pt,1.99,
+Half-And-Half,3,0001111004635,Simple Truth Organic® Half and Half Pint,Simple Truth Organic,1 pt,2.99,
+Half-And-Half,4,0007026206325,C. F. Burger Creamery Half & Half,C.F. Burger,1 pt,3.99,
+Half-And-Half,5,0007026200317,C.F. Burger Half & Half,C.F. Burger,1 pint,3.99,
+Hard Cider,1,0008873390094,Cider Boys Hard Cider Variety Pack,Ciderboys,12 cans / 12 fl oz,19.99,17.99
+Hard Cider,2,0008769282102,Angry Orchard Crisp Apple Hard Cider Beer,Angry Orchard,6 bottles / 12 fl oz,11.99,10.99
+Hard Cider,3,0008769200033,Angry Orchard Crisp Apple Hard Cider Beer,Angry Orchard,12 bottles / 12 fl oz,19.99,17.99
+Hard Cider,4,0008873390150,Ciderboys™ Strawberry Magic Hard Cider,Ciderboys,6 cans / 12 fl oz,11.99,10.99
+Hard Cider,5,0008769200821,Angry Orchard Mad Chill Hard Cider Variety Beer,Angry Orchard,12 cans / 12 fl oz,18.99,17.99
+Hazelnut Orgeat,1,0000980089500,Nutella® Hazelnut Spread with Cocoa,Nutella,13 oz,5.49,
+Hazelnut Orgeat,2,0001111015105,Kroger® Hazelnut Coffee Creamer,Kroger,32 fl oz,2.89,
+Hazelnut Orgeat,3,0004127102568,International Delight Hazelnut Coffee Creamer,International Delight,32 fl oz,4.19,3.5
+Hazelnut Orgeat,4,0081829001704,Chobani Hazelnut Coffee Creamer,Chobani,24 fl oz,6.49,
+Hazelnut Orgeat,5,0005000032290,Coffee mate Hazelnut Non Dairy Liquid Coffee Creamer,Coffee mate,32 fl oz,4.29,
+Heavy Whipping Cream,1,0074236521685,Horizon Organic Heavy Whipping Cream,Horizon Organic,1 pt,7.49,
+Heavy Whipping Cream,2,0001111050315,Kroger® Heavy Whipping Cream Pint,Kroger,1 pt,3.39,
+Heavy Whipping Cream,3,0001111050312,Kroger® Heavy Whipping Cream Quart,Kroger,1 qt,5.0,
+Heavy Whipping Cream,4,0003450063611,Land O' Lakes Heavy Whipping Cream Pint,Land O' Lakes,16 fl oz,5.99,
+Heavy Whipping Cream,5,0001111009449,Simple Truth Organic® Heavy Whipping Cream Pint,Simple Truth Organic,1 pt,3.79,
+Herbal Liqueur,1,0008308966035,Jagermeister Herbal Liqueur,Jagermeister,375 ml,13.99,
+Herbal Liqueur,2,0008308966015,Jagermeister Herbal Liqueur,Jagermeister,1 l,30.99,
+Herbal Liqueur,3,0008689109067,Fontbonne Herbal Liqueur,Fontbonne,700 ml,56.99,
+Herbal Liqueur,4,0002992911541,Licor 43 Proprietary Herbal Liqueur,Licor 43,750 ml,24.99,
+Herbal Liqueur,5,0008091511211,Galliano Herbal Cordial,Galliano,375 ml,,
+Herbsaint,1,0001111001818,Simple Truth Organic® Mint,Simple Truth Organic,0.5 oz,2.49,
+Herbsaint,2,0002198522220,Goodness Gardens Organic Mint Clamshell,Goodness Gardens,0.5 oz,2.49,
+Herbsaint,3,0076857381005,Soli Organic™ Living Mint,Soli Organic,1 ct,2.99,
+Herbsaint,4,0003291700283,Organic Triple Mint Tea,Traditional Medicinals,16 ct,5.79,
+Herbsaint,5,0063243200115,Yerba Madre Sparkling Enlighten Mint Mate,Yerba Madre,12 fl oz,2.99,
+Highland Scotch,1,0085914100400,McClelland's Highland Single Malt Scotch Whisky,McClelland's,750 ml,17.99,
+Highland Scotch,2,0081206602030,Highland Park Aged 12 Years Single Malt Scotch Whisky,Highland Park,750 ml,39.99,
+Honey,1,0001111016477,Simple Truth Organic® Honey,Simple Truth,12 oz,5.49,
+Honey,2,0001111086170,Kroger® Clover Honey Bear,Kroger,12 oz,4.0,
+Honey,3,0001111016478,Simple Truth Organic® Unfiltered Raw Honey,Simple Truth,12 oz,5.99,
+Honey,4,0007500266612,Local Hive™ Raw and Unfiltered 100 Percent U.S. Honey,Local Hive,12 oz,6.99,6.79
+Honey,5,0085136100577,Carmichael’s® Honey Organic Raw & Unfiltered Honey,Carmichael’s Honey,16 oz,9.29,8.49
+Honey Syrup,1,0007549633823,Angostura® Spicy Honey Syrup,Angostura,12.7 oz,11.99,
+Honey Syrup,2,0089723370904,Zarbee's Baby Soothing Honey Cough Syrup Peach & Honey,Zarbee's,2 fl. oz,9.99,
+Honey Syrup,3,0030045066404,"Zarbee's Kid's Nighttime Honey Cough Syrup + Mucus, Mixed Berry",Zarbee's,4 fl. oz,11.49,
+Honey Syrup,4,0030045066407,Zarbee's Children's Daytime Honey Cough Syrup + Mucus Mixed Berry Flavor,Zarbee's,4 fl. oz,11.49,
+Honey Syrup,5,0030031877118,"Robitussin Honey CF Max Day Adult Syrup for Severe Cough, Sore Throat, & Flu with Real Honey, 8 oz",Robitussin,8 fl oz,14.49,12.99
+Hot Chocolate,1,0007092047634,Swiss Miss Chocolate Hot Cocoa Mix With Marshmallows,Swiss Miss,11.04 oz,3.99,2.99
+Hot Chocolate,2,0007092047633,Swiss Miss Milk Chocolate Flavored Hot Cocoa Mix,Swiss Miss,11.04 oz,3.99,2.99
+Hot Chocolate,3,0007092047697,Swiss Miss Milk Chocolate Flavored Hot Cocoa Mix,Swiss Miss,38.27 oz,10.49,7.99
+Hot Chocolate,4,0001570005144,Swiss Miss Dark Chocolate Flavored Hot Cocoa Mix,Swiss Miss,10 oz,3.99,2.99
+Hot Chocolate,5,0007092047644,Swiss Miss Double Chocolate Flavor Hot Cocoa Mix,Swiss Miss,7.08 oz,4.49,3.29
+Hpnotiq,1,0073604001106,Hpnotiq Original,Hpnotiq,750 ml,25.99,22.99
+Iced Tea,1,0009147504189,Milo's® Famous Sweet Iced Tea,Milo's,1 gal,4.29,
+Iced Tea,2,0001111013437,Kroger® Decaffeinated Unsweetened Iced Tea,Kroger,1 gal,3.49,
+Iced Tea,3,0009147540799,Milo's® Famous Unsweetened Iced Tea,Milo's,1 gal,4.29,
+Iced Tea,4,0001200014208,Pure Leaf® Unsweetened Black Iced Tea Carton,Pure Leaf,64 fl oz,3.69,
+Iced Tea,5,0004900007418,Gold Peak® Unsweetened Black Iced Tea Bottle,Gold Peak,52 fl oz,3.49,
+India Pale Ale,1,0086063400026,Rhinegeist Truth India Pale Ale Craft Beer,Rhinegeist,12 cans / 12 fl oz,20.99,19.99
+India Pale Ale,2,0085000523664,Rhinegeist Truth Bomb Imperial India Pale Ale Can,Rhinegeist,19.19 fl oz,3.99,3.0
+India Pale Ale,3,0085564700420,Jackie O's Pub & Brewery Mystic Mama India Pale Ale,Jackie O's Pub & Brewery,6 cans / 12 fl oz,12.99,
+India Pale Ale,4,0089785300293,Cigar City Brewing® Jai Alai® India Pale Ale Beer,Cigar City Brewing,6 cans / 12 fl oz,12.99,11.99
+India Pale Ale,5,0086063400023,Rhinegeist Knowledge Imperial India Pale Ale Cans,Rhinegeist,6 cans / 12 fl oz,15.99,13.99
+Irish Whiskey,1,0081153801956,Proper No. Twelve Irish Whiskey,Proper No. Twelve,750 ml,24.99,
+Irish Whiskey,2,0008043250017,Jameson Blended Irish Whiskey,Jameson,750 ml,27.99,
+Irish Whiskey,3,0008043250018,Jameson Blended Irish Whiskey,Jameson,1.75 l,49.99,
+Irish Whiskey,4,0008043250014,Jameson Blended Irish Whiskey,Jameson,375 ml,15.99,
+Irish Whiskey,5,0008043250011,Jameson Blended Irish Whiskey,Jameson,1.0 l,35.99,
+Islay Scotch,1,0008068681301,Laphroaig 10 Year Old Islay Single Malt Scotch Whisky,Laphroaig,750 ml,54.99,
+Jack Daniel's,1,0008218403872,Jack Daniel's Gentleman Jack Tennessee Whiskey,Jack Daniel's,750 ml,29.99,
+Jack Daniel's,2,0008218400873,Jack Daniel's Tennessee Blackberry Whiskey Specialty,Jack Daniel's,750 ml,24.99,
+Jack Daniel's,3,0008218400117,Jack Daniel's Tennessee Fire Whiskey Specialty,Jack Daniel's,750 ml,24.99,
+Jack Daniel's,4,0008218409046,Jack Daniel's Old No. 7 Tennessee Whiskey,Jack Daniel's,750 ml,24.99,
+Jack Daniel's,5,0008218400033,Jack Daniel's Tennessee Honey Flavored Whiskey Specialty,Jack Daniel's,750 ml,24.99,
+Jack Daniel's Tennessee Whiskey,1,0008218403872,Jack Daniel's Gentleman Jack Tennessee Whiskey,Jack Daniel's,750 ml,29.99,
+Jack Daniel's Tennessee Whiskey,2,0008218400873,Jack Daniel's Tennessee Blackberry Whiskey Specialty,Jack Daniel's,750 ml,24.99,
+Jack Daniel's Tennessee Whiskey,3,0008218409046,Jack Daniel's Old No. 7 Tennessee Whiskey,Jack Daniel's,750 ml,24.99,
+Jack Daniel's Tennessee Whiskey,4,0008218409042,Jack Daniel's Old No. 7 Tennessee Whiskey,Jack Daniel's,1750 ml,49.99,
+Jack Daniel's Tennessee Whiskey,5,0008218409050,Jack Daniel's Old No. 7 Tennessee Whiskey,Jack Daniel's,375 ml,13.99,
+Jagermeister,1,0008308952400,Jagermeister Premium Liqueur,Jagermeister,750 ml,19.99,
+Jagermeister,2,0008308966035,Jagermeister Herbal Liqueur,Jagermeister,375 ml,13.99,
+Jagermeister,3,0008308966017,Jagermeister Premium Liqueur,Jagermeister,1.75 l,44.99,
+Jagermeister,4,0008308966015,Jagermeister Herbal Liqueur,Jagermeister,1 l,30.99,
+Jagermeister,5,0008308966050,Jagermeister Premium Liqueur,Jagermeister,20 ml/ 10 pack,4.9,
+Jalapeno Slice,1,0000930000011,Mt. Olive Jalapeno Pepper Slices,Mt. Olive,12 fl oz,2.49,
+Jalapeno Slice,2,0001111008914,Kroger® Sliced Jalapeno Peppers,Kroger,12 oz,1.89,
+Jalapeno Slice,3,0007639700212,La Costena® Sliced Jalapeno Peppers,La Costena,12 oz,1.89,
+Jalapeno Slice,4,0007639710511,La Costena® Pickled Jalapeno Nacho Slices,La Costena,15.5 oz,2.19,
+Jalapeno Slice,5,0007639700907,La Costena® Nachos Pickled Jalapeno Pepper Slices,La Costena,7 oz,1.39,
+Jamaica Overproof White Rum,1,0072105900063,Wray and Nephew White Overproof Jamaica Rum,Wray & Nephew,750 ml,26.99,
+Japanese Whisky,1,0008068695701,Toki Japanese Whisky,Toki,750 ml,39.99,
+Japanese Whisky,2,0008068693405,Hibiki Japanese Harmony Whisky,Hibiki,750 ml,99.99,
+Key Lime,1,0008474400101,Nellie & Joe's Key West Lime Juice,Nellie & Joe's,16 fl oz,3.29,2.99
+Key Lime,2,0061278110116,Marie Callender's Key Lime Pie Frozen Dessert,Marie Callender's,30.4 oz,8.99,6.99
+Key Lime,3,0004145855100,Edwards Premium Frozen Desserts Key Lime Pie,Edwards,30.4 oz,8.29,5.99
+Key Lime,4,0085824100687,Jeni's Key Lime Pie Frozen Dessert Sandwiches,Jeni's,3 ct / 3.5 fl oz,7.99,6.99
+Key Lime,5,0001111014838,Kroger® Zero Sugar Key Lime Sparkling Water,Kroger,1 liter,1.0,
+Kiwi Wedge,1,0073150992240,Kiss Edge Fixer Gel Extreme,Kiss,3.38 oz,10.49,
+Kiwi Wedge,2,0073150982312,Kiss® 4-In-1 Edge Brush,Kiss,1 ct,2.49,
+Kiwi Wedge,3,0073150982450,Kiss® Edge Fixer™ Sweet Peach Maximum Hold,Kiss,3.38 fl oz,9.99,
+Kiwi Wedge,4,0073150982446,Kiss Edge Fixer Strawberry Acai Maximum Hold,Kiss,3.38 fl oz,9.99,
+Kiwi Wedge,5,0073150982447,KISS Colors & Care Very Cherry Max Hold Edge Fixer,Kiss,3.38 fl oz,9.99,
+Lambrusco,1,0008974476599,Notte Rossa Lambrusco Italian Red Wine,Notte Rossa,750 ml,7.88,5.99
+Lambrusco,2,0008974476600,Notte Rossa Lambrusco Italian Red Wine,Notte Rossa,1.5 l,13.88,10.99
+Lambrusco,3,0085959700450,Evvai Lambrusco Italy Sparkling Wine,Evvai,750 ml,17.88,12.99
+Lambrusco,4,0008974476550,Riunite Lambrusco Semi-Sparkling Italian Red Wine,Riunite,1.5 l,12.99,10.99
+Lemon,1,0001111011054,Kroger® Lemon Trays,,4 ct,3.0,
+Lemon,2,0000000094053,Fresh Organic Lemon - Each,Fresh Citrus,1 each,1.29,
+Lemon,3,0000000004053,Fresh Large Lemon - Each,Fresh Citrus,1 each,0.85,
+Lemon,4,0004900006724,Sprite® Lemon-Lime Caffeine Free Soda Mini Cans,Sprite,10 pk / 7.5 fl oz,7.99,7.49
+Lemon,5,0004900006106,Sprite® Lemon-Lime Caffeine Free Soda Mini Cans,Sprite,6 pk / 7.5 fl oz,5.99,
+Lemon Juice,1,0001111070205,Kroger® 100% Lemon Juice,Kroger,15 fl oz,1.79,
+Lemon Juice,2,0001111070207,Kroger® 100% Lemon Juice,Kroger,32 fl oz,3.49,
+Lemon Juice,3,0004260847094,Lakewood® Organic Pure Lemon Juice,Lakewood Organic,32 fl oz,8.99,
+Lemon Juice,4,0004140901396,Italia™ Garden Lemon Juice,Italia Garden,4 fl oz,1.25,
+Lemon Juice,5,0004140901397,Italia Garden Organic Perfectly Lemon Juice,Italia Garden,4 fl oz,1.65,
+Lemon Leaf,1,0001200018167,Pure Leaf® Lemon Iced Tea Multipack Bottles,Pure Leaf,6 pk / 16.9 fl oz,8.99,
+Lemon Leaf,2,0081015165027,Jade Leaf® Matcha Lemonade Mix,Jade Leaf,2.7 oz,9.49,
+Lemon Sorbet,1,0001111089065,Private Selection® Lemon Sorbet Pint,Private Selection,16 oz,3.99,
+Lemon Sorbet,2,0073149301010,Graeter's® Lemon Sorbet Pint,Graeter's,16 oz,6.99,6.49
+Lemon Sorbet,3,0038243110362,Wonderbelly™ Maximum Strength Lemon Sorbet Antacid,Wonderbelly,60 ct,13.99,
+Lemon Sorbet,4,0007457061532,"Haagen-Dazs Summer Blueberry and Lemon Sorbet, 14 fl oz",Haagen-Dazs,14 fl oz,5.99,
+Lemon Sorbet,5,0018685200169,Talenti Dairy Free Zesty Lemon Sorbetto Pint,Talenti,16 oz,5.99,5.49
+Lemon-Lime,1,0004900002892,Sprite® Lemon-Lime Caffeine Free Soda Cans,Sprite,12 pk / 12 fl oz,11.99,
+Lemon-Lime,2,0004900000764,Sprite® Lemon-Lime Caffeine Free Soda Bottle,Sprite,20 fl oz,2.89,
+Lemon-Lime,3,0004900005015,Sprite® Lemon-Lime Caffeine Free Soda Bottle,Sprite,2 liter,3.49,3.49
+Lemon-Lime,4,0004900002470,Sprite® Lemon-Lime Caffeine Free Soda Bottles,Sprite,6 pk / 16.9 fl oz,7.49,
+Lemon-Lime,5,0007800001180,7UP Lime Lemon Caffeine-Free Soda Cans,7UP,12 pk / 12 fl oz,11.99,
+Lemon-Lime Soda,1,0004900002892,Sprite® Lemon-Lime Caffeine Free Soda Cans,Sprite,12 pk / 12 fl oz,11.99,
+Lemon-Lime Soda,2,0004900005015,Sprite® Lemon-Lime Caffeine Free Soda Bottle,Sprite,2 liter,3.49,3.49
+Lemon-Lime Soda,3,0004900002470,Sprite® Lemon-Lime Caffeine Free Soda Bottles,Sprite,6 pk / 16.9 fl oz,7.49,
+Lemon-Lime Soda,4,0007800001180,7UP Lime Lemon Caffeine-Free Soda Cans,7UP,12 pk / 12 fl oz,11.99,
+Lemon-Lime Soda,5,0004900001938,Sprite® Lemon-Lime Caffeine Free Soda Cans,Sprite,24 pk / 12 fl oz,16.99,
+Lemonade,1,0009147585000,Milo's® Lemonade,Milo's,1 gal,4.99,
+Lemonade,2,0001111013465,Kroger® Lemonade,Kroger,89 fl oz,4.29,
+Lemonade,3,0002500004498,Simply® Lemonade Bottle,Simply,52 fl oz,3.29,
+Lemonade,4,0001111015681,Kroger® Premium Lemonade,Kroger,46 fl oz,2.49,
+Lemonade,5,0002500013671,Simply® Lemonade Bottle,Simply,76 fl oz,4.79,
+Lf Basil,1,0005260304094,Pacific Foods Organic Tomato Basil Soup,Pacific Foods,32 fl oz,4.49,
+Lf Basil,2,0080812414441,"Mrs. Meyer's Clean Day Multi Surface Cleaner, Basil",Mrs. Meyer's Clean Day,16.0 fl oz,5.49,
+Lf Basil,3,0079030279328,Germano's Basilico Tomato Basil Sauce,Germano's,32 fl oz,7.49,
+Lf Basil,4,0005260329587,"Pacific Foods Organic Tomato Basil Soup, 32 Oz",Pacific Foods,32 fl oz,4.49,
+Lf Basil,5,0004133536547,Ken's Steak House® Simply Vinaigrette Garlic & Basil Salad Dressing,Ken's Steak House,16 fl oz,3.79,
+Lf Cilantro,1,0004973309087,Cholula Cilantro Lime Cremosa Sauce,Cholula,8 fl oz,3.99,
+Lf Cilantro,2,0007110048047,Hidden Valley Cilantro Lime Ranch Salad Dressing,Hidden Valley,16 fl oz,4.39,
+Lf Cilantro,3,0002727112136,Briannas® Home Style Creamy Cilantro Lime Salad Dressing,Briannas,12 fl oz,4.49,
+Lf Curry,1,0001111014356,Kroger® Thai Style Red Curry Cooking Sauce,Kroger,11.8 fl oz,4.19,
+Lf Curry,2,0001111014354,Kroger® Thai Style Mango Curry Cooking Sauce Medium,Kroger,11.8 fl oz,4.19,
+Lf Curry,3,0001111014355,Kroger® Green Curry Thai Style Hot Cooking Sauce,Kroger,11.8 fl oz,4.19,
+Lf Curry,4,0001111014353,Kroger® Thai Style Peanut and Coconut Curry Cooking Sauce Mild,Kroger,11.8 fl oz,4.19,
+Lf Lemon,1,0001480058223,"ReaLemon 100% Lemon Juice, 15 fl oz bottle",ReaLemon,15 oz,2.99,2.5
+Lf Lemon,2,0004900002892,Sprite® Lemon-Lime Caffeine Free Soda Cans,Sprite,12 pk / 12 fl oz,11.99,
+Lf Lemon,3,0004900000764,Sprite® Lemon-Lime Caffeine Free Soda Bottle,Sprite,20 fl oz,2.89,
+Lf Lemon,4,0007457061532,"Haagen-Dazs Summer Blueberry and Lemon Sorbet, 14 fl oz",Haagen-Dazs,14 fl oz,5.99,
+Lf Lemon,5,0001299322130,"LaCroix Sparkling Water, Lemon, 12 Fl Oz (Pack of 8)",LaCroix,8 pk / 12 fl oz,5.29,4.79
+Lf Mint,1,0065900040604,La Panzanella® Mini Original Croccantini® Artisan Crackers,La Panzanella,6 oz,5.99,4.99
+Lf Mint,2,0065900040600,La Panzanella® Mini Rosemary Croccantini® Artisan Crackers,La Panzanella,6 oz,5.99,4.99
+Lf Mint,3,0084004471314,eos® Super Balm Mini Tube Creme De La Creme,EOS,3 ct / 0.17 oz,11.99,
+Lf Pineapple,1,0002500013405,Simply® Pineapple Juice Drink Bottle,Simply,52 fl oz,3.29,
+Lf Pineapple,2,0003890000947,Dole® 100% Pineapple Juice with Vitamin C Cans,Dole,6 pk / 6 fl oz,5.79,4.99
+Lf Pineapple,3,0072243010410,Aura Pineapple Ginger Protein Drink 10 fl oz,Aura,10 fl oz,3.29,2.52
+Lf Pineapple,4,0079844900824,Ace Cider Pineapple Cider 6 - 12 fl oz Cans,Ace Cider,6 - 12 fl oz cans,11.99,
+Lf Pineapple,5,0002500013821,Minute Maid® Zero Sugar Orange Pineapple Juice Drink Bottle,Minute Maid,52 fl oz,3.19,
+Lf Sage,1,0081957301323,Happy Baby Clearly Crafted Stage 2 ApplesBlueberries & Oats Organic Baby Food Pouch,Happy Baby,4 fl oz,1.99,
+Lf Sage,2,0081957301326,Happy Baby Clearly Crafted Stage 2 Bananas Raspberries & Oats Organic Baby Food Pouch,Happy Baby,4 fl oz,1.99,
+Lf Sage,3,0081957301319,Happy Baby Clearly Crafted Stage 2 Apples Kale & Avocados Organic Baby Food Pouch,Happy Baby,4 fl oz,1.99,
+Lf Sage,4,0081957301389,Happy Baby Clearly Crafted Stage 2 Bananas Plums & Granola Organic Baby Food Pouch,Happy Baby,4 fl oz,1.99,
+Lf Sage,5,0081957301327,Happy Baby Clearly Crafted Stage 2 Pears Zucchini & Peas Organic Baby Food Pouch,Happy Baby,4 fl oz,1.99,
+Lf Shiso,1,0004159800330,Weiman® Quartz & Stone Clean & Shine Spray,Weiman,16 fl oz,5.99,
+Lf Shiso,2,0002240039363,TRESemmé Revitalized Color Vibrance & Shine Shampoo,TRESemme,28 fl oz,6.0,
+Lf Shiso,3,0007124970433,L'Oreal Paris Elvive Glycolic Gloss Shine Boosting Conditioner,L'Oreal Paris,12.6 fl oz,6.49,
+Lf Shiso,4,0002240039377,TRESemmé Vibrance & Shine Conditioner Revitalized Color 28 Fl Oz,TRESemme,28 fl oz,6.0,
+Lf Shiso,5,0007124968969,L'Oreal Paris EverPure Glossing Conditioner for Shine and Smoothness Sulfate Free,L'Oreal Paris,6.8 fl oz,11.49,
+Lf Thyme,1,0065268201213,Three Floyds Gumballhead,Three Floyds,6 cans / 12 fl oz,10.99,
+Lf Thyme,2,0065268203421,Three Floyds Zombie Dust Single Can,Three Floyds,19.2 fl oz,3.99,3.0
+Lf Thyme,3,0065268214026,Three Floyds Variety Pack Beer Cans,Three Floyds,12 cans / 12 fl oz,18.99,
+Lf Thyme,4,0084294410224,Proactiv® Solution Three Step Acne Routine Thirty Day Kit,Proactiv,5 fl oz,36.99,
+Licor 43,1,0002992911541,Licor 43 Proprietary Herbal Liqueur,Licor 43,750 ml,24.99,
+Licor 43,2,0002992911551,Licor 43 Creme Brulee,Licor 43,750 ml,,
+Lillet,1,0073114951527,Aqua Star Wild Pacific Salmon Fillet,Aqua Star,1.25 lb,15.29,9.99
+Lillet,2,0021544150000,Kroger® Fresh Farm Raised Atlantic Salmon Fillet,Kroger,1 lb,10.99,
+Lillet,3,0001111036547,Kroger® Hickory Smoked Bacon Wrapped Tenderloin Filet,Kroger,6 oz,7.0,
+Lillet,4,0023858840000,Fresh Atlantic Farm Raised Whole Salmon Fillet,,1 lb,10.99,
+Lillet,5,0026807440000,Fresh Catfish Fillet (never frozen; sustainably sourced),,1 lb,8.99,
+Lime,1,0004140901398,Italia™ Garden Lime Juice,Italia Garden,4 fl oz,1.25,
+Lime,2,0001480058205,"ReaLime 100% Lime Juice, 15 fl oz bottle",ReaLime,15 oz,2.99,2.5
+Lime,3,0004900002892,Sprite® Lemon-Lime Caffeine Free Soda Cans,Sprite,12 pk / 12 fl oz,11.99,
+Lime,4,0004900006106,Sprite® Lemon-Lime Caffeine Free Soda Mini Cans,Sprite,6 pk / 7.5 fl oz,5.99,
+Lime,5,0000000094048,Fresh Organic Limes - Each,Fresh Citrus,1 each,0.99,
+Lime Bitters,1,0001111012878,Kroger® Apple Butter,Kroger,18 oz,4.79,
+Lime Bitters,2,0079543600051,Applecreek Apple Butter,Applecreek,11 oz,6.49,
+Lime Bitters,3,0004060050762,I Can’t Believe It’s Not Butter! Extra Creamy Blend,I Can't Believe It's Not Butter!,13 oz,4.79,
+Lime Bitters,4,0001111089301,Kroger® Salted Butter Sticks,Kroger,4 sticks / 16 oz,3.29,
+Lime Bitters,5,0001111089305,Kroger® Unsalted Butter Sticks,Kroger,4 sticks / 16 oz,3.29,
+Lime Cordial,1,0008800404541,99 Brand Cherry Limeade Liqueur,99 Brand,50 ml,1.0,
+Lime Juice,1,0001111072822,Kroger® 100% Lime Juice,Kroger,15 fl oz,1.79,
+Lime Juice,2,0004140901398,Italia™ Garden Lime Juice,Italia Garden,4 fl oz,1.25,
+Lime Juice,3,0004140901384,Italia Garden Organic Perfectly Lime Juice,Italia Garden,4 fl oz,1.65,
+Lime Juice,4,0004140901412,Italia™ Garden Lime Juice,Italia Garden,16 fl oz,3.49,3.29
+Lime Juice,5,0008474400101,Nellie & Joe's Key West Lime Juice,Nellie & Joe's,16 fl oz,3.29,2.99
+Lime Peel,1,0001111011611,Kroger® Whole Peeled Tomatoes,Kroger,28 oz,1.89,
+Lime Peel,2,0001111011979,Kroger® Whole Peeled Tomatoes,Kroger,14.5 oz,1.0,
+Lime Peel,3,0007294011228,Red Gold Whole Peeled Tomatoes,Red Gold,28 oz,2.49,
+Lime Peel,4,0001111008750,Kroger Hard Cooked Peeled Eggs,Kroger,6 ct,4.79,
+Lime Peel,5,0007079640004,Cento® Organic San Marzano Peeled Tomatoes,Cento,28 oz,5.99,
+Lime Wedge,1,0004155455875,Maybelline Super Stay Ink Crayon Lipstick Matte Longwear 05 Live On The Edge,Maybelline,0.04 oz,14.99,
+Madeira,1,0008500001691,Madria Sangria Red Wine,Madria,1.5 l,12.99,10.99
+Malibu,1,0008954053652,Malibu Pink Rum,Malibu,750 ml,18.99,14.99
+Malibu,2,0008954054010,Malibu Strawberry Rum,Malibu,750 ml,15.99,14.99
+Malibu,3,0008954046644,Malibu Original Coconut Rum,Malibu,750 ml,15.99,14.99
+Malibu,4,0008954044899,Malibu Original Coconut Rum,Malibu,750 ml,15.99,14.99
+Malibu,5,0008954044897,Malibu Original Coconut Rum,Malibu,1.0 l,25.99,21.99
+Mango Puree,1,0004126000196,Simple Truth Organic® Carrot Apple Mango Stage 2 Baby Food Puree,Simple Truth Organic,4 oz,1.0,
+Mango Puree,2,0001500000652,Gerber Stage 2 Baby Food Mango Guava Fruit Puree Non-GMO Baby Puree,Gerber,4 oz,1.39,
+Mango Puree,3,0004126002640,Simple Truth Organic® Gluten Free Apple Carrot Mango Stage 4 Baby Food Puree,Simple Truth,4 oz,1.25,
+Mango Puree,4,0001500000260,Gerber Stage 2 Baby Food Organic Mango Apple Banana Jar Non-GMO Baby Puree,Gerber,4 oz,1.59,
+Mango Puree,5,0004126002011,Simple Truth Organic® Immune Support Banana Mango Sweet Potato Stage 4 Baby Food Puree,Simple Truth Organic,4 oz,1.25,
+Maple Syrup,1,0001111085820,Private Selection® Pure Maple Syrup,Private Selection,32 fl oz,18.99,15.99
+Maple Syrup,2,0003905943085,Spring Tree 100% Pure Maple Syrup,Spring Tree,32 oz,19.99,18.29
+Maple Syrup,3,0004126033206,Simple Truth Organic® Amber Color Maple Syrup,Simple Truth Organic,8 fl oz,5.79,
+Maple Syrup,4,0001111085678,Simple Truth Organic® Dark Color Maple Syrup,Simple Truth Organic,8 fl oz,5.79,
+Maple Syrup,5,0071028243908,Coombs Family Farms Grade A Dark Robust Organic Maple Syrup,Coombs Family Farms,8 fl oz,8.49,6.99
+Maraschino Cherry,1,0018722912728,Luxardo Maraschino Cherry Cherries,LUXARDO,400 g,24.99,
+Maraschino Cherry,2,0009674920108,Burnett's Cherry Vodka,Burnett's,750 ml,7.99,
+Maraschino Cherry,3,0001111086772,Kroger® Maraschino Cherries No Stems,Kroger,6 oz,2.49,
+Maraschino Cherry,4,0001111086789,Kroger® Maraschino Cherries No Stems,Kroger,16 oz,5.79,
+Maraschino Cherry,5,0009674920106,Burnett's Cherry Vodka,Burnett's,1.75 l,,
+Maraschino Liqueur,1,0008722912781,Luxardo Originale Cherry Maraschino,LUXARDO,375 ml,,
+Marmalade,1,0001111014089,Kroger® Orange Marmalade,Kroger,18 oz,2.89,
+Marmalade,2,0005150000679,Smucker's Sweet Orange Marmalade,Smucker's,18 oz,4.29,
+Marmalade,3,0007240000664,"Polaner Sugar Free with Fiber Orange Marmalade, Gluten-Free",Polaner,13.5 oz,3.69,
+Marmalade,4,0001111069205,Private Selection® Roasted Brussels Sprouts with Bacon Onion Marmalade,Private Selection,10 oz,5.0,
+Mezcal,1,0061839720092,Del Maguey Mezcal Vida,Del Maguey,750 ml,39.99,
+Mezcal,2,0085672400632,Casamigos Mezcal Joven,Casamigos,750 ml,46.99,
+Mezcal,3,0073604053711,Banhez® Artesanal Mezcal,Banhez,750 ml,26.99,
+Mezcal,4,0085644200520,Bozal Mezcal Artesanal,Bozal,750 ml,43.99,
+Mezcal,5,0081153801362,400 Conejos Espadín Mezcal Joven,400 Conejos,750 ml,31.99,
+Milk,1,0001111042315,Kroger® Skim Milk Gallon,Kroger,1 gal,3.29,
+Milk,2,0001111041660,Kroger® 1% Lowfat Milk Gallon,Kroger,1 gal,3.29,
+Milk,3,0001111041700,Kroger® 2% Reduced Fat Milk Gallon,Kroger,1 gal,3.29,
+Milk,4,0001111040101,Kroger® Vitamin D Whole Milk Gallon,Kroger,1 gal,3.29,
+Milk,5,0001111041661,Kroger® 1% Lowfat Milk Half Gallon,Kroger,1/2 gal,2.39,
+Mint,1,0001111001818,Simple Truth Organic® Mint,Simple Truth Organic,0.5 oz,2.49,
+Mint,2,0003400000007,Ice Breakers Cool Mint Flavored Mints Puck,Ice Breakers,1.5 ozs,3.99,3.49
+Mint,3,0007339000589,Mentos Clean Breath Intense Wintergreen Sugar Free Hard Mint Candy Bottle,Mentos,150 pc,4.29,3.89
+Mint,4,0007339000588,Mentos Clean Breath Intense Peppermint Sugar Free Hard Mint Candy Bottle,Mentos,150 pc,4.29,3.89
+Mint,5,0003400000009,Ice Breakers Wintergreen Flavored Mints Puck,Ice Breakers,1.5 ozs,3.99,3.49
+Mint Leave,1,0085000126586,Mielle® Rosemary Mint Strengthening Leave-in Conditioner,Mielle Organics,12 fl oz,10.99,
+Mint Leave,2,0084079712831,TPH by Taraji Mint Condition Tingling Scalp Leave-in Conditioner,TPH by Taraji,8 fl oz,13.99,
+Mint Spring,1,0068972043069,Philips 100 Ct Warm White LED Indoor / Outdoor Mini String Lights,Philips,1 ct,14.99,7.49
+Mint Spring,2,0068972043070,Philips 100 Ct Multi Color LED Indoor / Outdoor Mini String Lights,Philips,1 ct,14.99,7.49
+Mint Spring,3,0068972043085,Philips 100 Ct Warm White Twinkling LED Indoor / Outdoor Mini String Lights,Philips,1,17.99,8.99
+Mint Springs,1,0505037213105,Fresh Ripe Mini Honeyglow Pineapple,,1 ct,3.29,
+Mint Springs,2,0003579470631,Allied Project Partner Mini Spring Camp,Allied,1 ct,0.99,
+Mint Springs,3,0080717674045,Bibigo Frozen Crispy Vegetable Mini Spring Rolls,bibigo,9.81 oz,3.99,
+Mint Springs,4,0002430004539,Little Debbie® Spring Strawberry Shortcake Mini Muffins Multipack,Little Debbie,5 ct / 8.44 oz,3.19,
+Mint Springs,5,0002310011624,Cesar Small Breed Dry Dog Food Filet Mignon Flavor with Spring Vegetables Garnish,Cesar,2.7 lbs,8.99,
+N a,1,0073990700001,P.A.N. Precooked White Cornmeal,P.A.N.,35.27 oz,3.19,
+N a,2,0007780246011,Wet n Wild® ColorIcon™  Kohl Eyeliner Pencil - C601A,Wet n Wild,1 ct,1.49,
+N a,3,0007780236417,Wet n Wild® Mega Volume™ Mascara C156A Very Black,Wet n Wild,.21 fl oz,3.79,
+N a,4,0007780253011,"Wet n Wild PhotoFocus Setting Spray, Seal the Deal 301A",Wet n Wild,1 ct,4.99,
+N a,5,0007780236422,Wet n Wild® MegaLiner® Liquid Eyeliner Cosmic Black 111A,Wet n Wild,.12 fl oz,4.99,
+Nocino,1,0008689105400,Nonino Quintessentia Amaro Liqueur,Nonino,750 ml,45.99,
+Nutmeg,1,0001732400260,Spice Islands® Ground Nutmeg,Spice Islands,2.1 oz,11.49,11.49
+Nutmeg,2,0001111006709,Simple Truth Organic® Ground Nutmeg,Kroger,1.71 oz,6.99,6.99
+Nutmeg,3,0001111072977,Private Selection® Ground Nutmeg Shaker,Private Selection,1.72 oz,5.99,
+Nutmeg,4,0001111002401,Simple Truth Organic® Ground Nutmeg Shaker,Simple Truth Organic,1.72 oz,6.99,6.99
+Nutmeg,5,0001111001055,Ground Nutmeg - Kroger - 1.85 Oz,Kroger,1.85 oz,4.99,4.99
+Olive,1,0001111012596,Kroger® Sliced Black Olives,Kroger,2.25 oz,1.99,
+Olive,2,0001111012597,Kroger® Sliced Black Olives,Kroger,3.8 oz,2.69,
+Olive,3,0001111082202,Kroger® Pitted Ripe Large Olives,Kroger,6 oz,2.19,
+Olive,4,0001111082205,Kroger® Pitted Ripe Medium Olives,Kroger,6 oz,2.19,
+Olive,5,0001111011585,Kroger® Stuffed Manzanilla Olives with Pimiento,Kroger,14 oz,4.49,
+Orange,1,0000000004012,Large Fresh Navel Orange- Each,Fresh Citrus,1 each,1.69,
+Orange,2,0001111091836,Kroger® Fresh Navel Oranges Bag,Fresh Citrus,4 lb,5.0,
+Orange,3,0001111063563,Kroger® Fresh Navel Oranges Bag,Kroger,4 lb,6.49,
+Orange,4,0000000003110,Cara Cara Navel Oranges,Fresh Citrus,1 ct,1.25,
+Orange,5,0001111018225,Simple Truth Organic® Fresh Navel Oranges Bag,Simple Truth Organic,4 lb,5.99,
+Orange Bitters,1,0007549633114,Angostura® Orange Bitters,Angostura,4 fl oz,11.49,
+Orange Cordial,1,0008723656510,Cointreau Orange Liqueur Triple Sec,Cointreau,750 ml,36.99,
+Orange Cordial,2,0064918890047,Grand Marnier Cognac & Orange Cordon Rouge Brandy Liqueur,Grand Marnier,750 ml,36.99,
+Orange Cordial,3,0064918890046,Grand Marnier Cognac & Orange Cordon Rouge Brandy Liqueur,Grand Marnier,375.0 ml,21.99,
+Orange Cordial,4,0085462800695,Ole Smoky Tennessee Moonshine® Orange Shinesicle Cream Liqueur,Ole Smoky Moonshine,750 ml,,
+Orange Cordial,5,0008066077616,Caravella Orangecello Liqueur,Caravella,750 ml,17.92,
+Orange Juice,1,0001111015691,Simple Truth Organic® Orange Juice No Pulp,Simple Truth Organic,46 fl oz,5.99,
+Orange Juice,2,0002500013665,Simply® Orange Juice with Calcium Bottle,Simply,76 fl oz,7.99,
+Orange Juice,3,0001111048482,Kroger® 100% Orange Juice Pulp Free,Kroger,1 gal,8.49,7.0
+Orange Juice,4,0002500013680,Simply® Orange Juice with Calcium Bottle,Simply,46 fl oz,4.99,
+Orange Juice,5,0002500013678,Simply® Pulp-Free Orange Juice Bottle,Simply,46 fl oz,4.99,
+Orange Marmalade,1,0001111014089,Kroger® Orange Marmalade,Kroger,18 oz,2.89,
+Orange Marmalade,2,0005150000679,Smucker's Sweet Orange Marmalade,Smucker's,18 oz,4.29,
+Orange Marmalade,3,0007240000664,"Polaner Sugar Free with Fiber Orange Marmalade, Gluten-Free",Polaner,13.5 oz,3.69,
+Orange Peel,1,0086347300036,Elixir Grapefruit Hibiscus & Orange Peel Kombucha Beverage Can,Elixir,12 fl oz,3.99,
+Orange Slice,1,0007317100406,Howe Orange Slices,Howe,25 oz,4.99,
+Orange Slice,2,0085006583502,Slice Orange Soda,Slice,12 fl oz,2.49,
+Orange Slice,3,0085006583560,Slice Orange Dirty Soda,Slice,12 fl oz,2.49,
+Orange Slice,4,0004126002252,Kroger® Orange Fruit Slices Gummy Candy Bag,Kroger,7 oz,1.79,
+Orange Slice,5,0001111058715,Kroger® Orange Rind Muenster Sliced Cheese,Kroger,8 slice / 6 oz,2.0,
+Orchid,1,0007356100366,Miracle-Gro Orchid Plant Food Spikes,Miracle-Gro,0.32 oz,4.49,
+Orchid,2,0001111063657,Fresh Live Potted Orchid in Container,,5-inch pot,16.0,
+Orchid,3,0001951844362,Orchid Phalaenopsis Kaleidoscope Ceramic Pot,Unbranded,5 in,32.99,
+Orchid,4,0003077222071,Olay Fresh Radiance Body Wash Orchid and Black Currant Vitamin B3 and Antioxidant Blend,Olay,35 oz,11.49,
+Orchid,5,0007356100199,Miracle-Gro 8 Oz. 30-10-10 Orchid Dry Plant Food 1001991,Miracle-Gro,8oz.,,
+Orgeat Syrup,1,0001111013643,Kroger® Chocolate Syrup,Kroger,24 oz,2.99,
+Orgeat Syrup,2,0003000065970,Pearl Milling Company Syrup Original,Pearl Milling Company,24 fl oz,4.79,
+Orgeat Syrup,3,0001111011860,Kroger® Original Pancake Syrup,Kroger,24 fl oz,2.69,
+Orgeat Syrup,4,0001111002614,Kroger® Butter Flavored Pancake Syrup,Kroger,24 fl oz,2.69,
+Orgeat Syrup,5,0004126033206,Simple Truth Organic® Amber Color Maple Syrup,Simple Truth Organic,8 fl oz,5.79,
+Overproof Rum,1,0072105900063,Wray and Nephew White Overproof Jamaica Rum,Wray & Nephew,750 ml,26.99,
+Pale Ale,1,0008378337512,Sierra Nevada Pale Ale Craft Beer,Sierra Nevada Brewing Co.,12 fl oz,20.99,19.99
+Pale Ale,2,0008378322200,Sierra Nevada Pale Ale Craft Beer,Sierra Nevada Brewing Co.,12 fl oz,20.99,19.99
+Pale Ale,3,0008378337521,Sierra Nevada Pale Ale Craft Beer,Sierra Nevada Brewing Co.,12 fl oz,12.99,11.99
+Pale Ale,4,0065268203413,3 Floyds Brewing Co. Zombie Dust Pale Ale,3 Floyds Brewing Co.,6 cans / 12 fl oz,12.99,
+Pale Ale,5,0008378353541,Sierra Nevada Pale Ale Craft Beer,Sierra Nevada Brewing Co.,12 fl oz,,
+Passion Fruit,1,0001111085225,Simple Truth Organic® Passion Fruit Juice Blend,Simple Truth Organic,64 fl oz,3.59,
+Passion Fruit,2,0081000687072,Viloe™ Passion Fruit Juice,Viloe,16.9 fl oz,2.49,2.19
+Passion Fruit,3,0004180040127,Welch's® Passion Fruit Flavored Fruit Juice Drink,Welch's,59 fl oz,4.29,3.49
+Passion Fruit,4,0085006501613,Pitaya Foods® All Natural 100% Fruit Passion Fruit Seedless Cubes,Pitaya Foods,32 oz,14.99,
+Passion Fruit,5,0003890002967,Dole Peaches In Passion Fruit Flavored Juice,Dole,16 oz,3.69,
+Passion Fruit Liqueur,1,0008954047239,Malibu Passion Fruit Rum,Malibu,750 ml,14.49,
+Passion Fruit Puree,1,0004126002638,Simple Truth Organic® Dairy Free Banana Mango Passion Fruit Stage 4 Baby Food Puree,Simple Truth,4 oz,1.25,
+Passion Fruit Puree,2,0004126002637,Simple Truth Organic® Gluten Free Carrot Apple Banana Passion Fruit Stage 4 Baby Food Puree,Simple Truth,4 oz,1.25,
+Pastis,1,0008043229167,Pernod Anise Pastis Liqueur,Pernod,750 ml,34.99,
+Peach,1,0000000004038,Fresh California Yellow Peach – Each,Fresh Stone fruit,1 lb,3.99,
+Peach,2,0001111008050,Kroger® Yellow Cling Diced Peach Cups in 100% Juice,Kroger,4 ct / 4 oz,2.69,
+Peach,3,0002400016713,Del Monte Yellow Cling Sliced Peaches in 100% Juice,Del Monte,15 oz,2.99,
+Peach,4,0002400016717,Del Monte Yellow Cling Sliced Peaches in Heavy Syrup,Del Monte,15.25 oz,2.99,
+Peach,5,0001111002927,Kroger® Canned Yellow Cling Sliced Peaches in Heavy Syrup,Kroger,15.25 oz,1.99,1.5
+Peach Bitters,1,0081014310481,Dolly Parton's Biscuit Batter Family Sized Frozen Peach Cobbler,Dolly Parton's,32 oz,9.99,6.99
+Peach Brandy,1,0008500002411,E&J Peach Flavored Brandy,E&J,750 ml,6.56,
+Peach Brandy,2,0008800404562,Paul Masson Grande Amber Peach Brandy,Paul Masson,750 ml,7.99,
+Peach Brandy,3,0008787263001,Stella Rosa Honey Peach Italian Brandy,Stella Rosa,750 ml,,
+Peach Liqueur,1,0008800403376,Classica Peach Schnapps Liqueur,Classica,750 ml,10.88,6.99
+Peach Liqueur,2,0008681610654,Paramount Peach Schnapps Liqueur,Paramount,750 ml,10.49,
+Peach Liqueur,3,0009674900090,Evan Williams Peach,Evan Williams,750 ml,15.99,
+Peach Liqueur,4,0008068636540,DeKuyper Peachtree Schnapps Liqueur,DeKuyper,750 ml,15.99,12.99
+Peach Nectar,1,0007640602190,Jumex® Peach Nectar Juice,Jumex,11.3 fl oz,0.99,0.69
+Peach Nectar,2,0081215403685,Native Body Wash with Sweet Peach And Nectar,Native,18 fl oz,11.99,10.99
+Peach Nectar,3,0081215403293,Native Sweet Peach & Nectar Aluminum Free Solid Deodorant Stick,Native,2.65 oz,15.99,14.99
+Peach Nectar,4,0081215403660,Native Moisturizing Shampoo with Sweet Peach and Nectar Sulfate Free for Women and Men,Native,16.5 fl oz,12.49,10.99
+Peach Nectar,5,0081215403661,Native Moisturizing Conditioner with Sweet Peach and Nectar Sulfate Free for Women and Men,Native,16.5 fl oz,12.49,10.99
+Peach Puree,1,0002392332511,Earth's Best Organic Baby Food Apple Peach and Oatmeal Fruit and Grain Puree Pouches,Earth's Best,4 ct / 4.2 oz,5.99,
+Peach Puree,2,0002392332011,"Earth's Best Organic Baby Food Pouches, 6+ Months, Fruit & Grain Puree, Apple Peach Oatmeal",Earth's Best,3.5 oz,1.59,
+Peach Schnapps,1,0008800403376,Classica Peach Schnapps Liqueur,Classica,750 ml,10.88,6.99
+Peach Schnapps,2,0008681610654,Paramount Peach Schnapps Liqueur,Paramount,750 ml,10.49,
+Peach Schnapps,3,0008068636540,DeKuyper Peachtree Schnapps Liqueur,DeKuyper,750 ml,15.99,12.99
+Peach Slice,1,0002400016713,Del Monte Yellow Cling Sliced Peaches in 100% Juice,Del Monte,15 oz,2.99,
+Peach Slice,2,0002400016717,Del Monte Yellow Cling Sliced Peaches in Heavy Syrup,Del Monte,15.25 oz,2.99,
+Peach Slice,3,0002400013207,Del Monte No Sugar Added Yellow Cling Sliced Peaches,Del Monte,14.5 oz,2.99,
+Peach Slice,4,0002400001062,Del Monte Yellow Cling Sliced Peaches in Heavy Syrup,Del Monte,29 oz,4.39,
+Peach Slice,5,0001111002936,Kroger® Canned Yellow Cling Sliced Peaches in Heavy Syrup,Kroger,29 oz,3.29,
+Peanut Milk,1,0004000049754,M&M'S Peanut Milk Chocolate Candy Theater Box,M&M's,3.1 oz,1.5,
+Peanut Milk,2,0085004588710,Spylt Caffeinated Peanut Butter Chocolate Milk Protein Drink,Spylt,11 fl oz,3.79,3.0
+Peanut Milk,3,0003400049005,REESE'S Milk Chocolate Peanut Butter Cups Candy Packs,Reese's,1.5 oz,9.49,
+Peanut Milk,4,0003400000440,Reeses Milk Chocolate Peanut Butter Cup Standard Bar,Reese's,1.50oz,2.0,1.59
+Peanut Milk,5,0004000000432,M&M'S Peanut Milk Chocolate Candy Share Size Bag,M&M's,3.27 ounce,2.99,2.79
+Pear,1,0001111070154,Kroger® Red Pear Tray,,4 ct,5.0,
+Pear,2,0001111070152,Kroger® Bartlett Pear Tray,,4 ct,5.0,
+Pear,3,0000000004409,Fresh Large Bartlett Pear,,1 lb,2.69,
+Pear,4,0001111070155,Kroger® Bosc Pear Tray,,4 ct,5.0,
+Pear,5,0001111070153,Kroger® Green Anjou Pear Tray,,4 ct,5.0,
+Pear Liqueur,1,0008835212318,Pearl Vodka,Pearl Vodka,750 ml,6.49,
+Pear Liqueur,2,0008835212715,Pearl Peach Vodka,Pearl Vodka,750 ml,6.49,
+Pear Liqueur,3,0083522900133,Absolut Pears Flavored Vodka,Absolut Vodka,750 ml,17.99,
+Pear Puree,1,0004126000194,Simple Truth Organic® Pear Spinach Pea Stage 2 Baby Food Puree,Simple Truth Organic,4 oz,1.0,
+Pear Puree,2,0004126000195,Simple Truth Organic® Pear Carrot Blueberry Stage 2 Baby Food Puree,Simple Truth Organic,4 oz,1.0,
+Pear Puree,3,0004126001424,Comforts™ Stage 2 Pear Strawberry and Cherry Baby Food Puree Pouch,Comforts,4 oz,0.9,
+Pear Puree,4,0004126002639,Simple Truth Organic® Gluten Free Pear Prune Banana Stage 4 Baby Food Puree,Simple Truth,4 oz,1.25,
+Pear Puree,5,0001500007606,Gerber 2nd Foods Baby Food Pear Puree Clean Label Project Tubs,Gerber,2 packs / 4 oz,2.0,
+Pear Wedge,1,0073150986470,Kiss® Wide Edge Double Wear Silky Satin Cap - Leopard,Kiss,1 ct,7.99,
+Pilsner,1,0085417500838,West Side Brewing Italian-Style Pilsner Craft Beer,West Side Brewing,6 cans / 12 fl oz,11.99,10.99
+Pilsner,2,0003410057306,Miller Lite American Pilsner Light Lager Beer,Miller Lite,24 cans / 12 fl oz,24.99,23.99
+Pilsner,3,0003410057636,Miller Lite American Pilsner Light Lager Beer,Miller Lite,12 cans / 12 fl oz,14.99,13.99
+Pilsner,4,0003410057653,Miller Lite American Pilsner Light Lager Beer,Miller Lite,12 cans / 16 fl oz,15.99,14.99
+Pilsner,5,0003410057707,Miller Lite American Pilsner Light Lager Beer,Miller Lite,15 bottles / 16 fl oz,21.99,19.99
+Pimm's No 1 Cup,1,0008800414354,Pimm's Spirit Drink No.1 Cup,Pimm's,750 ml,20.99,
+Pineapple,1,0001111013460,Kroger® Pineapple Juice,Kroger,64 fl oz,4.79,
+Pineapple,2,0000000004430,Fresh Ripe Whole Pineapple,,1 ct,2.99,2.5
+Pineapple,3,0505037213105,Fresh Ripe Mini Honeyglow Pineapple,,1 ct,3.29,
+Pineapple,4,0063912389428,Fresh Cut In Store Pineapple Bowl,Japanese Food Express Inc,18 oz,5.0,
+Pineapple,5,0001111083141,Kroger® Canned Pineapple Chunks in Pineapple Juice,Kroger,20 oz,1.99,
+Pineapple Chunk,1,0001111079135,Simple Truth Organic® Chunked Frozen Pineapple,Simple Truth Organic,10 oz,3.19,
+Pineapple Chunk,2,0001111083141,Kroger® Canned Pineapple Chunks in Pineapple Juice,Kroger,20 oz,1.99,
+Pineapple Chunk,3,0003890001586,Dole® Pineapple Chunks No Sugar Added,Dole,20 oz,2.49,
+Pineapple Chunk,4,0001111087405,Private Selection® Chunked Super Sweet Frozen Pineapple,Private Selection,48 oz,10.99,
+Pineapple Chunk,5,0003890000473,Dole® Canned Pineapple Chunks Fruit In 100% Pineapple Juice,Dole,20 oz,2.49,
+Pineapple Juice,1,0001111013460,Kroger® Pineapple Juice,Kroger,64 fl oz,4.79,
+Pineapple Juice,2,0007468230032,R.W. Knudsen Organic Pineapple Cranberry 100% Juice Bottle,R.W. Knudsen,32 fl oz,8.99,6.99
+Pineapple Juice,3,0007468230037,R.W. Knudsen Organic Just Pineapple 100% Juice Bottles,R.W. Knudsen,4 ct / 8 fl oz,11.99,10.99
+Pineapple Juice,4,0002500013457,Minute Maid® Zero Sugar Pineapple Juice,Minute Maid,52 fl oz,3.19,
+Pineapple Juice,5,0002500013405,Simply® Pineapple Juice Drink Bottle,Simply,52 fl oz,3.29,
+Pineapple Rum,1,0008954046313,Malibu Pineapple Rum,Malibu,750 ml,15.99,14.99
+Pineapple Rum,2,0008954046311,Malibu Pineapple Rum,Malibu,750 ml,31.19,
+Pineapple Rum,3,0008068696772,Cruzan Pineapple Rum,Cruzan,750 ml,12.99,9.99
+Pineapple Rum,4,0008048000383,"BACARDÍ® Pineapple Rum, Gluten Free",Bacardi,750 ml,14.99,
+Pineapple Rum,5,0008800403710,Parrot Bay Pineapple Rum,Parrot Bay,750 ml,,
+Pineapple Slice,1,0001111083118,Kroger® Canned Pineapple Slices in Pineapple Juice,Kroger,20 oz,1.99,
+Pineapple Slice,2,0003890001588,Dole® Pineapple Slices No Sugar Added,Dole,20 oz,2.49,
+Pineapple Slice,3,0003890000143,Dole® Canned Pineapple Slices Fruit In 100% Pineapple Juice,Dole,20 oz,2.49,
+Pineapple Slice,4,0003890000139,Dole® Canned Pineapple Slices Fruit In 100% Pineapple Juice,Dole,8 oz,1.79,
+Pineapple Slice,5,0003890001397,Dole® Canned Tropical Gold® Pineapple Slices in 100% Pineapple Juice,Dole,15.25 oz,2.49,
+Pineapple Spear,1,0063912396007,Fresh Cut In Store Pineapple Spears,,20 oz,6.0,
+Pineapple Spear,2,0001111013175,Private Selection® Pineapple Spears in Light Syrup With Coconut Water,Private Selection,35 oz,8.49,
+Pineapple Syrup,1,0001111012155,Kroger® Canned Crushed Pineapple in Heavy Syrup,Kroger,20 oz,1.99,
+Pineapple Syrup,2,0001111083132,Kroger® Canned Crushed Pineapple in Heavy Syrup,Kroger,20 oz,1.99,
+Pineapple Syrup,3,0003890000102,Dole® Canned Pineapple Slices Fruit In Heavy Syrup,Dole,20 oz,2.49,
+Pineapple Syrup,4,0001111013175,Private Selection® Pineapple Spears in Light Syrup With Coconut Water,Private Selection,35 oz,8.49,
+Pineapple Syrup,5,0003890000462,Dole® Canned Pineapple Chunks Fruit In Heavy Syrup,Dole,20 oz,2.49,
+Pink Grapefruit Soda,1,0081213603122,Fever-Tree Sparkling Pink Grapefruit Mixer Soda,Fever-Tree,8 cans / 5.7 fl oz,8.99,7.99
+Pink Grapefruit Soda,2,0081213603027,Fever-Tree Sparkling Pink Grapefruit Mixer Soda,Fever-Tree,4 bottles / 6.8 fl oz,6.79,5.99
+Pisco,1,0081004146080,Cocokind Chlorophyll Discoloration Serum,cocokind,1 fl oz,22.99,
+Pisco,2,0002260002926,Trojan™ Condom Discovery Pack,Trojan,12 ct,9.99,
+Pisco,3,0002354500304,La Fe® White Discos Dough for Pastries,La Fe,20 oz,4.49,
+Pisco,4,0007417034633,Sally Hansen® Xtreme Wear™ Nail Polish - Disco Ball,Sally Hansen,1 ct,4.99,
+Pisco,5,0007339000303,Mentos Discovery Chewy Mint Candy Roll,Mentos,14 pc / 1.32 oz,1.69,
+Plum,1,0000000094040,Organic Fresh Black Plum,Fresh Stone fruit,1 lb,3.99,
+Plum,2,0000000094042,Organic Fresh Red Plum,Fresh Stone fruit,1 ct,3.99,
+Plum,3,0000000004040,Fresh Black Plum - Each,Fresh Stone fruit,1 lb,2.99,
+Plum,4,0000000004042,Fresh Red Plum - Each,Fresh Stone fruit,1 lb,2.99,
+Plum,5,0084708100095,Sierra Honey Fresh Plum in 1 LB Clamshell,,1 lb,,
+Pn Black Pepper,1,0001111011742,Smart Way™ Ground Black Pepper,Smart Way,2.25 oz,1.25,
+Pn Black Pepper,2,0001111000301,Kroger® Coarse Ground Black Pepper,Kroger,1.75 oz,2.49,2.49
+Pn Black Pepper,3,0005210002992,McCormick Pure Ground Black Pepper,McCormick,1.5 oz,3.29,2.99
+Pn Black Pepper,4,0001111001054,Kroger® Pure Ground Black Pepper Shaker,Kroger,1.85 oz,3.29,3.29
+Pn Black Pepper,5,0001111068318,Kroger® Pure Ground Black Pepper Shaker,Kroger,4 oz,4.99,
+Pn Cinnamon,1,0001800000501,Pillsbury™ Cinnamon Rolls with Original Icing,Pillsbury,8 ct / 1.55 oz,3.39,3.0
+Pn Cinnamon,2,0001800000512,Pillsbury™ Cinnamon Rolls with Cream Cheese Icing,Pillsbury,8 ct / 1.55 oz,3.39,3.0
+Pn Cinnamon,3,0001800000526,Pillsbury™ Orange Rolls with Cinnabon® Cinnamon and Orange Icing,Pillsbury,8 ct / 1.74 oz,3.39,3.0
+Pn Cinnamon,4,0004157358600,Bakery Fresh Apple Cinnamon Soft Top Cookies,Bakery Fresh,10 count / 24 ounces,6.49,
+Pn Cinnamon,5,0001600023378,General Mills® Cinnamon Cheerios™ Protein Cereal Cup,Cheerios,1.4 oz,1.25,
+Pn Cocoa Powder,1,0085079100237,PB2® Peanut Butter Powder with Cocoa,PB2,16 oz,9.99,
+Pn Cocoa Powder,2,0001111012148,Simple Truth Organic® Dutch Process Unsweetened 100% Cocoa Powder,Simple Truth Organic,8 oz,7.99,
+Pn Cocoa Powder,3,0003400005200,HERSHEY'S Natural Unsweetened Cocoa Powder Can,Hershey's,8 oz,6.79,5.99
+Pn Cocoa Powder,4,0074759961703,GHIRARDELLI Premium Baking Cocoa 100% Cocoa Unsweetened Cocoa Powder,Ghirardelli,8 ounces,9.99,7.49
+Pn Cocoa Powder,5,0005000049590,Nestle Hot Cocoa Rich Milk Chocolate Flavored Mix Powder,Nestle,6.82 oz,3.29,2.0
+Pn Fine Sugar,1,0081613602534,Avaline Organic French Rosé Wine,Avaline,750 ml,22.99,17.99
+Pn Fine Sugar,2,0081613602537,Avaline Organic Red Blend French Red Wine,Avaline,750 ml,22.99,17.99
+Pn Fine Sugar,3,0008858601014,Liquid Light Sauvignon Blanc Washington Low Calorie Low Sugar Low Carb White Wine,Liquid Light,750 ml,16.99,12.99
+Pn Fine Sugar,4,0005149738209,Avaline Organic Sauvignon Blanc French White Wine,Avaline,750 ml,25.99,20.99
+Pn Fine Sugar,5,0005149732078,Avaline Cabernet Sauvignon French Red Wine,Avaline,750 ml,29.99,23.99
+Pn Nutmeg,1,0001111006709,Simple Truth Organic® Ground Nutmeg,Kroger,1.71 oz,6.99,6.99
+Pn Nutmeg,2,0001732400260,Spice Islands® Ground Nutmeg,Spice Islands,2.1 oz,11.49,11.49
+Pn Nutmeg,3,0001111072977,Private Selection® Ground Nutmeg Shaker,Private Selection,1.72 oz,5.99,
+Pn Nutmeg,4,0001111002401,Simple Truth Organic® Ground Nutmeg Shaker,Simple Truth Organic,1.72 oz,6.99,6.99
+Pn Nutmeg,5,0001111001055,Ground Nutmeg - Kroger - 1.85 Oz,Kroger,1.85 oz,4.99,4.99
+Pn Orange Peel,1,0086347300036,Elixir Grapefruit Hibiscus & Orange Peel Kombucha Beverage Can,Elixir,12 fl oz,3.99,
+Pn Salt,1,0024368950000,Sugardale® Ham Shank Portion (limit 2 At Sale Price),Sugardale,1 lb,2.79,0.89
+Pn Salt,2,0001111097972,Kroger® 80/20 Ground Beef Roll 3 LB (Limit 2 at sale price),Kroger,3 lb,16.98,
+Pn Salt,3,0020094700000,Simple Truth® Natural Boneless Skinless Fresh Chicken Breast BIG DEAL! (Limit 2 at sale price),Simple Truth,1 lb,5.99,5.49
+Pn Salt,4,0022007100000,Butterball Premium Whole Frozen Turkey (16-20 Lb)  - Limit 5 at sale retail,Butterball,1 lb,1.28,
+Pn Salt,5,0022007500000,Butterball Premium Whole Frozen Turkey (20-24 Lb)  - Limit 5 at sale retail,Butterball,1 lb,1.28,
+Port,1,0008894000001,Taylor New York Port Dessert Wine,Taylor New York,750 ml,10.99,8.99
+Port,2,0008894000002,Taylor Port® Dessert Wine,Taylor New York,1.5 l,17.99,15.99
+Port,3,0008500003608,Taylor Port Black Wine,Taylor New York,750 ml,12.99,10.99
+Port,4,0008500000532,Fairbanks Port Dessert Wine,Fairbanks,750 ml,10.99,8.99
+Port,5,0008500000534,Fairbanks Port California Dessert Wine,Fairbanks,1.5 l,16.99,14.99
+Port Wine,1,0008894000001,Taylor New York Port Dessert Wine,Taylor New York,750 ml,10.99,8.99
+Port Wine,2,0008500003608,Taylor Port Black Wine,Taylor New York,750 ml,12.99,10.99
+Port Wine,3,0008894000002,Taylor Port® Dessert Wine,Taylor New York,1.5 l,17.99,15.99
+Port Wine,4,0008500000532,Fairbanks Port Dessert Wine,Fairbanks,750 ml,10.99,8.99
+Port Wine,5,0008500000534,Fairbanks Port California Dessert Wine,Fairbanks,1.5 l,16.99,14.99
+Prosecco,1,0087615300409,Castello Del Poggio Prosecco,Castello Del Poggio,750 ml,12.99,10.99
+Prosecco,2,0008500001773,La Marca Prosecco Sparkling Wine,La Marca,750 ml,20.99,18.99
+Prosecco,3,0008500003109,La Marca Prosecco Sparkling Wine,La Marca,375 ml,12.99,10.99
+Prosecco,4,0083972800847,Ogio Prosecco Sparkling White Wine,Ogio Wines,750 ml,17.88,9.99
+Prosecco,5,0008130800132,"Cupcake Vineyards Prosecco, White Wine, 750ml",Cupcake Vineyards,750ml,14.99,12.99
+Pt Heavy Cream,1,0074236521685,Horizon Organic Heavy Whipping Cream,Horizon Organic,1 pt,7.49,
+Pt Heavy Cream,2,0001111050315,Kroger® Heavy Whipping Cream Pint,Kroger,1 pt,3.39,
+Pt Heavy Cream,3,0001111009449,Simple Truth Organic® Heavy Whipping Cream Pint,Simple Truth Organic,1 pt,3.79,
+Pt Heavy Cream,4,0001111050313,Kroger® Whipping Cream Pint,Kroger,1 pt,3.29,
+Raspberry,1,0002500004490,Simply® Lemonade with Raspberry Bottle,Simply,52 fl oz,3.29,
+Raspberry,2,0001111068576,Private Selection® Raspberry Oranges,Private Selection,2 lb,,
+Raspberry,3,0001111009529,Kroger® Cranberry Raspberry Flavored Juice Cocktail,Kroger,64 fl oz,2.99,
+Raspberry,4,0003120026107,Ocean Spray® Cran-Raspberry™ Juice Drink,Ocean Spray,64 fl oz,3.79,
+Raspberry,5,0003338321000,Fresh Red Raspberries - 6 OZ Clamshell,,6 oz,3.49,
+Raspberry Liqueur,1,0008330003452,Chambord Black Raspberry Liqueur,Chambord,375 ml,16.99,
+Red Chili Pepper,1,0003384400235,Badia® Minced Garlic & Red Chili Pepper,Badia,8 oz,3.99,
+Red Wine,1,0003017409130,Far Niente Cabernet Sauvignon California Red Wine,Far Niente,750 ml,114.99,99.99
+Red Wine,2,0001722471210,Caymus Vineyards Cabernet Sauvignon California Red Wine,Caymus Vineyards,750 ml,86.99,79.99
+Red Wine,3,0085516500507,Meiomi Pinot Noir California Red Wine,Meiomi,750 ml,22.99,19.99
+Red Wine,4,0001722471310,Caymus Vineyards Cabernet Sauvignon California Red Wine,Caymus Vineyards,750 ml,59.99,50.99
+Red Wine,5,0073395299710,Justin Cabernet Sauvignon California Red Wine,Justin,750 ml,29.99,24.99
+Reposado Tequila,1,0008048017002,CAZADORES® Tequila Reposado,Cazadores,750 ml,19.99,
+Reposado Tequila,2,0009674990804,Lunazul Tequila Reposado,Lunazul,750 ml,19.99,
+Reposado Tequila,3,0085001564003,Teremana Tequila Reposado Small Batch,Teremana,750 ml,31.99,
+Reposado Tequila,4,0072081593013,"Corralejo Reposado Tequila, 750 mL",Corralejo,750 ml,34.99,
+Reposado Tequila,5,0072105970751,Espolòn Tequila Reposado,Espolon Tequila,750 ml,25.99,
+Rosato Vermouth,1,0060627431752,Vermont Smoke & Cure® Hickory Smoked Premium Beef Sticks,Vermont Smoke & Cure,6 oz,12.29,
+Rosato Vermouth,2,0061124740476,Green Mountain Coffee Roasters Vermont Country Blend Medium Roast K-Cup Coffee Pods,Green Mountain Coffee Roasters,10 ct,10.99,9.99
+Rosemary Sprig,1,0081272900201,Fairy Tales Rosemary Repel® Conditioning Spray,Fairy Tales,8 fl oz,13.79,
+Rye Whiskey,1,0009674900273,Elijah Craig Rye Whiskey,Elijah Craig,750 ml,29.99,
+Rye Whiskey,2,0008200075296,Bulleit Whiskey - American Rye,Bulleit Bourbon,750 ml,24.99,
+Rye Whiskey,3,0085439600500,High West Double Rye Whiskey,High West,750 ml,29.99,
+Rye Whiskey,4,0008200076607,Bulleit Whiskey - American Rye,Bulleit Bourbon,1.750 l,49.99,
+Rye Whiskey,5,0008112800064,Woodford Reserve Kentucky Straight Rye Whiskey,Woodford Reserve,750 ml,37.99,
+Sage Sprig,1,0007940052842,Dove ® Anti-Perspirant Aerosol Santo & Sage,Dove,3.8 oz,9.99,
+Sake,1,0072881719912,Gekkeikan Junmai Sake,Gekkeikan,750 ml,12.99,9.99
+Sake,2,0074784601008,Hakutsuru Draft Sake,Hakutsuru,300 ml,9.99,7.99
+Sake,3,0072881719960,Gekkeikan Black and Gold Sake 750ml,Gekkeikan,720ml,23.99,19.99
+Sake,4,0008832070006,Gekkeikan Cap Ace 180ml,Gekkeikan,180ml,4.99,4.0
+Salt,1,0001111004807,Kroger® Salt,Kroger,26 oz,1.0,
+Salt,2,0001111004808,Kroger® Iodized Salt,Kroger,26 oz,1.0,
+Salt,3,0002460001003,Morton® Iodized Table Salt,Morton,26 oz,1.99,
+Salt,4,0005210074602,McCormick Sea Salt Grinder,McCormick,2.12 oz,2.99,
+Salt,5,0002460001085,Morton® Natural Sea Salt 26 oz. Round Can,Morton,26 oz,3.49,
+Scotch Whisky,1,0008366412026,Clan MacGregor Blended Scotch Whisky,Clan MacGregor,1.75 l,18.99,
+Scotch Whisky,2,0008807618836,Buchanan's Whisky - Blended Scotch Pineapple,Buchanan's,750 ml,29.99,
+Scotch Whisky,3,0008366487254,Monkey Shoulder Blended Malt Scotch Whisky,Monkey Shoulder,750 ml,34.99,
+Scotch Whisky,4,0008811001130,Johnnie Walker Black Label Blended Scotch Whisky - Blended Scotch,Johnnie Walker,750 ml,38.99,
+Scotch Whisky,5,0008811002130,Johnnie Walker Red Label Blended Scotch Whisky - Blended Scotch,Johnnie Walker,750 ml,24.99,
+Sherry,1,0001111004457,Kroger® Sherry Cooking Wine,Kroger,12.7 fl oz,3.29,
+Sherry,2,0008500000537,Fairbanks Sherry Blend California Sherry,Fairbanks,750 ml,10.99,8.99
+Sherry,3,0007241201009,Holland House® Sherry Cooking Wine,Holland House,16 fl oz,3.99,2.99
+Sherry,4,0085695000804,Harveys Bristol Cream Spain Sherry,Harveys,750 ml,23.99,20.99
+Sherry,5,0008835213170,Minor Case Sherry Cask Finished Kentucky Straight Rye Whiskey,Minor Case,750 ml,34.99,
+Shiso Leaf,1,0007356100720,Miracle-Gro Leaf Shine,Miracle-Gro,8 fl oz,8.99,
+Silver,1,0085004115464,Silver Express Shoe Cream - Black,Silver,1.69 oz,4.49,
+Silver,2,0085004115465,Silver Express Shoe Cream - Brown,Silver,1.69 oz,4.49,
+Silver,3,0002300000675,Silver Floss Sauerkraut 16oz Glass Jars,Silver Floss,16 oz,2.29,2.09
+Silver,4,0008634160416,The Silver Palate® San Marzano Marinara Pasta Sauce,The Silver Palate,25 oz,6.99,3.99
+Silver,5,0008634160816,The Silver Palate® Low Sodium Marinara Pasta Sauce,The Silver Palate,25 oz,6.99,3.99
+Simple Syrup,1,0001111014847,On the House Simple Syrup,On The House,25 fl oz,4.69,
+Simple Syrup,2,0001660000142,Rose's Simple Syrup,Rose's,12 fl oz,5.49,4.39
+Simple Syrup,3,0007049135207,Master of Mixes® Cocktail Essentials Simple Syrup,Master of Mixes,12.7 fl oz,3.99,3.49
+Simple Syrup,4,0004126033206,Simple Truth Organic® Amber Color Maple Syrup,Simple Truth Organic,8 fl oz,5.79,
+Simple Syrup,5,0001111085678,Simple Truth Organic® Dark Color Maple Syrup,Simple Truth Organic,8 fl oz,5.79,
+Sli Apple,1,0073231300172,Crunch Pak® Peeled Apple Slices,Crunch Pak,18 ct / 24 oz,6.99,
+Sli Apple,2,0008200079417,Captain Morgan Sliced Apple Rum,Captain Morgan,750 ml,17.99,
+Sli Apple,3,0085006583552,Slice Apple Healthy Soda Can,Slice,12 fl oz,2.49,
+Sli Apple,4,0073231300210,Crunch Pak® Grab 'N Go Organic Sweet Apple Slices,Crunch Pak,5 ct / 2.2 oz,4.49,
+Sli Apple,5,0073231300209,Crunch Pak® Grab'N Go Sweet Apple Slice Snack Pack,Crunch Pak,6 ct / 2 oz,3.99,
+Sli Ginger,1,0085003686206,Kaeleidoscope X Da Brat™ So So Slick Braid & Grip Gel with Ginger Manuka Honey Oat Milk & Flaxseed,Kaleidoscope,8 oz,14.99,
+Sli Jalapeno,1,0000930000011,Mt. Olive Jalapeno Pepper Slices,Mt. Olive,12 fl oz,2.49,
+Sli Jalapeno,2,0000930000021,Mt. Olive Mild Jalapeno Slices,Mt. Olive,12 fl oz,2.49,
+Sli Jalapeno,3,0000930000292,Mt. Olive Sweet Heat Jalapeno Slices,Mt. Olive,12 fl oz,2.49,
+Sli Jalapeno,4,0001111012112,Private Selection® Hot and Sweet Jalapeno Slices,Private Selection,12 fl oz,3.29,
+Sli Jalapeno,5,0007321400134,Mezzetta™ Sliced Hot Jalapeño Peppers,Mezzetta,16 fl oz,3.29,
+Sli Lemon,1,0085006583500,Slice Lemon Lime Soda,Slice,12 fl oz,2.49,
+Sli Lemon,2,0001111065031,Bakery Fresh Lemon Sliced Loaf Cake,Bakery Fresh,14.1 oz,6.99,
+Sli Lemon,3,0004145855080,Edwards Frozen Lemon Crème Dessert Pie Slices,Edwards,6.08oz,3.99,
+Sli Lemon,4,0085006583502,Slice Orange Soda,Slice,12 fl oz,2.49,
+Sli Lime,1,0085006583500,Slice Lemon Lime Soda,Slice,12 fl oz,2.49,
+Sli Lime,2,0001111011287,Kroger® Chili Lime Dried Mango Slices,Kroger,4 oz,3.49,
+Sli Lime,3,0004145811705,Edwards Frozen Key Lime Dessert Pie Slices,Edwards,6.5oz,3.99,
+Sli Lime,4,0085006583502,Slice Orange Soda,Slice,12 fl oz,2.49,
+Sli Orange,1,0085006583502,Slice Orange Soda,Slice,12 fl oz,2.49,
+Sli Orange,2,0007317100406,Howe Orange Slices,Howe,25 oz,4.99,
+Sli Orange,3,0085006583560,Slice Orange Dirty Soda,Slice,12 fl oz,2.49,
+Sli Orange,4,0001111058715,Kroger® Orange Rind Muenster Sliced Cheese,Kroger,8 slice / 6 oz,2.0,
+Sli Orange,5,0004126002252,Kroger® Orange Fruit Slices Gummy Candy Bag,Kroger,7 oz,1.79,
+Sli Peach,1,0002400016713,Del Monte Yellow Cling Sliced Peaches in 100% Juice,Del Monte,15 oz,2.99,
+Sli Peach,2,0002400016717,Del Monte Yellow Cling Sliced Peaches in Heavy Syrup,Del Monte,15.25 oz,2.99,
+Sli Peach,3,0002400013207,Del Monte No Sugar Added Yellow Cling Sliced Peaches,Del Monte,14.5 oz,2.99,
+Sli Peach,4,0002400001062,Del Monte Yellow Cling Sliced Peaches in Heavy Syrup,Del Monte,29 oz,4.39,
+Sli Peach,5,0001111002927,Kroger® Canned Yellow Cling Sliced Peaches in Heavy Syrup,Kroger,15.25 oz,1.99,1.5
+Sli Pineapple,1,0001111083118,Kroger® Canned Pineapple Slices in Pineapple Juice,Kroger,20 oz,1.99,
+Sli Pineapple,2,0003890001588,Dole® Pineapple Slices No Sugar Added,Dole,20 oz,2.49,
+Sli Pineapple,3,0003890000143,Dole® Canned Pineapple Slices Fruit In 100% Pineapple Juice,Dole,20 oz,2.49,
+Sli Pineapple,4,0003890000139,Dole® Canned Pineapple Slices Fruit In 100% Pineapple Juice,Dole,8 oz,1.79,
+Sli Pineapple,5,0003890000102,Dole® Canned Pineapple Slices Fruit In Heavy Syrup,Dole,20 oz,2.49,
+Soda Water,1,0084044220088,"Liquid Death, MT. DEATH, Soda Flavored Sparkling Water",Liquid Death,19.2 fl oz,1.99,
+Soda Water,2,0084044220056,Liquid Death Doctor Death Soda Flavored Sparkling Water Cans,Liquid Death,6 ct / 12 fl oz,7.99,
+Soda Water,3,0084044220055,Liquid Death Killer Cola Soda-Flavored Sparkling Water Cans,Liquid Death,6 ct / 12 fl oz,7.99,
+Soda Water,4,0001111049345,Kroger® Club Soda Bottle,Kroger,33.8 fl oz,1.0,
+Soda Water,5,0084044220041,"Liquid Death, Severed Lime, Soda-Flavored Sparkling Water, 6-Pack (12oz Cans)",Liquid Death,6 ct / 12 fl oz,7.99,
+Soft Drink,1,0000000007479,Kroger® Big K® Soft Drink Can,Kroger,12 fl oz,0.35,
+Soft Drink,2,0004900002890,Coca-Cola® Soda Cans,Coca-Cola,12 pk / 12 fl oz,11.99,
+Soft Drink,3,0001200080996,Mountain Dew® Soda Cans,Mountain Dew,12 pk / 12 fl oz,11.99,
+Soft Drink,4,0007800008216,Dr Pepper Soda Cans,Dr Pepper,12 pk / 12 fl oz,11.99,
+Soft Drink,5,0001200080994,Pepsi Cola® Soda Cans,Pepsi,12 ct / 12 fl oz,11.99,
+Sorel Liqueur,1,0071090971010,Mer Soleil Reserve Chardonnay California White Wine,Mer Soleil Vineyard,750 ml,21.99,17.99
+Sour Mix,1,0001111080730,On the House Sweet and Sour Cocktail Mix,On The House,33.8 fl oz,3.99,
+Sour Mix,2,0007097047537,Mike & Ike® Mega Mix Sour Box,Mike & Ike,4.25 oz,1.5,
+Sour Mix,3,0085005051508,Fruit Riot® Sour Mango Mix. Real frozen fruit,Fruit Riot!™,8 oz,7.99,
+Sour Mix,4,0008800404380,Stirrings Simple Sour Cocktail Mix - Non Alcoholic Cocktail Mixer,Stirrings,750 ml,7.49,
+Sour Mix,5,0001111011722,On The House Zero Sugar Sweet and Sour Cocktail Mix,On The House,33.8 fl oz,3.99,
+Spg Mint,1,0084015560061,Sun Bum® Face Mist Sunscreen SPF 45,Sun Bum,3.4 fl oz,19.49,
+Spg Mint,2,0087176000753,Sun Bum® Protecting Scalp & Hair Mist SPF 30,Sun Bum,2 fl oz,17.49,
+Spg Mint,3,0081015096028,Dearcloud™ Luminous Aqua SPF 50 Sun Mist,Dearcloud,2.7 fl oz,19.99,
+Spg Mint,4,0008680010040,"Neutrogena Ultra Sheer Body Mist Sunscreen Broad Spectrum SPF 70, 5 Oz",Neutrogena,5 oz,11.99,
+Spg Mint,5,0007965614029,Banana Boat Sport 360 Coverage Sunscreen Mist SPF 50+ Refillable Non-Aerosol Dual Sprayer,Banana Boat,5.5 oz,13.99,
+Spiced Rum,1,0008366486446,Sailor Jerry Spiced Rum,Sailor Jerry,750 ml,14.99,
+Spiced Rum,2,0008366486873,Sailor Jerry Spiced Rum,Sailor Jerry,1.75 l,26.99,
+Spiced Rum,3,0008700000271,Captain Morgan Original Spiced Rum,Captain Morgan,750 ml,14.99,
+Spiced Rum,4,0008700000277,Captain Morgan Original Spiced Rum,Captain Morgan,375 ml,9.99,
+Spiced Rum,5,0008700000193,Captain Morgan Original Spiced Rum,Captain Morgan,750 ml,14.99,
+Spl Club Soda,1,0081213603021,Fever-Tree Premium Club Soda Mixer Soda,Fever-Tree,8 cans / 5.7 fl oz,8.99,7.99
+Spl Club Soda,2,0086000533229,Hiyo Peach Mango Organic Social Tonic 4pk,Hiyo,4 pk / 12 fl oz,14.99,11.99
+Spl Cola,1,0001111003225,Kroger® Traditional Macaroni Salad,Kroger,16 oz,3.99,
+Spl Cola,2,0001111003219,Kroger® Mustard Potato Salad,Kroger,16 oz,3.99,
+Spl Cola,3,0001111003331,Kroger® Traditional Macaroni Salad,Kroger,48 oz,8.49,
+Spl Cola,4,0001111003322,Kroger® Mustard Potato Salad,Kroger,48 oz,8.49,
+Spl Cola,5,0001111003218,Kroger® Southern Style Potato Salad,Kroger,16 oz,3.99,
+Spl Soda Water,1,0084044220088,"Liquid Death, MT. DEATH, Soda Flavored Sparkling Water",Liquid Death,19.2 fl oz,1.99,
+Spl Soda Water,2,0084044220056,Liquid Death Doctor Death Soda Flavored Sparkling Water Cans,Liquid Death,6 ct / 12 fl oz,7.99,
+Spl Soda Water,3,0084044220055,Liquid Death Killer Cola Soda-Flavored Sparkling Water Cans,Liquid Death,6 ct / 12 fl oz,7.99,
+Spl Soda Water,4,0085003170099,Liquid Death Strawberry Terror Sparkling Water,Liquid Death,6 pk / 12 oz,7.99,
+Spl Soda Water,5,0084044220064,Liquid Death Pina Killada Sparkling Water,Liquid Death,6 pk / 12 oz,7.99,
+Stout,1,0008382012360,Guinness Draught Stout,Guinness,4 - 14.9 fl oz,9.99,8.99
+Stout,2,0079386653002,Left Hand Brewing Co. Nitro Milk Stout,Left Hand Brewing Co.,6 bottles / 12 fl oz,11.99,
+Stout,3,0023644910000,Kerrygold Dubliner Cheese with Irish Stout,Kerrygold,1 lb,20.49,
+Stout,4,0008382012393,Guinness Extra Stout Import Beer,Guinness,6 - 11.2 fl oz,10.99,9.99
+Stout,5,0008382012368,Guinness Draught Stout Import Beer,Guinness,8 - 14.9 fl oz,18.99,17.99
+Strawberry,1,0002500001970,Minute Maid® Strawberry Lemonade,Minute Maid,59 fl oz,2.29,
+Strawberry,2,0002500004086,Simply® Lemonade with Strawberry Bottle,Simply,52 fl oz,3.29,
+Strawberry,3,0001111062618,Simple Truth Organic® Fresh Strawberries,Simple Truth Organic,10 oz,5.99,
+Strawberry,4,0001111003252,Private Selection® Frozen Sliced Strawberries,Private Selection,48 oz,10.99,
+Strawberry,5,0001111016033,Simple Truth Organic® Frozen Whole Strawberries,Simple Truth Organic,32 oz,10.79,
+Strawberry Preserves,1,0001111067617,Kroger® Strawberry Preserves,Kroger,18 oz,2.89,
+Strawberry Preserves,2,0005150000686,Smucker's Strawberry Preserves,Smucker's,18 oz,4.29,
+Strawberry Preserves,3,0001111069364,Kroger® Strawberry Preserves,Kroger,32 oz,4.19,
+Strawberry Preserves,4,0001111012341,Private Selection® Strawberry Preserves,Private Selection,13 oz,5.29,
+Strawberry Preserves,5,0081794401049,Murray's Strawberry Rhubarb Preserves,Murray's,10 oz,9.49,
+Strawberry Puree,1,0081536701078,Pumpkin Tree™ Peter Rabbit™ Organics Banana & Strawberry Organic Fruit Puree,Peter Rabbit Organics,4 oz,2.29,
+Strawberry Puree,2,0001500000032,"Gerber Stage 2 Organic Baby Food, Apple Strawberry Puree",Gerber,4 oz,1.59,
+Strawberry Puree,3,0089000000118,GoGo squeeZ No Sugar Added Apple Strawberry Applesauce & Fruit Puree Pouches,GoGo Squeez,12 ct / 3.2 oz,8.99,
+Strawberry Puree,4,0004126001424,Comforts™ Stage 2 Pear Strawberry and Cherry Baby Food Puree Pouch,Comforts,4 oz,0.9,
+Strawberry Puree,5,0001500004499,Gerber Toddler Food Strawberry Banana Fruit Puree and Yogurt Pouch No Added Sweeteners,Gerber,3.5 oz,1.29,
+Strega,1,0088962818462,Sesame Street Carton Bubble Bath,Sesame Street,24 fl oz,6.79,
+Strega,2,0085001055600,DOPE! Asian Street Fare Pork Dumplings,DOPE! Asian Street Fare,5 pc,7.0,
+Strega,3,0085001055601, DOPE! Asian Street Fare Chicken Dumplings,DOPE! Asian Street Fare,5 pc,7.0,
+Strega,4,0002119636751,Creativity Street® Regular Craft Sticks - Natural,Creativity Street,150 pk,3.99,
+Strega,5,0083396600531,Queen Street Bakery Superfood Everything Bagels 16.37 oz,Queen Street Bakery,16.37 oz,9.99,
+Sugar,1,0001111011888,Smart Way™ Granulated Sugar,Smart Way,4 lb,2.99,
+Sugar,2,0001111011889,Smart Way™ Granulated Sugar,Smart Way,10 lbs,6.79,
+Sugar,3,0001111011890,Smart Way™ Granulated Sugar,Smart Way,25 lb,16.49,
+Sugar,4,0001111085585,Kroger® Light Brown Sugar,Kroger,32 oz,2.39,2.0
+Sugar,5,0001111083563,Kroger® Dark Brown Sugar,Kroger,32 oz,2.39,2.0
+Sugar Cube,1,0003400000529,ICE BREAKERS Ice Cubes Wintergreen Flavored Sugar Free Chewing Gum Bottle,Ice Breakers,3.24 oz,5.49,4.79
+Sugar Cube,2,0003400000811,ICE BREAKERS Ice Cubes Cinnamon Flavored Sugar Free Chewing Gum Bottle,Ice Breakers,3.24 oz,5.49,4.79
+Sugar Cube,3,0079437610014,Dorot® Gardens Frozen Crushed Ginger Cubes,Dorot,2.5 oz,3.49,2.5
+Sugar Cube,4,0003400000843,Ice Breakers Ice Cubes Peppermint Flavored Gum Bottle Pack,Ice Breakers,3.24oz,5.49,4.79
+Sugar Cube,5,0003400000847,ICE BREAKERS ICE CUBES SPEARMINT FLAVORED GUM BOTTLE PACK,Ice Breakers,3.24oz,5.49,4.79
+Suze,1,0501072452750,Batiste Original Travel Size Dry Shampoo,Batiste,1.06 oz,5.49,
+Suze,2,0002240062427,Tresemme Extra Hold Hair Gel Travel Size – 2oz,TRESemme,2 oz,4.29,
+Suze,3,0003500045986,Colgate Total Active Prevention Travel Size Clean Mint Toothpaste,Colgate,0.88 oz,1.79,
+Suze,4,0030045044902,"Tylenol Extra Strength Caplets with Acetaminophen, Travel Size, 10 ct",Tylenol,10 ct,2.49,
+Suze,5,0007385201333,"Purell Advanced Hand Sanitizer Refreshing Gel, Clean Scent, Travel Size",Purell,1 fl oz,1.79,
+Sweet Sherry,1,0001111005556,Simple Truth Organic® Sweet Red Cherries,Fresh Cherries,1 lb,6.99,
+Sweet Sherry,2,0004134531712,Oregon Pitted Dark Sweet Cherries,Oregon Fruit Products,15 oz,5.49,5.29
+Sweet Sherry,3,0007321400115,Mezzetta™ Mild Sweet Cherry Peppers,Mezzetta,16 oz,3.29,
+Sweet Sherry,4,0001111015789,Kroger® KroFro Milk Chocolate Covered Sweet Cherries,Kroger,8 oz,6.49,
+Sweet Sherry,5,0000000004045,Fresh Red Cherries in Bag,Fresh Cherries,1 lb,6.99,
+Sweet Vermouth,1,0008500000690,Gallo Sweet Vermouth,Gallo Family Vineyards,750 ml,7.99,6.99
+Sweetened Lime Juice,1,0001660000004,Rose's Sweetened Lime Juice,Rose's,12 fl oz,5.49,4.39
+Sweetened Lime Juice,2,0001111014226,On The House Sweetened Lime Juice Cocktail Mix,On The House,25 fl oz,4.69,
+T Strawberry,1,0007065594730,Mr & Mrs T Strawberry Daiquiri Margarita Mixer,Mr & Mrs T,1 l,5.99,5.49
+T Sugar,1,0004116400022,Mrs. T's® Classic Cheddar Pierogies,Mrs. T's,12 ct / 16 oz,3.49,
+T Sugar,2,0004116400221,Mrs. T's® Classic Cheddar Pierogies,Mrs. T's,24 ct / 32 oz,6.79,
+T Sugar,3,0004116400066,Mrs. T's® Classic Onion Pierogies,Mrs. T's,16 oz,3.49,
+Tabasco,1,0083522901114,Absolut Tabasco Chili Pepper Flavored Vodka,Absolut Vodka,750 ml,17.99,
+Tabasco,2,0002620011730,"Slim Jim Giant Smoked Jerky Meat Sticks, Tabasco Flavor, 6g Protein Per Stick",Slim Jim,0.97 oz,1.79,
+Tabasco,3,0001121000770,Tabasco Brand Chipotle Sauce,Tabasco,5 floz,4.49,3.79
+Tabasco,4,0001121000930,TABASCO Green Pepper Sauce,Tabasco,5 fl oz,4.49,3.79
+Tabasco,5,0001121000842,"TABASCO® Sriracha Sauce, Hot Sauce",Tabasco,11 oz,4.49,3.79
+Tabasco Sauce,1,0001121000770,Tabasco Brand Chipotle Sauce,Tabasco,5 floz,4.49,3.79
+Tabasco Sauce,2,0001121000930,TABASCO Green Pepper Sauce,Tabasco,5 fl oz,4.49,3.79
+Tabasco Sauce,3,0001121000842,"TABASCO® Sriracha Sauce, Hot Sauce",Tabasco,11 oz,4.49,3.79
+Tabasco Sauce,4,0001121000015,TABASCO Original Red Pepper Sauce,Tabasco,5 fl oz,4.49,3.79
+Tabasco Sauce,5,0001121000605,"TABASCO® Scorpion Pepper Sauce, Hot Sauce",Tabasco,2 fl oz,2.79,1.99
+Tea,1,0009147504189,Milo's® Famous Sweet Iced Tea,Milo's,1 gal,4.29,
+Tea,2,0003291700165,Traditional Medicinals Organic Roasted Dandelion Root Tea,Traditional Medicinals,16ct,5.79,
+Tea,3,0007695045004,Yogi Breathe Deep Herbal Tea Bags,Yogi,16 ct,4.69,3.99
+Tea,4,0007695020972,Yogi Honey Chamomile Organic Herbal Tea Bags,Yogi,1.02 oz (29g),4.69,3.99
+Tea,5,0007695045017,Yogi Lemon Ginger Herbal Tea Bags,Yogi,1.27 oz (36g),4.69,3.99
+Tennessee Whiskey,1,0008218403872,Jack Daniel's Gentleman Jack Tennessee Whiskey,Jack Daniel's,750 ml,29.99,
+Tennessee Whiskey,2,0008218400873,Jack Daniel's Tennessee Blackberry Whiskey Specialty,Jack Daniel's,750 ml,24.99,
+Tennessee Whiskey,3,0008218400117,Jack Daniel's Tennessee Fire Whiskey Specialty,Jack Daniel's,750 ml,24.99,
+Tennessee Whiskey,4,0008218409046,Jack Daniel's Old No. 7 Tennessee Whiskey,Jack Daniel's,750 ml,24.99,
+Tennessee Whiskey,5,0008218409042,Jack Daniel's Old No. 7 Tennessee Whiskey,Jack Daniel's,1750 ml,49.99,
+Tequila,1,0008048017002,CAZADORES® Tequila Reposado,Cazadores,750 ml,19.99,
+Tequila,2,0085672400611,Casamigos Tequila Blanco,Casamigos,750 ml,36.99,
+Tequila,3,0072173300002,Patron Tequila Silver,Patron,750 ml,49.99,
+Tequila,4,0067454500041,Don Julio Tequila Reposado,Don Julio,750 ml,51.99,
+Tequila,5,0008048017202,CAZADORES® Tequila Blanco,Cazadores,750 ml,19.99,
+Thyme Leaf,1,0078142152480,La Brea Bakery Three Cheese Semolina Loaf,La Brea Bakery,16 oz,4.99,
+Thyme Leaf,2,0004588539402,Three Little Pigs™ Pate au Poivre Noir,Three Little Pigs,5.5 oz,10.99,
+Tomato Juice,1,0001111081132,Kroger® 100% Tomato Juice,Kroger,46 fl oz,2.79,
+Tomato Juice,2,0007294011346,Red Gold Tomato Juice,Red Gold,46 fl oz,3.79,
+Tomato Juice,3,0001111012677,Kroger® 100% Tomato Juice,Kroger,46 fl oz,3.29,
+Tomato Juice,4,0005100014757,Campbell's 100% Tomato Juice Bottle,Campbell's,64 fl oz,4.49,
+Tomato Juice,5,0005100000007,Campbell's 100% Tomato Juice Cans,Campbell's,6 ct / 5.5 fl oz,4.49,
+Tonic Water,1,0001111049340,Kroger® Tonic Water,Kroger,33.8 fl oz,1.0,
+Tonic Water,2,0001111014123,Kroger® Tonic Water with Quinine,Kroger,8 ct / 12 fl oz,4.49,3.5
+Tonic Water,3,0007800000224,Canada Dry Tonic Water Cans,Canada Dry,6 pk / 7.5 fl oz,6.29,
+Tonic Water,4,0007800003241,Schweppes Tonic Water Cans,Schweppes,6 pk / 7.5 fl oz,5.49,
+Tonic Water,5,0001111013973,Kroger® Zero Sugar Tonic Water Bottle,Kroger,33.8 oz,1.0,
+Triple Sec,1,0008800403373,Classica Triple Sec Liqueur,Classica,750 ml,10.88,6.99
+Triple Sec,2,0008068636340,DeKuyper® Triple Sec Liqueur,DeKuyper,750 ml,9.49,
+Triple Sec,3,0008068636320,DeKuyper® Triple Sec Liqueur,DeKuyper,1 l,9.99,
+Triple Sec,4,0008723656510,Cointreau Orange Liqueur Triple Sec,Cointreau,750 ml,36.99,
+Triple Sec,5,0008066065011,Montezuma Triple Sec Liqueur,Montezuma,1.75 l,,
+Twst Orange,1,0081000351253,Once Upon a Farm Orange Mango Twist Organic Smoothie with Protein and Probiotics Pouch,Once Upon A Farm,4 oz,3.49,
+Twst Orange,2,0081003051995,"Alani Energy Drink Variety Pack, Orange Kiss, Cherry Twist, Pink Slush 12 fl oz (Pack of 12)",Alani NU,12 ct / 12 fl oz,22.99,
+Vanilla Extract,1,0001732400391,Spice Islands® Pure Vanilla Extract,Spice Islands,2 fl oz,9.49,6.99
+Vanilla Extract,2,0005210007103,McCormick Pure Vanilla Extract,McCormick,2 fl oz,9.29,7.29
+Vanilla Extract,3,0001111007139,Private Selection Pure Vanilla Extract,Private Selection,4 oz,10.99,5.0
+Vanilla Extract,4,0002563871002,Nielsen-Massey Pure Vanilla Extract,Nielsen-Massey Vanillas Inc,2 fl oz,12.99,11.42
+Vanilla Extract,5,0081857000173,Watkins Baking Vanilla Extract,Watkins,1 ct / 11 fl oz,19.99,11.99
+Vanilla Ice Cream,1,0001111050729,Kroger® 1883 Vanilla Ice Cream Tub,Kroger,48 oz,3.19,
+Vanilla Ice Cream,2,0001111000453,Private Selection® Double Vanilla Ice Cream Tub,Private Selection,48 oz,5.99,5.0
+Vanilla Ice Cream,3,0007756722600,Breyers Classics Ice Cream Homemade Vanilla,Breyers,48 oz,5.49,
+Vanilla Ice Cream,4,0007283008109,Tillamook® Old-Fashioned Vanilla Ice Cream Tub,Tillamook,1.5 qt,7.99,6.99
+Vanilla Ice Cream,5,0001111050701,Kroger® Artisan Vanilla Bean Ice Cream Tub,Kroger,48 oz,3.19,
+Vanilla Sugar,1,0001111013034,Private Selection® Vanilla Zero Sugar Syrup,Private Selection,12.7 fl oz,4.49,3.99
+Vanilla Sugar,2,0008903644280,Torani Sugar Free Vanilla Syrup,Torani,12.7 fl oz,5.99,
+Vanilla Sugar,3,0001111062725,Bakery Fresh Vanilla Frosted Sugar Cookies - Harvest,Bakery Fresh,13.5 oz,5.0,2.5
+Vanilla Sugar,4,0084942900323,Zevia® Vanilla Cola Zero Sugar Soda Cans,Zevia,6 pk / 12 fl oz,6.79,5.99
+Vanilla Sugar,5,0005000049725,Coffee mate Zero Sugar French Vanilla Liquid Coffee Creamer,Coffee mate,64 fl oz,7.49,6.99
+Vanilla Syrup,1,0001111013032,Private Selection® Vanilla Syrup,Private Selection,12.7 fl oz,4.49,3.99
+Vanilla Syrup,2,0001111013034,Private Selection® Vanilla Zero Sugar Syrup,Private Selection,12.7 fl oz,4.49,3.99
+Vanilla Syrup,3,0008903644280,Torani Sugar Free Vanilla Syrup,Torani,12.7 fl oz,5.99,
+Vanilla Syrup,4,0008903642280,Vanilla Syrup 375 ml Pet,Torani,375 ml,5.99,
+Vanilla Syrup,5,0076172005110,Karo® Light Corn Syrup with Real Vanilla,Karo,16 fl oz,3.99,3.29
+Vanilla Vodka,1,0008200000401,Smirnoff Vanilla Vodka,Smirnoff,750 ml,11.99,
+Vanilla Vodka,2,0008200080431,Smirnoff Vanilla Vodka,Smirnoff,1.750 l,19.99,
+Vanilla Vodka,3,0009674920044,Burnett's Vanilla Vodka,Burnett's,750 ml,4.96,
+Vanilla Vodka,4,0009674920042,Burnett's Vanilla Vodka,Burnett's,1.75 l,,
+Vanilla Vodka,5,0083522900630,Absolut Vanilla Flavored Vodka,Absolut Vodka,750 ml,17.99,
+Vodka,1,0008800407094,Svedka Vodka,Svedka,1.75 l,17.99,
+Vodka,2,0008800407092,Svedka Vodka,Svedka,750 ml,8.99,
+Vodka,3,0008800407122,Svedka Vodka,Svedka,750 ml,8.99,
+Vodka,4,0008800403276,Four Freedoms Vodka,Four Freedoms,1.75 l,,
+Vodka,5,0008200072760,Smirnoff No. 21 80 Proof Vodka,Smirnoff,1.750 l,19.99,
+Walnut Liqueur,1,0001235401615,19 Crimes Cali by Snoop Dogg 2 of Amerikaz Most Wanted California Red Blend Wine,19 Crimes Wine,750 ml,13.99,8.99
+Water,1,0006827473529,Pure Life Purified Bottled Water,Pure Life,16.9 fl oz,5.79,
+Water,2,0006827419514,Pure Life Purified Bottled Water,Pure Life,8 fl oz,3.79,
+Water,3,0001111009855,Kroger® Purified Bottled Water,Kroger,40 bottles / 16.9 fl oz,5.99,
+Water,4,0001111049213,Kroger® Purified Bottled Water,Kroger,24 bottles / 16.9 fl oz,3.99,
+Water,5,0004900003165,Dasani® Purified Water Bottles,Dasani,24 bottles / 16.9 fl oz,6.49,
+Watermelon Juice,1,0002500010211,Simply® Watermelon Juice Drink Bottle,Simply,52 fl oz,3.29,
+Watermelon Juice,2,0081861702678,Suja Organic Watermelon Love™ Cold Pressed Juice,Suja,12 fl oz,3.99,
+Watermelon Juice,3,0001111014612,Kroger® Cranberry Watermelon Juice Cocktail Bottle,Kroger,64 fl oz,2.99,
+Watermelon Juice,4,0061300872020,AriZona Watermelon Fruit Juice Cocktail Can,AriZona,22 fl oz,0.99,
+Watermelon Juice,5,0003120003473,Ocean Spray® Cran-Watermelon™ Cranberry Watermelon Juice Drink,Ocean Spray,64 fluid ounces,3.79,
+Wdg Lime,1,0085007005444,Aux Delices des Bois Wagyu Natural Beef Tallow,Aux Delices des Bois,11 oz,13.99,12.38
+Wdg Lime,2,0081529602187,Krave Garlic Truffle Wagyu Beef Jerky,Krave,2.1 oz,7.49,
+Wdg Lime,3,0081529602186,Krave Japanese Style BBQ Seasoned Wagyu Beef Jerky,Krave,2.1 oz,7.49,
+Whiskey,1,0008068600995,Jim Beam Pineapple Bourbon Whiskey,Jim Beam,750 ml,16.99,
+Whiskey,2,0008043200211,Jameson Triple Blended Irish Whiskey,Jameson,750 ml,28.99,
+Whiskey,3,0085000538902,Ritual Zero Proof Whiskey Alternative,Ritual,750 ml,33.99,28.99
+Whiskey,4,0008218409042,Jack Daniel's Old No. 7 Tennessee Whiskey,Jack Daniel's,1750 ml,49.99,
+Whiskey,5,0008218409046,Jack Daniel's Old No. 7 Tennessee Whiskey,Jack Daniel's,750 ml,24.99,
+White Grapefruit Juice,1,0001111012675,Simple Truth® Organic 100% Juice White Grapefruit Juice Bottle,Simple Truth,32 fl oz,6.49,
+White Grapefruit Juice,2,0003120002096,Ocean Spray® Pure Unsweetened White Grapefruit Juice,Ocean Spray,32 fluid ounces,6.99,
+White Grapes,1,0001111061349,Simple Truth Organic® Fresh Seedless Green White Grapes in Clamshell,Simple Truth,2 lb,6.99,
+White Grapes,2,0000000094022,Fresh Organic Seedless Green White Grapes,,1 lb,,
+White Grapes,3,0000000004022,Fresh Seedless Green Grapes,Kroger,1 lb,2.19,
+White Grapes,4,0000000004023,Fresh Seedless Red Grapes,,1 lb,2.19,
+White Grapes,5,0001111061375,Kroger® Fresh Seedless Green Grapes,,3 lb,6.99,
+White Port,1,0070189012447,CELLCandy® Fast Charge Dual USB Port Wall Charger - White,CELLCandy,1 ct,13.99,
+White Port,2,0076479320830,Casal Garcia Vinho Verde Portuguese White Wine,Casal Garcia,750 ml,12.99,9.99
+White Port,3,0073994905096,Fio a Fio Vinho Verde Portuguese White Wine,Fio a Fio,750 ml,16.99,14.99
+White Port,4,0070189012182,CellCandy Charge and Sync Charger - White,CELLCandy,3 ft,14.99,
+White Port,5,0085005556565,Mistura Unica Vinho Verde Portugal Frizzante White Wine Blend,Boutique Bev,750 ml,11.88,9.99
+White Rum,1,0008200076682,Captain Morgan White Rum,Captain Morgan,750 ml,12.99,
+White Rum,2,0008200077289,Captain Morgan White Rum,Captain Morgan,1.750 l,25.99,
+White Rum,3,0008068696765,Cruzan® Aged Light White Rum,Cruzan,750 ml,10.99,
+White Rum,4,0008048001540,"BACARDÍ® Superior White Rum, Gluten Free",Bacardi,750 ml,14.99,
+White Rum,5,0008048001545,"BACARDÍ® Superior White Rum, Gluten Free",Bacardi,750 ml,14.99,
+White Wine,1,0008823200318,Vendange Pinot Grigio White Wine,Vendange,500 ml,4.49,4.0
+White Wine,2,0003017409112,Far Niente Chardonnay California White Wine,Far Niente,750 ml,69.99,59.99
+White Wine,3,0008500002292,Dark Horse Sauvignon Blanc California White Wine,Dark Horse,750 ml,10.99,7.99
+White Wine,4,0008858600076,Chateau Ste. Michelle Pinot Gris Washington White Wine,Chateau Ste Michelle,750 ml,14.99,10.99
+White Wine,5,0008858663098,Chateau Ste. Michelle Sauvignon Blanc Washington White Wine,Chateau Ste Michelle,750 ml,12.99,10.99
+Worcestershire Sauce,1,0001111066985,Kroger® Worcestershire Sauce,Kroger,10 oz,1.49,
+Worcestershire Sauce,2,0001111071928,Kroger® Worcestershire Sauce,Kroger,15 oz,1.99,
+Worcestershire Sauce,3,0005149726115,Bear & Burton's Worcestershire Sauce,Bear & Burton's,13 oz,8.29,
+Worcestershire Sauce,4,0005160000001,Lea & Perrins The Original Worcestershire Sauce,Lea & Perrins,10 fo,5.49,4.79
+Worcestershire Sauce,5,0005160000004,Lea & Perrins The Original Worcestershire Sauce,Lea & Perrins,15 fo,6.99,
+Zucca,1,0008947550119,Cantina Zaccagnini Pinot Grigio White Wine,Cantina Zaccagnini,750 ml,22.99,19.99
+Zucca,2,0008947550144,Cantina Zaccagnini Brut Blanc Sparkling Wine,Cantina Zaccagnini,750 ml,27.99,24.99

@@ -1,0 +1,18 @@
+name,category,flavor_profile,make_difficulty,glass,created_by_username,instructions,ingredients
+Virgin Mojito,Mocktail,Herbal,Easy,Highball Glass,,"Muddle mint with syrup and lime. Add ice, top with soda, and stir.",1 oz lime juice; 0.75 oz simple syrup; 8 mint leaves; 4 oz soda water
+Virgin Margarita,Mocktail,Sour,Easy,Margarita Glass,,"Shake orange juice, lime, and agave with ice. Strain over fresh ice.",3 oz orange juice; 1 oz lime juice; 0.5 oz agave syrup
+Shirley Temple,Mocktail,Sweet,Easy,Highball Glass,,"Pour ginger ale over ice, splash in grenadine, and add a cherry.",6 oz ginger ale; 0.5 oz grenadine; 1 maraschino cherry (garnish)
+Cranberry Cooler,Mocktail,Fruity,Easy,Highball Glass,alex,"Stir cranberry juice and lime over ice, then top with soda water.",3 oz cranberry juice; 0.5 oz lime juice; 3 oz soda water
+Virgin Colada,Mocktail,Creamy,Easy,Hurricane Glass,,Blend coconut cream and pineapple juice with ice until smooth.,2 oz coconut cream; 4 oz pineapple juice
+Lemon Sparkler,Mocktail,Sour,Easy,Highball Glass,alex,"Shake lemon juice and syrup with ice, then top with sparkling water.",1.5 oz lemon juice; 0.75 oz simple syrup; 4 oz sparkling water
+Peach Basil Fizz,Mocktail,Fruity,Easy,Highball Glass,alex,"Muddle basil. Add peach nectar and lemon, then top with soda water.",3 oz peach nectar; 0.5 oz lemon juice; 4 basil leaves; 2 oz soda water
+Bitter Lemon,Mocktail,Bitter,Easy,Highball Glass,alex,"Build tonic and lemon over ice, then add a small splash of grenadine.",4 oz tonic water; 0.75 oz lemon juice; 0.25 oz grenadine
+Arnold Palmer,Mocktail,Sour,Easy,Highball Glass,,Fill a glass with ice. Pour in iced tea and lemonade and stir.,4 oz iced tea; 4 oz lemonade; 1 lemon wedge (garnish)
+Roy Rogers,Mocktail,Sweet,Easy,Highball Glass,,"Pour cola over ice, add grenadine, and garnish with a cherry.",6 oz cola; 0.5 oz grenadine; 1 maraschino cherry (garnish)
+Virgin Mary,Mocktail,Spicy,Medium,Highball Glass,,"Stir tomato juice, lemon juice, Worcestershire, hot sauce, salt and pepper with ice. Strain into an ice-filled glass.",4 oz tomato juice; 0.5 oz lemon juice; 2 dashes worcestershire sauce; 2 dashes tabasco; 1 pinch salt; 1 pinch black pepper
+Cinderella,Mocktail,Fruity,Easy,Highball Glass,,"Shake orange, pineapple and lemon juice with grenadine and ice. Strain into a glass and top with soda water.",1 oz orange juice; 1 oz pineapple juice; 1 oz lemon juice; 0.25 oz grenadine; 2 oz soda water
+Virgin Moscow Mule,Mocktail,Spicy,Easy,Copper Mug,,"Add lime juice and syrup to an ice-filled mug, top with ginger beer, and stir.",0.5 oz lime juice; 0.5 oz simple syrup; 5 oz ginger beer; 1 lime wedge (garnish)
+Virgin Paloma,Mocktail,Sour,Easy,Highball Glass,,"Salt the rim of a glass. Shake grapefruit juice, lime and agave with ice, strain over ice and top with soda.",2 oz grapefruit juice; 0.5 oz lime juice; 0.5 oz agave syrup; 3 oz soda water; 1 pinch salt (garnish)
+Lime Rickey,Mocktail,Sour,Easy,Highball Glass,,"Build lime juice and syrup over ice, top with soda water, and stir.",1 oz lime juice; 0.75 oz simple syrup; 5 oz soda water
+Cucumber Cooler,Mocktail,Herbal,Medium,Highball Glass,,"Muddle cucumber and mint with lime and syrup. Add ice, top with soda water, and stir.",4 slices cucumber; 6 mint leaves; 0.75 oz lime juice; 0.75 oz simple syrup; 4 oz soda water
+Safe Sex on the Beach,Mocktail,Fruity,Easy,Highball Glass,,"Shake cranberry, orange and peach with ice, strain over ice, and float grenadine on top.",2 oz cranberry juice; 2 oz orange juice; 1 oz peach nectar; 0.25 oz grenadine

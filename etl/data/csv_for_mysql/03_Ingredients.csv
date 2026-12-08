@@ -45,7 +45,7 @@ ingredient_id,name,ingredient_type,is_alcoholic,base_unit
 44,Baked Apple Bitters,liqueur,1,ml
 45,Barbados Rum,spirit,1,ml
 46,Basil,herb,0,each
-47,Basil Eau de Vie,herb,0,ml
+47,Basil Eau de Vie,spirit,1,ml
 48,Basil Sprig,herb,0,each
 49,Batavia Arrack,other,0,ml
 50,Becherovka,other,0,ml
@@ -135,8 +135,8 @@ ingredient_id,name,ingredient_type,is_alcoholic,base_unit
 134,Crème de Mûre,liqueur,1,ml
 135,Creme de Violette,liqueur,1,ml
 136,Creme Yvette,other,0,ml
-137,Crispin Cider,other,0,ml
-138,Cuban Aguardiente,other,0,ml
+137,Crispin Cider,spirit,1,ml
+138,Cuban Aguardiente,spirit,1,ml
 139,Cucumber Juice,juice,0,ml
 140,Cucumber Slice,garnish,0,each
 141,Curry,other,0,ml
@@ -159,7 +159,7 @@ ingredient_id,name,ingredient_type,is_alcoholic,base_unit
 158,Dry Vermouth,wine,1,ml
 159,Dry White Wine,wine,1,ml
 160,Dubonnet,other,0,ml
-161,Eau de Vie of Douglas Fir,other,0,ml
+161,Eau de Vie of Douglas Fir,spirit,1,ml
 162,Egg,dairy,0,each
 163,Egg White,dairy,0,each
 164,Egg Yolk,dairy,0,each
@@ -212,7 +212,7 @@ ingredient_id,name,ingredient_type,is_alcoholic,base_unit
 211,Heavy Whipping Cream,dairy,0,ml
 212,Hellfire Habanero Shrub,other,0,ml
 213,Herbal Liqueur,liqueur,1,ml
-214,Herbsaint,other,0,ml
+214,Herbsaint,spirit,1,ml
 215,Hibiscus Syrup,syrup,0,ml
 216,High-Proof Liquor,other,0,ml
 217,Highland Scotch,spirit,1,ml
@@ -251,7 +251,7 @@ ingredient_id,name,ingredient_type,is_alcoholic,base_unit
 250,Lemon Squash,fruit,0,ml
 251,Lemon Wedge,garnish,0,each
 252,Lemonade,soda,0,ml
-253,Licor 43,other,0,ml
+253,Licor 43,spirit,1,ml
 254,Light Creme de Cacao,liqueur,1,ml
 255,Lillet,wine,1,ml
 256,Lillet Blanc,wine,1,ml
@@ -322,7 +322,7 @@ ingredient_id,name,ingredient_type,is_alcoholic,base_unit
 321,Peach Slice,garnish,0,each
 322,Peanut Milk,dairy,0,ml
 323,Pear,other,0,ml
-324,Pear Eau de Vie,other,0,ml
+324,Pear Eau de Vie,spirit,1,ml
 325,Pear Liqueur,liqueur,1,ml
 326,Pear Puree,juice,0,ml
 327,Pear Wedge,garnish,0,each
@@ -340,12 +340,12 @@ ingredient_id,name,ingredient_type,is_alcoholic,base_unit
 339,Pineapple Spear,garnish,0,each
 340,Pineapple Syrup,syrup,0,ml
 341,Pineapple Wedge,garnish,0,each
-342,Pineau Des Charentes,other,0,ml
+342,Pineau Des Charentes,spirit,1,ml
 343,Pink Grapefruit Juice,juice,0,ml
 344,Pink Grapefruit Soda,soda,0,ml
 345,Pisco,spirit,1,ml
 346,Plum,other,0,each
-347,Plum Eau-De-Vie,other,0,ml
+347,Plum Eau-De-Vie,spirit,1,ml
 348,Plum Wine,wine,1,ml
 349,Port,wine,1,ml
 350,Port Wine,wine,1,ml
@@ -375,64 +375,63 @@ ingredient_id,name,ingredient_type,is_alcoholic,base_unit
 374,Select Aperol Campari Cynar,liqueur,1,ml
 375,Sherry,wine,1,ml
 376,Shiso Leaf,herb,0,each
-377,Silver,other,0,ml
-378,Simple Syrup,syrup,0,ml
-379,Sloe Gin,spirit,1,ml
-380,Soda Water,soda,0,ml
-381,Soft Drink,other,0,ml
-382,Sorel Liqueur,liqueur,1,ml
-383,Sour Mix,other,0,ml
-384,Spanish Brandy,spirit,1,ml
-385,Sparkling Sake,wine,1,ml
-386,Spiced Rum,spirit,1,ml
-387,St Lucian Rum,spirit,1,ml
-388,Stout,beer,1,ml
-389,Strawberry,fruit,0,each
-390,Strawberry Preserves,fruit,0,ml
-391,Strawberry Puree,juice,0,ml
-392,Strega,other,0,ml
-393,Sugar,syrup,0,ml
-394,Sugar Cane Juice,juice,0,ml
-395,Sugar Cube,syrup,0,each
-396,Suze,other,0,ml
-397,Suze Agrumes,other,0,ml
-398,Swedish Punsch,liqueur,1,ml
-399,Sweet Sherry,wine,1,ml
-400,Sweet Vermouth,wine,1,ml
-401,Sweetened Lime Juice,juice,0,ml
-402,Tabasco,spice,0,ml
-403,Tabasco Sauce,spice,0,g
-404,Tea,coffee & tea,0,ml
-405,Tennessee Whiskey,spirit,1,ml
-406,Tequila,spirit,1,ml
-407,Thyme Leaf,herb,0,each
-408,Thyme Sprig,herb,0,each
-409,Tomato Juice,juice,0,ml
-410,Tonic Water,soda,0,ml
-411,Trinidad Rum,spirit,1,ml
-412,Triple Sec,liqueur,1,ml
-413,Turmeric Syrup,syrup,0,ml
-414,Umeshu,other,0,ml
-415,Vanilla Extract,spice,0,ml
-416,Vanilla Ice Cream,dairy,0,ml
-417,Vanilla Sugar,syrup,0,ml
-418,Vanilla Syrup,syrup,0,ml
-419,Vanilla Vodka,spirit,1,ml
-420,Venezuelan Rum,spirit,1,ml
-421,Vodka,spirit,1,ml
-422,Walnut Liqueur,liqueur,1,ml
-423,Water,soda,0,ml
-424,Watermelon Juice,juice,0,ml
-425,Whiskey,spirit,1,ml
-426,White Crème de Menthe,liqueur,1,ml
-427,White Grapefruit Juice,juice,0,ml
-428,White Port,wine,1,ml
-429,White Rum,spirit,1,ml
-430,White Wine,wine,1,ml
-431,Witbeer,other,0,ml
-432,Worcestershire Sauce,spice,0,ml
-433,Yellow Chartreuse,liqueur,1,ml
-434,Yuzu Sake,wine,1,ml
-435,Zirbenz Stone Pine Liqueur,liqueur,1,ml
-436,Zucca,other,0,ml
-437,Zwack Unicum Plum,other,0,ml
+377,Simple Syrup,syrup,0,ml
+378,Sloe Gin,spirit,1,ml
+379,Soda Water,soda,0,ml
+380,Soft Drink,other,0,ml
+381,Sorel Liqueur,liqueur,1,ml
+382,Sour Mix,other,0,ml
+383,Spanish Brandy,spirit,1,ml
+384,Sparkling Sake,wine,1,ml
+385,Spiced Rum,spirit,1,ml
+386,St Lucian Rum,spirit,1,ml
+387,Stout,beer,1,ml
+388,Strawberry,fruit,0,each
+389,Strawberry Preserves,fruit,0,ml
+390,Strawberry Puree,juice,0,ml
+391,Strega,other,0,ml
+392,Sugar,syrup,0,ml
+393,Sugar Cane Juice,juice,0,ml
+394,Sugar Cube,syrup,0,each
+395,Suze,spirit,1,ml
+396,Suze Agrumes,spirit,1,ml
+397,Swedish Punsch,liqueur,1,ml
+398,Sweet Sherry,wine,1,ml
+399,Sweet Vermouth,wine,1,ml
+400,Sweetened Lime Juice,juice,0,ml
+401,Tabasco,spice,0,ml
+402,Tabasco Sauce,spice,0,g
+403,Tea,coffee & tea,0,ml
+404,Tennessee Whiskey,spirit,1,ml
+405,Tequila,spirit,1,ml
+406,Thyme Leaf,herb,0,each
+407,Thyme Sprig,herb,0,each
+408,Tomato Juice,juice,0,ml
+409,Tonic Water,soda,0,ml
+410,Trinidad Rum,spirit,1,ml
+411,Triple Sec,liqueur,1,ml
+412,Turmeric Syrup,syrup,0,ml
+413,Umeshu,other,0,ml
+414,Vanilla Extract,spice,0,ml
+415,Vanilla Ice Cream,dairy,0,ml
+416,Vanilla Sugar,syrup,0,ml
+417,Vanilla Syrup,syrup,0,ml
+418,Vanilla Vodka,spirit,1,ml
+419,Venezuelan Rum,spirit,1,ml
+420,Vodka,spirit,1,ml
+421,Walnut Liqueur,liqueur,1,ml
+422,Water,soda,0,ml
+423,Watermelon Juice,juice,0,ml
+424,Whiskey,spirit,1,ml
+425,White Crème de Menthe,liqueur,1,ml
+426,White Grapefruit Juice,juice,0,ml
+427,White Port,wine,1,ml
+428,White Rum,spirit,1,ml
+429,White Wine,wine,1,ml
+430,Witbeer,other,0,ml
+431,Worcestershire Sauce,spice,0,ml
+432,Yellow Chartreuse,liqueur,1,ml
+433,Yuzu Sake,wine,1,ml
+434,Zirbenz Stone Pine Liqueur,liqueur,1,ml
+435,Zucca,other,0,ml
+436,Zwack Unicum Plum,other,0,ml

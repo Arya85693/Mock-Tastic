@@ -186,6 +186,8 @@ _ALCOHOL_WORDS = [
     r"baileys", r"advocaat", r"punsch", r"vermouth", r"sherry", r"port", r"madeira", r"marsala",
     r"wine", r"champagne", r"prosecco", r"cava", r"beer", r"lager", r"stout", r"porter", r"ale",
     r"hard cider", r"bitters", r"alcohol", r"spirit",
+    # Less common spirits, liqueurs and fortified wines found in the sources
+    r"eau[- ]de[- ]vie", r"herbsaint", r"pineau", r"suze", r"aguardiente", r"licor", r"crispin",
 ]
 _ALCOHOL_PATTERN = re.compile(r"\b(" + "|".join(_ALCOHOL_WORDS) + r")\b")
 _NOT_ALCOHOL_PATTERN = re.compile(

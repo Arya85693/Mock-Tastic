@@ -3,8 +3,8 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 1,130,30.0,30 ml Crème de Cacao (Brown),0
 1,127,30.0,30 ml Fresh Cream,0
 2,80,30.0,30 ml Bitter Campari,0
-2,400,30.0,30 ml Sweet Red Vermouth,0
-2,380,15.0,A splash of Soda Water,0
+2,399,30.0,30 ml Sweet Red Vermouth,0
+2,379,15.0,A splash of Soda Water,0
 2,297,0.5,half orange slice,1
 2,248,1.0,a lemon zest,1
 3,180,30.0,30 ml Gin,0
@@ -23,43 +23,43 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 5,296,1.0,orange zest,1
 6,351,100.0,100 ml Prosecco,0
 6,319,50.0,50 ml White Peach Puree,0
-7,429,30.0,30 ml White Rum,0
+7,428,30.0,30 ml White Rum,0
 7,118,30.0,30 ml Cognac,0
-7,412,30.0,30 ml Triple Sec,0
+7,411,30.0,30 ml Triple Sec,0
 7,244,20.0,20 ml Fresh Lemon Juice,0
-8,421,50.0,50 ml Vodka,0
+8,420,50.0,50 ml Vodka,0
 8,117,20.0,20 ml Coffee Liqueur,0
-9,421,45.0,45 ml Vodka,0
-9,409,90.0,90 ml Tomato Juice,0
+9,420,45.0,45 ml Vodka,0
+9,408,90.0,90 ml Tomato Juice,0
 9,244,15.0,15 ml Fresh Lemon Juice,0
-9,432,2.0,2 dashes Worcestershire Sauce,0
-9,402,1.0,"Tabasco, Celery Salt, Pepper (Up to taste)",1
+9,431,2.0,2 dashes Worcestershire Sauce,0
+9,401,1.0,"Tabasco, Celery Salt, Pepper (Up to taste)",1
 9,89,1.0,Celery,1
 9,251,1.0,lemon wedge (Optional),1
 10,72,45.0,45 ml Bourbon or Rye Whiskey,0
 10,80,30.0,30 ml Bitter Campari,0
-10,400,30.0,30 ml Sweet Red Vermouth,0
+10,399,30.0,30 ml Sweet Red Vermouth,0
 10,296,1.0,a orange zest,1
 10,248,1.0,optionally a lemon zest,1
 11,180,50.0,50 ml Gin,0
 11,244,25.0,25 ml Fresh Lemon Juice,0
-11,378,12.5,12.5 ml Sugar Syrup,0
+11,377,12.5,12.5 ml Sugar Syrup,0
 11,134,15.0,15 ml Crème de Mûre,0
 11,251,1.0,a lemon slice,1
 11,61,1.0,blackberries,1
 12,75,52.5,52.5 ml Brandy,0
 12,271,7.5,7.5 ml Maraschino Luxardo,0
-12,412,5.0,1 Bar Spoon Curacao,0
+12,411,5.0,1 Bar Spoon Curacao,0
 12,244,15.0,15 ml Fresh Lemon Juice,0
-12,378,5.0,1 Bar Spoon Simple Syrup,0
+12,377,5.0,1 Bar Spoon Simple Syrup,0
 12,24,2.0,2 Dashes Aromatic Bitters,0
 13,78,60.0,60 ml Cachaça,0
 13,257,1.0,1 Lime cut into small wedges,0
-13,393,20.0,4 Teaspoons White Cane Sugar,0
+13,392,20.0,4 Teaspoons White Cane Sugar,0
 14,138,60.0,60 ml Cuban Aguardiente,0
 14,260,15.0,15 ml Fresh Lime Juice,0
 14,218,15.0,15 ml Raw Honey,0
-14,423,50.0,50 ml Water,0
+14,422,50.0,50 ml Water,0
 14,262,1.0,a lime wedge,1
 15,180,40.0,40 ml Gin,0
 15,158,20.0,20 ml Dry Vermouth,0
@@ -75,7 +75,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 17,118,10.0,10 ml Cognac,0
 17,24,2.0,2 dashes Angostura bitters,0
 17,193,0.1,Few drops of Grand Marnier (optional),1
-17,395,1.0,1 sugar cube,0
+17,394,1.0,1 sugar cube,0
 17,296,1.0,orange zest,1
 17,270,1.0,maraschino cherry,1
 18,203,45.0,45 ml Green Chartreuse,0
@@ -90,28 +90,28 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 19,163,0.01,Few Drops of Egg White,0
 19,354,1.0,Fresh raspberries,1
 20,180,30.0,30 ml Gin,0
-20,412,30.0,30 ml Cointreau,0
+20,411,30.0,30 ml Cointreau,0
 20,256,30.0,30 ml Lillet Blanc,0
 20,244,30.0,30 ml Fresh Lemon Juice,0
 20,1,1.0,1 dash Absinthe,0
 20,296,1.0,an orange zest,1
 21,107,40.0,40 ml Vodka Citron,0
-21,412,15.0,15 ml Cointreau,0
+21,411,15.0,15 ml Cointreau,0
 21,260,15.0,15 ml Fresh Lime Juice,0
 21,125,30.0,30 ml Cranberry Juice,0
 21,248,1.0,lemon twist,1
-22,429,50.0,50 ml White Rum,0
+22,428,50.0,50 ml White Rum,0
 22,120,120.0,120 ml Cola,0
 22,260,10.0,10 ml Fresh Lime Juice,0
 22,262,1.0,lime wedge,1
-23,429,60.0,60 ml White Cuban Ron,0
+23,428,60.0,60 ml White Cuban Ron,0
 23,260,20.0,20 ml Fresh Lime Juice,0
-23,393,10.0,2 Bar Spoons Superfine Sugar,0
+23,392,10.0,2 Bar Spoons Superfine Sugar,0
 24,147,60.0,60 ml Goslings Rum,0
 24,183,100.0,100 ml Ginger Beer,0
 24,262,1.0,a lime wedge,1
 25,147,30.0,30 ml Gold Jamaican Rum,0
-25,429,15.0,15 ml Cuban Rum,0
+25,428,15.0,15 ml Cuban Rum,0
 25,312,15.0,15 ml Passion Fruit Syrup,0
 25,260,15.0,15 ml Fresh lime juice,0
 25,219,15.0,15 ml Honey Syrup,0
@@ -119,20 +119,20 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 26,180,60.0,60 ml Gin,0
 26,158,10.0,10 ml Dry Vermouth,0
 26,286,1.0,a green olives if requested,1
-27,421,50.0,50 ml Vodka,0
+27,420,50.0,50 ml Vodka,0
 27,117,30.0,30 ml Kahlúa,0
-27,378,10.0,10 ml Sugar Syrup,0
+27,377,10.0,10 ml Sugar Syrup,0
 27,170,\N,1 strong Espresso,0
 27,116,3.0,3 coffee beans,1
 28,172,50.0,50 ml Fernet Branca,0
 28,120,90.0,Fill up with Cola,0
 29,180,30.0,30 ml Gin,0
 29,244,15.0,15 ml Fresh Lemon Juice,0
-29,378,15.0,15 ml Sugar Syrup,0
+29,377,15.0,15 ml Sugar Syrup,0
 29,94,60.0,60 ml Champagne,0
 30,118,35.0,35 ml Cognac,0
 30,12,35.0,35 ml Amaretto,0
-31,421,45.0,45 ml Vodka,0
+31,420,45.0,45 ml Vodka,0
 31,355,15.0,15 ml Raspberry Liqueur,0
 31,335,15.0,15 ml Fresh Pineapple Juice,0
 32,80,45.0,45 ml Bitter Campari,0
@@ -140,15 +140,15 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 32,298,1.0,an orange wedge,1
 33,180,60.0,60ml Gin,0
 33,244,22.5,22.5 ml Freshly Squeezed Lemon Juice,0
-33,378,22.5,22.5 ml Sugar Syrup,0
+33,377,22.5,22.5 ml Sugar Syrup,0
 33,46,10.0,10 pcs Italian Basil leaves,0
 34,180,45.0,45 ml Gin,0
 34,244,30.0,30 ml Fresh Lemon Juice,0
-34,378,10.0,10 ml Simple Syrup,0
-34,380,15.0,Splash of Soda Water,0
+34,377,10.0,10 ml Simple Syrup,0
+34,379,15.0,Splash of Soda Water,0
 34,251,1.0,lemon slice,1
 34,248,1.0,optional lemon zest,1
-35,406,45.0,45 ml Tequila 100% agave,0
+35,405,45.0,45 ml Tequila 100% agave,0
 35,193,30.0,30 ml Grand Marnier,0
 35,260,15.0,15 ml Fresh Lime Juice,0
 35,262,1.0,a lime slice,1
@@ -157,10 +157,10 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 36,127,20.0,20 ml Fresh Cream,0
 36,280,1.0,optional mint leave,1
 37,180,45.0,45 ml London Dry Gin,0
-37,400,45.0,45 ml Sweet Red Vermouth,0
+37,399,45.0,45 ml Sweet Red Vermouth,0
 37,172,7.5,7.5 ml Fernet,0
 37,296,1.0,Orange zest,1
-38,429,60.0,60 ml Rum,0
+38,428,60.0,60 ml Rum,0
 38,197,40.0,40 ml Grapefruit Juice,0
 38,271,15.0,15 ml Maraschino Luxardo,0
 38,257,0.22,15 ml Fresh Lime,0
@@ -182,16 +182,16 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 41,171,15.0,15 ml Falernum,0
 41,271,5.0,1 Bar Spoon Maraschino Luxardo,0
 41,260,22.5,22.5 ml Fresh Lime Juice,0
-41,378,15.0,15 ml Simple Syrup,0
+41,377,15.0,15 ml Simple Syrup,0
 41,163,0.01,Few Drops of Egg White (Optional),1
 42,224,50.0,50 ml Irish Whiskey,0
 42,115,120.0,120 ml Hot coffee,0
 42,127,50.0,50 ml Fresh cream (Chilled),0
-42,393,5.0,1 teaspoon Sugar,0
+42,392,5.0,1 teaspoon Sugar,0
 43,180,45.0,45 ml Gin,0
 43,244,30.0,30 ml Fresh Lemon Juice,0
-43,378,15.0,15 ml Simple Syrup,0
-43,380,60.0,60 ml Soda Water,0
+43,377,15.0,15 ml Simple Syrup,0
+43,379,60.0,60 ml Soda Water,0
 43,251,1.0,lemon slice,1
 43,270,1.0,maraschino cherry,1
 44,63,45.0,45 ml Blackstrap rum,0
@@ -206,41 +206,41 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 46,203,22.5,22.5 ml Green Chartreuse,0
 46,271,22.5,22.5 ml Maraschino Luxardo,0
 46,260,22.5,22.5 ml Fresh Lime Juice,0
-47,421,30.0,30 ml Vodka,0
-47,412,20.0,20 ml Triple Sec,0
+47,420,30.0,30 ml Vodka,0
+47,411,20.0,20 ml Triple Sec,0
 47,244,15.0,15 ml Fresh Squeezed Lemon Juice,0
-48,421,15.0,15 ml Vodka,0
-48,406,15.0,15 ml Tequila,0
-48,429,15.0,15 ml White rum,0
+48,420,15.0,15 ml Vodka,0
+48,405,15.0,15 ml Tequila,0
+48,428,15.0,15 ml White rum,0
 48,180,15.0,15 ml Gin,0
-48,412,15.0,15 ml Cointreau,0
+48,411,15.0,15 ml Cointreau,0
 48,244,25.0,25 ml Lemon juice,0
-48,378,30.0,30 ml Simple syrup,0
+48,377,30.0,30 ml Simple syrup,0
 48,120,90.0,Top with Cola,0
 48,251,1.0,lemon slice (Optional),1
 49,147,30.0,30 ml Amber Jamaican Rum,0
 49,273,30.0,30 ml Martinique Molasses Rhum*,0
-49,412,15.0,15 ml Orange Curacao,0
+49,411,15.0,15 ml Orange Curacao,0
 49,300,15.0,15 ml Orgeat Syrup (Almond),0
 49,260,30.0,30 ml Fresh Squeezed Lime Juice,0
-49,378,7.5,7.5 ml Simple Syrup,0
+49,377,7.5,7.5 ml Simple Syrup,0
 49,339,1.0,pineapple spear,1
 49,280,1.0,mint leaves,1
 49,261,1.0,lime peel,1
 50,368,50.0,50 ml Rye Whiskey,0
-50,400,20.0,20 ml Sweet Red Vermouth,0
+50,399,20.0,20 ml Sweet Red Vermouth,0
 50,24,1.0,1 dash Angostura Bitters,0
 50,270,1.0,cocktail cherry,1
-51,406,50.0,50 ml Tequila 100% Agave,0
-51,412,20.0,20 ml Triple Sec,0
+51,405,50.0,50 ml Tequila 100% Agave,0
+51,411,20.0,20 ml Triple Sec,0
 51,260,15.0,15 ml Freshly Squeezed Lime Juice,0
 51,372,1.0,Half salt rim (Optional),1
 52,180,45.0,45 ml London Dry Gin,0
-52,400,45.0,45 ml Sweet Red Vermouth,0
+52,399,45.0,45 ml Sweet Red Vermouth,0
 52,271,5.0,1 Bar Spoon Maraschino Luxardo,0
 52,290,2.0,2 Dashes Orange Bitters,0
 52,248,1.0,Lemon zest,1
-53,429,45.0,45 ml White Rum,0
+53,428,45.0,45 ml White Rum,0
 53,335,45.0,45 ml Fresh Pineapple Juice,0
 53,271,7.5,7.5 ml Maraschino Luxardo,0
 53,205,5.0,5 ml Grenadine Syrup,0
@@ -249,39 +249,39 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 54,296,1.0,orange twist (optional),1
 55,72,60.0,60 ml Bourbon Whiskey,0
 55,280,5.0,4 fresh Mint sprigs + a mint sprig,0
-55,393,5.0,1 tsp Powdered Sugar,0
-55,423,10.0,2 tsp Water,0
-56,429,30.0,30 ml White rum,0
+55,392,5.0,1 tsp Powdered Sugar,0
+55,422,10.0,2 tsp Water,0
+56,428,30.0,30 ml White rum,0
 56,316,15.0,15 ml Peach Brandy,0
 56,260,15.0,15 ml Fresh lime juice,0
 56,219,30.0,30 ml Honey Mix,0
 56,280,10.0,10 pcs Mint Leaves,0
 56,333,3.5,3 to 4 pcs Pineapple Chunks,0
 56,338,1.0,a slice of pineapple,1
-57,429,45.0,45 ml White Cuban Ron,0
+57,428,45.0,45 ml White Cuban Ron,0
 57,260,20.0,20 ml Fresh Lime Juice,0
 57,280,6.0,6 pcs Mint Sprigs,0
-57,393,10.0,2 tsp White Cane Sugar,0
-57,380,90.0,Soda Water,0
+57,392,10.0,2 tsp White Cane Sugar,0
+57,379,90.0,Soda Water,0
 57,262,1.0,slice of lime,1
 58,180,45.0,45 ml Dry Gin,0
 58,294,45.0,45 ml Fresh Orange Juice,0
 58,1,15.0,1 Tablespoon Absinthe,0
 58,205,15.0,1 Tablespoon Grenadine Syrup,0
-59,421,45.0,45 ml Smirnoff Vodka,0
+59,420,45.0,45 ml Smirnoff Vodka,0
 59,183,120.0,120 ml Ginger Beer,0
 59,260,10.0,10 ml Fresh lime juice,0
 59,262,1.0,a lime slice,1
 60,278,22.5,22.5 ml Mezcal,0
-60,433,22.5,22.5 ml Yellow Chartreuse,0
+60,432,22.5,22.5 ml Yellow Chartreuse,0
 60,25,22.5,22.5 ml Aperol,0
 60,260,22.5,22.5 ml Fresh Lime Juice,0
 61,180,30.0,30 ml Gin,0
 61,80,30.0,30 ml Bitter Campari,0
-61,400,30.0,30 ml Sweet Red Vermouth,0
+61,399,30.0,30 ml Sweet Red Vermouth,0
 61,297,0.5,half orange slice,1
 62,368,60.0,60 ml Rye Whiskey or Bourbon,0
-62,378,22.5,22.5 ml Simple syrup,0
+62,377,22.5,22.5 ml Simple syrup,0
 62,244,30.0,30 ml Fresh lemon juice,0
 62,163,0.01,Few Drops of Egg White,0
 62,359,15.0,15 ml Red wine (Shiraz or Malbech),0
@@ -291,16 +291,16 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 63,280,0.75,6/8 pcs Mint Leaves,0
 63,6,45.0,45 ml Aged Rum,0
 63,260,22.5,22.5 ml Fresh Lime Juice,0
-63,378,30.0,30 ml Simple Syrup,0
+63,377,30.0,30 ml Simple Syrup,0
 63,24,2.0,2 Dashes Angostura Bitters,0
 63,94,60.0,60 ml Brut Champagne or Prosecco,0
 64,72,45.0,45 ml Bourbon or Rye Whiskey,0
-64,395,1.0,1 Sugar Cube,0
+64,394,1.0,1 Sugar Cube,0
 64,24,2.0,Few Dashes Angostura Bitters,0
-64,423,2.0,Few Dashes Plain Water,0
+64,422,2.0,Few Dashes Plain Water,0
 64,297,1.0,orange slice,1
 64,270,1.0,a cocktail cherry,1
-65,406,50.0,50 ml 100% Agave Tequila,0
+65,405,50.0,50 ml 100% Agave Tequila,0
 65,257,0.07,5 ml Fresh lime,0
 65,372,0.5,A pinch of Salt,0
 65,344,100.0,100 ml Pink Grapefruit Soda,0
@@ -318,58 +318,58 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 68,219,22.5,22.5 ml Honey syrup,0
 68,181,2.5,2-3 quarter size sliced fresh ginger,0
 68,81,1.0,candied ginger slices,1
-69,429,50.0,50 ml White Rum,0
+69,428,50.0,50 ml White Rum,0
 69,111,30.0,30 ml Coconut Cream,0
 69,335,50.0,50 ml Fresh Pineapple Juice,0
 69,338,1.0,a slice of pineapple,1
 69,270,1.0,a cocktail cherry,1
 70,345,60.0,60 ml Pisco,0
 70,335,22.5,22.5 ml Fresh Pineapple Juice,0
-70,378,15.0,15 ml Simple Syrup,0
+70,377,15.0,15 ml Simple Syrup,0
 70,244,15.0,15 ml Fresh Lemon Juice,0
 70,159,30.0,30 ml Dry White Wine,0
 70,109,3.0,3 pcs Cloves,0
 71,345,60.0,60 ml Pisco,0
 71,244,30.0,30 ml Fresh Lemon Juice,0
-71,378,20.0,20 ml Simple Syrup,0
+71,377,20.0,20 ml Simple Syrup,0
 71,163,1.0,1 Raw whole Egg White,0
 72,147,45.0,45 ml Jamaican Rum,0
 72,260,15.0,15 ml Lime Juice,0
-72,394,30.0,30 ml Sugar Cane Juice,0
+72,393,30.0,30 ml Sugar Cane Juice,0
 72,296,1.0,orange zest,1
-73,419,50.0,50 ml Vanilla Vodka,0
+73,418,50.0,50 ml Vanilla Vodka,0
 73,310,20.0,20 ml Passion Fruit Liqueur,0
 73,311,50.0,50 ml Passion Fruit Puree,0
-73,417,10.0,2 Bar Spoons Vanilla Sugar,0
+73,416,10.0,2 Bar Spoons Vanilla Sugar,0
 73,94,50.0,50 ml Champagne to serve on the side,0
 73,309,1.0,passion fruit cup,1
-73,393,1.0,sugar,1
+73,392,1.0,sugar,1
 74,75,15.0,15 ml Brandy,0
 74,350,45.0,45 ml Red Tawny Port Wine,0
 74,164,0.59,10 ml Egg Yolk,0
 75,78,60.0,60 ml Cachaca,0
-75,400,20.0,20 ml Sweet Vermouth Cinzano Rosso,0
+75,399,20.0,20 ml Sweet Vermouth Cinzano Rosso,0
 75,143,15.0,15 ml Cynar,0
 75,24,0.1,2 Drops Angostura (Optional),1
 75,296,1.0,a orange twist,1
 76,180,45.0,45 ml Gin,0
 76,260,15.0,15 ml Fresh Lime Juice,0
 76,244,15.0,15 ml Fresh Lemon Juice,0
-76,378,30.0,30 ml Sugar Syrup,0
+76,377,30.0,30 ml Sugar Syrup,0
 76,127,60.0,60 ml Cream,0
 76,163,1.0,30ml Egg white,0
 76,293,3.0,3 Dashes Orange Flower Water,0
-76,415,0.1,2 Drops Vanilla Extract,0
-76,380,90.0,Soda Water,0
+76,414,0.1,2 Drops Vanilla Extract,0
+76,379,90.0,Soda Water,0
 77,368,60.0,60 ml Rye Whiskey,0
-77,400,22.5,22.5 ml Sweet Vermouth,0
+77,399,22.5,22.5 ml Sweet Vermouth,0
 77,96,15.0,15 ml Cherry Brandy Luxardo,0
 77,1,7.5,7.5 ml Absinthe,0
 77,248,1.0,lemon zest,1
-78,421,25.0,25 ml Vodka,0
+78,420,25.0,25 ml Vodka,0
 78,244,25.0,25 ml Fresh Lemon Juice,0
 78,131,15.0,15 ml Creme de Cassis,0
-78,378,10.0,10 ml Sugar Syrup,0
+78,377,10.0,10 ml Sugar Syrup,0
 78,94,90.0,Top up with Sparkling Wine,0
 78,61,1.0,blackberries,1
 79,373,45.0,45 ml Scotch Whisky,0
@@ -377,30 +377,30 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 79,248,1.0,lemon zest,1
 80,118,50.0,50 ml Cognac,0
 80,1,10.0,10 ml Absinthe,0
-80,395,1.0,1 Sugar Cube,0
+80,394,1.0,1 Sugar Cube,0
 80,329,2.0,2 Dashes Peychaud’s Bitters,0
 80,248,1.0,lemon zest,1
-81,421,40.0,40 ml Vodka,0
+81,420,40.0,40 ml Vodka,0
 81,125,120.0,120 ml Cranberry Juice,0
 81,197,30.0,30 ml Grapefruit Juice,0
 81,296,1.0,an orange zest,1
 81,270,1.0,cherry,1
-82,421,40.0,40 ml Vodka,0
+82,420,40.0,40 ml Vodka,0
 82,320,20.0,20 ml Peach Schnapps,0
 82,294,40.0,40 ml Fresh Orange Juice,0
 82,125,40.0,40 ml Cranberry Juice,0
 82,297,0.5,half orange slice,1
 83,21,45.0,45 ml Amontillado sherry,0
 83,304,45.0,45 ml Palo Cortado,0
-83,393,5.0,1 tsp Superfine Sugar (or granulated),0
+83,392,5.0,1 tsp Superfine Sugar (or granulated),0
 83,297,0.5,1/2 Orange Wheel,0
 83,251,0.5,1/2 Lemon Wheel,0
 84,118,50.0,50 ml Cognac,0
-84,412,20.0,20 ml Triple Sec,0
+84,411,20.0,20 ml Triple Sec,0
 84,244,20.0,20 ml Fresh Lemon Juice,0
 85,180,30.0,30 ml Gin,0
 85,99,15.0,15 ml Cherry Sangue Morlacco,0
-85,412,7.5,7.5 ml Cointreau,0
+85,411,7.5,7.5 ml Cointreau,0
 85,52,7.5,7.5 ml DOM Bénédictine,0
 85,335,120.0,120 ml Fresh Pineapple Juice,0
 85,260,15.0,15 ml Fresh Lime Juice,0
@@ -410,20 +410,20 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 85,270,1.0,maraschino cherry,1
 86,180,60.0,60 ml London dry Gin,0
 86,244,30.0,30 ml Fresh Lemon Juice,0
-86,378,15.0,15 ml Simple syrup,0
+86,377,15.0,15 ml Simple syrup,0
 86,280,0.83,5/6 Mint leaves,0
 86,163,0.01,Few drops Egg white (Optional),1
-87,419,50.0,50 ml Vodka Vanilla,0
+87,418,50.0,50 ml Vodka Vanilla,0
 87,166,15.0,15 ml Elderflower Cordial,0
 87,260,15.0,15 ml Fresh Lime Juice,0
 87,219,10.0,10 ml Monin Honey Syrup,0
 87,357,3.0,2 thin Slices Red Chili Pepper + a red chili peppe,0
 88,351,90.0,90 ml Prosecco,0
 88,25,60.0,60 ml Aperol,0
-88,380,15.0,Splash of Soda water,0
+88,379,15.0,Splash of Soda water,0
 88,297,1.0,a slice of orange,1
 89,118,50.0,50 ml Cognac,0
-89,426,20.0,20 ml White Crème de Menthe,0
+89,425,20.0,20 ml White Crème de Menthe,0
 89,280,1.0,mint leave,1
 90,118,30.0,30 ml Cognac or Brandy,0
 90,180,30.0,30 ml Gin,0
@@ -431,7 +431,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 90,24,2.0,2 Dashes Angostura Bitters,0
 90,183,90.0,Top up Ginger beer,0
 90,280,1.0,mint spring,1
-91,406,45.0,45 ml Tequila,0
+91,405,45.0,45 ml Tequila,0
 91,294,90.0,90 ml Fresh Orange Juice,0
 91,205,15.0,15 ml Grenadine Syrup,0
 91,297,0.5,half orange slice,1
@@ -447,11 +447,11 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 92,270,3.0,three cherries,1
 92,333,1.0,a rectangular chunk of pineapple,1
 93,224,50.0,50 ml Irish Whiskey,0
-93,400,25.0,25 ml Sweet Red Vermouth,0
+93,399,25.0,25 ml Sweet Red Vermouth,0
 93,203,15.0,15 ml Green Chartreuse,0
 93,24,2.0,2 Dashes Angostura Bitters,0
 93,297,1.0,a slice of orange,1
-94,406,60.0,60 ml Tequila 100% agave,0
+94,405,60.0,60 ml Tequila 100% agave,0
 94,260,30.0,30 ml Fresh Lime Juice,0
 94,5,30.0,30 ml Agave Nectar,0
 94,262,1.0,a lime slice,1
@@ -474,25 +474,25 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 97,248,1.0,lemon zest,1
 97,194,1.0,white grapes,1
 98,180,45.0,45 ml Gin,0
-98,421,15.0,15 ml Vodka,0
+98,420,15.0,15 ml Vodka,0
 98,256,7.5,7.5 ml Lillet Blanc,0
 98,248,1.0,lemon zest,1
 99,368,30.0,30 ml Rye Whiskey,0
 99,118,30.0,30 ml Cognac,0
-99,400,30.0,30 ml Sweet Vermouth,0
+99,399,30.0,30 ml Sweet Vermouth,0
 99,52,5.0,1 Bar Spoon Bénédictine,0
 99,329,2.0,2 Dashes Peychaud’s Bitters,0
 99,296,1.0,orange zest,1
 99,270,1.0,maraschino cherry,1
 100,72,45.0,45 ml Bourbon Whiskey,0
 100,244,25.0,25 ml Fresh Lemon Juice,0
-100,378,20.0,20 ml Sugar Syrup,0
+100,377,20.0,20 ml Sugar Syrup,0
 100,163,0.01,Few Drops of Egg White (Optional),1
 100,297,0.5,half orange slice,1
 100,270,1.0,maraschino cherry,1
 100,296,1.0,optionally use orange zest,1
 101,180,40.0,40 ml Gin,0
-101,412,30.0,30 ml Triple Sec,0
+101,411,30.0,30 ml Triple Sec,0
 101,244,20.0,20 ml Fresh Lemon Juice,0
 102,147,45.0,45 ml Jamaican dark rum,0
 102,6,45.0,45 ml Gold Puerto Rican rum,0
@@ -505,9 +505,9 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 102,1,0.3,6 drops Pernod,0
 102,280,1.0,mint leaves,1
 103,260,30.0,1 oz lime juice,0
-103,378,22.5,0.75 oz simple syrup,0
+103,377,22.5,0.75 oz simple syrup,0
 103,280,8.0,8 mint leaves,0
-103,380,120.0,4 oz soda water,0
+103,379,120.0,4 oz soda water,0
 104,294,90.0,3 oz orange juice,0
 104,260,30.0,1 oz lime juice,0
 104,5,15.0,0.5 oz agave syrup,0
@@ -516,17 +516,17 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 105,270,1.0,1 maraschino cherry (garnish),1
 106,125,90.0,3 oz cranberry juice,0
 106,260,15.0,0.5 oz lime juice,0
-106,380,90.0,3 oz soda water,0
+106,379,90.0,3 oz soda water,0
 107,111,60.0,2 oz coconut cream,0
 107,335,120.0,4 oz pineapple juice,0
 108,244,45.0,1.5 oz lemon juice,0
-108,378,22.5,0.75 oz simple syrup,0
-108,380,120.0,4 oz sparkling water,0
+108,377,22.5,0.75 oz simple syrup,0
+108,379,120.0,4 oz sparkling water,0
 109,318,90.0,3 oz peach nectar,0
 109,244,15.0,0.5 oz lemon juice,0
 109,46,4.0,4 basil leaves,0
-109,380,60.0,2 oz soda water,0
-110,410,120.0,4 oz tonic water,0
+109,379,60.0,2 oz soda water,0
+110,409,120.0,4 oz tonic water,0
 110,244,22.5,0.75 oz lemon juice,0
 110,205,7.5,0.25 oz grenadine,0
 111,222,120.0,4 oz iced tea,0
@@ -535,34 +535,34 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 112,120,180.0,6 oz cola,0
 112,205,15.0,0.5 oz grenadine,0
 112,270,1.0,1 maraschino cherry (garnish),1
-113,409,120.0,4 oz tomato juice,0
+113,408,120.0,4 oz tomato juice,0
 113,244,15.0,0.5 oz lemon juice,0
-113,432,2.0,2 dashes worcestershire sauce,0
-113,402,2.0,2 dashes tabasco,0
+113,431,2.0,2 dashes worcestershire sauce,0
+113,401,2.0,2 dashes tabasco,0
 113,372,0.5,1 pinch salt,0
 113,60,0.5,1 pinch black pepper,0
 114,294,30.0,1 oz orange juice,0
 114,335,30.0,1 oz pineapple juice,0
 114,244,30.0,1 oz lemon juice,0
 114,205,7.5,0.25 oz grenadine,0
-114,380,60.0,2 oz soda water,0
+114,379,60.0,2 oz soda water,0
 115,260,15.0,0.5 oz lime juice,0
-115,378,15.0,0.5 oz simple syrup,0
+115,377,15.0,0.5 oz simple syrup,0
 115,183,150.0,5 oz ginger beer,0
 115,262,1.0,1 lime wedge (garnish),1
 116,197,60.0,2 oz grapefruit juice,0
 116,260,15.0,0.5 oz lime juice,0
 116,5,15.0,0.5 oz agave syrup,0
-116,380,90.0,3 oz soda water,0
+116,379,90.0,3 oz soda water,0
 116,372,0.5,1 pinch salt (garnish),1
 117,260,30.0,1 oz lime juice,0
-117,378,22.5,0.75 oz simple syrup,0
-117,380,150.0,5 oz soda water,0
+117,377,22.5,0.75 oz simple syrup,0
+117,379,150.0,5 oz soda water,0
 118,140,4.0,4 slices cucumber,0
 118,280,6.0,6 mint leaves,0
 118,260,22.5,0.75 oz lime juice,0
-118,378,22.5,0.75 oz simple syrup,0
-118,380,120.0,4 oz soda water,0
+118,377,22.5,0.75 oz simple syrup,0
+118,379,120.0,4 oz soda water,0
 119,125,60.0,2 oz cranberry juice,0
 119,294,60.0,2 oz orange juice,0
 119,318,30.0,1 oz peach nectar,0
@@ -580,7 +580,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 122,296,1.0,1 twst Orange peel (as garnish),1
 122,284,0.5,1 pn Nutmeg (as garnish),1
 123,80,45.0,1 1/2 oz Campari,0
-123,400,45.0,"3/4 oz Sweet vermouth, Carpano Antica Formula + 3/",0
+123,399,45.0,"3/4 oz Sweet vermouth, Carpano Antica Formula + 3/",0
 123,330,120.0,4 oz Pilsner,0
 123,298,1.0,"1 wdg Orange (orange wheel, as garnish)",1
 124,180,45.0,1 1/2 ounces gin,0
@@ -602,7 +602,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 127,80,10.0,1/3 oz Campari,0
 127,118,10.0,1/3 oz Cognac,0
 128,368,30.0,"1 oz Rye, Rittenhouse 100",0
-128,400,30.0,"1 oz Sweet vermouth, Carpano Punt e Mes",0
+128,399,30.0,"1 oz Sweet vermouth, Carpano Punt e Mes",0
 128,80,30.0,1 oz Campari,0
 128,296,1.0,1 twst Orange peel (as garnish),1
 129,72,30.0,"1 oz Bourbon, Elijah Craig (3-4 cl)",0
@@ -615,7 +615,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 130,372,0.5,1 pn Salt (small amount),0
 130,290,2.0,2 ds Orange bitters,0
 131,72,30.0,1 oz Bourbon,0
-131,400,30.0,1 oz Sweet vermouth,0
+131,399,30.0,1 oz Sweet vermouth,0
 131,80,15.0,1/2 oz Campari,0
 131,129,15.0,"1/2 oz Creme de Banane, Giffard",0
 131,296,1.0,1 twst Orange peel (as garnish),1
@@ -623,37 +623,37 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 132,72,30.0,1 oz Bourbon,0
 132,87,15.0,1/2 oz Cassis,0
 132,244,15.0,1/2 oz Lemon juice,0
-133,396,22.5,3/4 oz Suze,0
-133,406,22.5,3/4 oz Blanco tequila,0
-133,378,15.0,1/2 oz Simple syrup,0
+133,395,22.5,3/4 oz Suze,0
+133,405,22.5,3/4 oz Blanco tequila,0
+133,377,15.0,1/2 oz Simple syrup,0
 133,197,15.0,1/2 oz Grapefruit juice,0
 133,244,7.5,1/4 oz Lemon juice,0
 133,61,1.0,1 Blackberry (shaken),0
 134,180,45.0,"1 1/2 oz Gin, Aviation",0
 134,263,15.0,"1/2 oz Loganberry liqueur, Clear Creek",0
 134,244,15.0,1/2 oz Lemon juice,0
-134,378,15.0,1/2 oz Simple syrup,0
+134,377,15.0,1/2 oz Simple syrup,0
 134,223,60.0,2 oz India Pale Ale,0
 135,180,45.0,4.5cl Gin,0
 135,244,15.0,1.5cl lemon juice,0
 135,356,15.0,1.5cl raspberry syrup,0
 135,158,5.0,0.5cl Dry Vermouth,0
 135,163,1.0,1 egg white or 20 ml aquafaba or 4 drops cocktail ,0
-136,429,45.0,1 1/2 oz Light rum,0
+136,428,45.0,1 1/2 oz Light rum,0
 136,180,15.0,1/2 oz Gin (London Dry),0
 136,260,22.5,3/4 oz Lime juice,0
 136,24,2.0,"2 ds Bitters, Angostura",0
 136,120,90.0,"3 oz Cola, Coca Cola (to top)",0
 136,262,1.0,1 wdg Lime (as garnish),1
 137,49,30.0,"1 oz Batavia Arrack, Van Oosten",0
-137,411,30.0,"1 oz Trinidad rum, Scarlet Ibis",0
+137,410,30.0,"1 oz Trinidad rum, Scarlet Ibis",0
 137,259,30.0,1 oz Lime cordial (Toby Cecchini's; see link),0
 137,142,3.0,3 lf Curry (shaken),0
 137,262,1.0,1 wdg Lime (as garnish),1
-138,429,45.0,1 1/2 oz Light rum,0
+138,428,45.0,1 1/2 oz Light rum,0
 138,260,30.0,1 oz Lime juice,0
-138,378,15.0,1/2 oz Simple syrup (1:1),0
-138,390,15.0,1 T Strawberry preserves,0
+138,377,15.0,1/2 oz Simple syrup (1:1),0
+138,389,15.0,1 T Strawberry preserves,0
 138,293,0.05,1 dr Orange flower water,0
 139,149,22.5,"3/4 oz Demerara Rum, El Dorado 15",0
 139,363,22.5,"3/4 oz Rhum Agricole, Rhum JM (VSOP)",0
@@ -675,44 +675,44 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 142,150,7.5,1/4 oz Demerara syrup,0
 142,105,7.5,1/4 oz Cinnamon syrup,0
 142,24,1.0,"1 ds Bitters, Angostura",0
-143,429,60.0,2 oz Light rum,0
+143,428,60.0,2 oz Light rum,0
 143,260,22.5,3/4 oz Lime juice,0
 143,271,15.0,1/2 oz Maraschino Liqueur,0
 143,197,15.0,1/2 oz Grapefruit juice,0
 143,262,1.0,1 sli Lime (as garnish),1
-144,429,45.0,1 1/2 oz Light rum,0
-144,378,22.5,3/4 oz Simple syrup,0
+144,428,45.0,1 1/2 oz Light rum,0
+144,377,22.5,3/4 oz Simple syrup,0
 144,268,15.0,1/2 oz Manzanilla sherry,0
 144,260,15.0,1/2 oz Lime juice,0
-144,389,2.0,2 Strawberry,0
+144,388,2.0,2 Strawberry,0
 144,372,0.5,1 pn Salt,0
 144,60,0.5,1 pn Black pepper,0
 145,274,30.0,"1 oz Martinique Rum, Rhum JM Blanc",0
 145,75,22.5,3/4 oz Brandy (Bertoux),0
 145,244,22.5,3/4 oz Lemon juice,0
-145,396,15.0,1/2 oz Suze,0
+145,395,15.0,1/2 oz Suze,0
 145,219,15.0,1/2 oz Honey syrup (3:1),0
-145,378,7.5,1/4 oz Simple syrup,0
+145,377,7.5,1/4 oz Simple syrup,0
 145,262,1.0,1 wdg Lime (As garnish),1
 146,217,30.0,"1 oz Highland Scotch, Highland Park 12",0
-146,400,22.5,3/4 oz Sweet vermouth (Carpano Antica or Cocchi Ve,0
+146,399,22.5,3/4 oz Sweet vermouth (Carpano Antica or Cocchi Ve,0
 146,42,22.5,3/4 oz Aveze,0
 146,296,1.0,1 Orange peel,0
 147,285,60.0,2 oz Old Tom Gin (or Plymouth),0
 147,244,15.0,1/2 oz Lemon juice,0
 147,260,15.0,1/2 oz Lime juice,0
-147,378,30.0,1 oz Simple syrup,0
+147,377,30.0,1 oz Simple syrup,0
 147,293,0.15,3 dr Orange flower water,0
-147,415,0.1,2 dr Vanilla extract (very optional),1
+147,414,0.1,2 dr Vanilla extract (very optional),1
 147,127,30.0,1 oz Cream,0
 147,163,1.0,1 oz Egg white,0
-147,380,15.0,1 spl Soda water,0
+147,379,15.0,1 spl Soda water,0
 148,172,30.0,1 oz Fernet Branca,0
 148,213,30.0,"1 oz Herbal liqueur, Green Chartreuse",0
-148,378,15.0,1/2 oz Simple syrup,0
+148,377,15.0,1/2 oz Simple syrup,0
 148,163,1.0,1 Egg white,0
 148,110,3.0,3 ds Cocoa powder,0
-148,380,30.0,1 oz Soda water (approx),0
+148,379,30.0,1 oz Soda water (approx),0
 149,127,37.5,"1 1/4 oz Cream (mint infused, see note)",0
 149,118,30.0,1 oz Cognac,0
 149,22,30.0,1 oz Anejo rum,0
@@ -720,11 +720,11 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 149,24,2.0,2 ds Bitters (mint bitters),0
 149,100,2.0,2 ds Chocolate bitters (or mole bitters),0
 149,280,2.0,2 spg Mint (as garnish),1
-150,393,10.0,2 t Sugar (demerara),0
+150,392,10.0,2 t Sugar (demerara),0
 150,27,30.0,1 oz Apple brandy,0
 150,115,210.0,7 oz Coffee,0
 150,127,90.0,3 oz Cream,0
-150,395,1.0,1 cube Sugar cube,0
+150,394,1.0,1 cube Sugar cube,0
 150,103,0.5,1 pn Cinnamon,0
 150,296,1.0,1 twst Orange peel,0
 151,224,45.0,"1 1/2 oz Irish whiskey, Clontarf",0
@@ -735,7 +735,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 152,305,45.0,"1 1/2 oz Palo Cortado Sherry, Lustau",0
 152,80,22.5,3/4 oz Campari,0
 152,260,22.5,3/4 oz Lime juice,0
-152,378,15.0,1/2 oz Simple syrup,0
+152,377,15.0,1/2 oz Simple syrup,0
 152,335,75.0,2 1/2 oz Pineapple juice,0
 152,287,5.0,"1 bsp Oloroso sherry, Lustau (as float)",0
 152,280,1.0,1 spg Mint (as garnish),1
@@ -744,8 +744,8 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 154,235,40.0,"1 1/3 oz Kirschwasser, G. Miclo",0
 154,125,22.5,3/4 oz Cranberry juice,0
 154,260,20.0,2/3 oz Lime juice,0
-154,412,20.0,"2/3 oz Triple sec, Cointreau",0
-154,378,2.0,2 ds Simple syrup,0
+154,411,20.0,"2/3 oz Triple sec, Cointreau",0
+154,377,2.0,2 ds Simple syrup,0
 154,296,1.0,1 twst Orange peel (expressed and discarded),0
 155,49,30.0,1 oz Batavia Arrack,0
 155,260,30.0,1 oz Lime juice,0
@@ -766,53 +766,53 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 157,24,3.0,"2 ds Bitters, Bittercube Orange + 1 ds Bitters, An",0
 157,296,1.0,"1 twst Orange peel (coin, as garnish)",1
 157,284,0.5,1 pn Nutmeg (as garnish),1
-158,421,15.0,"1/2 oz Vodka, Aylesbury Duck",0
+158,420,15.0,"1/2 oz Vodka, Aylesbury Duck",0
 158,180,15.0,"1/2 oz Gin, Fords",0
-158,406,15.0,"1/2 oz Tequila, Cabeza",0
-158,429,15.0,"1/2 oz Light rum, Cana Brava",0
+158,405,15.0,"1/2 oz Tequila, Cabeza",0
+158,428,15.0,"1/2 oz Light rum, Cana Brava",0
 158,244,22.5,3/4 oz Lemon juice,0
-158,378,22.5,3/4 oz Simple syrup (1:1),0
+158,377,22.5,3/4 oz Simple syrup (1:1),0
 158,120,15.0,"1 spl Cola, Coca Cola",0
 158,251,1.0,1 wdg Lemon (as garnish),1
 159,368,50.0,50 ml Rye whiskey,0
-159,400,20.0,20 ml Sweet red vermouth,0
+159,399,20.0,20 ml Sweet red vermouth,0
 159,24,1.0,1 dash Angostura bitters,0
 160,368,60.0,"2 oz Rye, Rittenhouse 100",0
 160,347,37.5,"1 1/4 oz Plum eau-de-vie, Clear Creek (blue plum)",0
-160,400,22.5,"3/4 oz Sweet vermouth, Carpano Antica Formula",0
+160,399,22.5,"3/4 oz Sweet vermouth, Carpano Antica Formula",0
 160,271,3.75,"1/8 oz Maraschino Liqueur, Luxardo",0
 160,329,7.0,7 ds Peychaud's Bitters,0
 160,296,1.0,"1 twst Orange peel (flamed, as garnish)",1
 161,72,60.0,"2 oz Bourbon, Buffalo Trace",0
 161,87,7.5,1/4 oz Cassis,0
 161,283,7.5,1/4 oz Nocino,0
-161,400,7.5,"1/4 oz Sweet vermouth, Vya",0
+161,399,7.5,"1/4 oz Sweet vermouth, Vya",0
 161,24,1.0,"1 ds Bitters, Bittercube Bolivar",0
 161,290,1.0,"1 ds Orange bitters, Regans' orange bitters",0
 161,296,1.0,1 twst Orange peel (as garnish),1
 162,368,45.0,1 1/2 oz Rye,0
-162,400,52.5,1 3/4 oz Sweet vermouth,0
-162,412,15.0,"1/2 oz Orange liqueur, Grand Marnier",0
+162,399,52.5,1 3/4 oz Sweet vermouth,0
+162,411,15.0,"1/2 oz Orange liqueur, Grand Marnier",0
 162,24,3.0,"3 ds Bitters, Angostura",0
 162,248,1.0,1 twst Lemon peel (as garnish),1
 163,368,30.0,1 oz Rye,0
 163,41,30.0,1 oz Averna,0
-163,400,30.0,"1 oz Sweet vermouth, Carpano Antica Formula",0
+163,399,30.0,"1 oz Sweet vermouth, Carpano Antica Formula",0
 163,80,2.5,1/2 t Campari,0
 163,270,1.0,"1 Maraschino cherry, Luxardo",0
 164,224,45.0,"1 1/2 oz Irish whiskey, Jameson Black Barrel",0
-164,400,45.0,"1 1/2 oz Sweet vermouth, Dolin (wormwood-infused, ",0
-164,412,15.0,"1/2 oz Curacao, Pierre Ferrand Dry Curacao",0
+164,399,45.0,"1 1/2 oz Sweet vermouth, Dolin (wormwood-infused, ",0
+164,411,15.0,"1/2 oz Curacao, Pierre Ferrand Dry Curacao",0
 164,24,4.0,"4 ds Bitters, Dr Adam Elmegirab's Orinoco Bitters ",0
 164,296,1.0,1 twst Orange peel (expressed and discarded),0
 165,368,30.0,1 oz Rye,0
 165,158,30.0,1 oz Dry vermouth,0
-165,400,30.0,1 oz Sweet vermouth,0
+165,399,30.0,1 oz Sweet vermouth,0
 165,271,2.0,2 ds Maraschino Liqueur (or curacao),0
 165,24,3.0,"3 ds Bitters, Angostura (or Boker's)",0
 166,368,22.5,3/4 oz Rye,0
 166,158,22.5,"3/4 oz Dry vermouth, Dolin",0
-166,400,45.0,"1 1/2 oz Sweet vermouth, Carpano Antica Formula",0
+166,399,45.0,"1 1/2 oz Sweet vermouth, Carpano Antica Formula",0
 166,71,1.0,1 ds Bonal Gentiane Quina,0
 167,368,45.0,"1 1/2 oz Rye, Rittenhouse 100",0
 167,158,30.0,"1 oz Dry vermouth, Dolin",0
@@ -822,34 +822,34 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 168,278,60.0,2 oz Mezcal,0
 168,260,30.0,1 oz Lime juice,0
 168,5,15.0,1/2 oz Agave syrup,0
-168,412,15.0,"1/2 oz Triple sec, Cointreau",0
-169,406,45.0,"1 1/2 oz Tequila, Lunazul Reposado",0
+168,411,15.0,"1/2 oz Triple sec, Cointreau",0
+169,405,45.0,"1 1/2 oz Tequila, Lunazul Reposado",0
 169,197,30.0,1 oz Grapefruit juice,0
 169,260,15.0,1/2 oz Lime juice,0
 169,215,15.0,1/2 oz Hibiscus syrup (recipe below),0
 169,167,15.0,"1/2 oz Elderflower liqueur, St. Germain",0
-170,406,60.0,2 oz Tequila,0
+170,405,60.0,2 oz Tequila,0
 170,260,30.0,1 oz Lime juice,0
 170,5,22.5,3/4 oz Agave syrup (equal parts agave nectar and w,0
 170,24,1.0,"1 ds Bitters, Angostura",0
-171,406,45.0,1 1/2 oz Blanco tequila,0
-171,412,22.5,"3/4 oz Triple sec, Combier L'Original Liqueur D'Or",0
+171,405,45.0,1 1/2 oz Blanco tequila,0
+171,411,22.5,"3/4 oz Triple sec, Combier L'Original Liqueur D'Or",0
 171,80,22.5,3/4 oz Campari,0
 171,68,22.5,3/4 oz Blood Orange Juice,0
 171,260,22.5,3/4 oz Lime juice,0
-171,378,7.5,1/4 oz Simple syrup,0
+171,377,7.5,1/4 oz Simple syrup,0
 171,372,0.5,1 pn Salt (for rimming glass),0
 172,278,60.0,"2 oz Mezcal, Fidencio Clasico",0
-172,400,15.0,"1/2 oz Sweet vermouth, Carpano Antica Formula",0
+172,399,15.0,"1/2 oz Sweet vermouth, Carpano Antica Formula",0
 172,143,15.0,1/2 oz Cynar,0
 172,271,7.5,"1/4 oz Maraschino Liqueur, Luxardo",0
 172,296,1.0,"1 twst Orange peel (flamed, as garnish)",1
 173,278,60.0,"2 oz Mezcal, Alipus San Balthazar",0
 173,56,15.0,"1/2 oz Bianco Vermouth, Dolin",0
-173,400,15.0,"1/2 oz Sweet vermouth, Carpano Punt e Mes",0
+173,399,15.0,"1/2 oz Sweet vermouth, Carpano Punt e Mes",0
 173,271,3.75,1/8 oz Maraschino Liqueur,0
 173,248,1.0,1 twst Lemon peel (as garnish),1
-174,400,60.0,"2 oz Sweet vermouth, Cocchi Vermouth di Torino",0
+174,399,60.0,"2 oz Sweet vermouth, Cocchi Vermouth di Torino",0
 174,282,22.5,"3/4 oz Navy strength rum, Smith & Cross",0
 174,271,5.0,1 bsp Maraschino Liqueur,0
 174,290,1.0,1 ds Orange bitters,0
@@ -858,37 +858,37 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 175,158,30.0,1 oz Dry vermouth,0
 175,271,3.0,3 ds Maraschino Liqueur,0
 175,290,2.0,2 ds Orange bitters,0
-176,400,60.0,2 oz Sweet vermouth,0
+176,399,60.0,2 oz Sweet vermouth,0
 176,285,30.0,1 oz Old Tom Gin,0
 176,271,7.5,1/4 oz Maraschino Liqueur,0
 176,24,1.0,1 ds Bitters,0
 176,251,0.25,1/4 sli Lemon (as garnish),1
 177,360,45.0,1 1/2 oz Reposado Tequila,0
 177,278,15.0,1/2 oz Mezcal,0
-177,400,30.0,1 oz Sweet vermouth,0
+177,399,30.0,1 oz Sweet vermouth,0
 177,271,7.5,1/4 oz Maraschino Liqueur,0
 177,195,2.0,2 ds Grapefruit bitters,0
 177,296,1.0,1 twst Orange peel (expressed and discarded),0
 178,72,60.0,"2 oz Bourbon (Something good, pref. high proof)",0
-178,378,7.5,1/4 oz Simple syrup (mint infused (see note)),0
+178,377,7.5,1/4 oz Simple syrup (mint infused (see note)),0
 178,280,2.0,2 spg Mint (garnish),1
 178,173,0.5,1 pn Fine sugar (garnish),1
-179,429,30.0,"1 oz Light rum, Flor de Cana Dry 4",0
+179,428,30.0,"1 oz Light rum, Flor de Cana Dry 4",0
 179,317,15.0,"1/2 oz Peach liqueur, Rothman & Winter",0
 179,219,30.0,1 oz Honey syrup (Equal parts honey and hot water),0
 179,260,15.0,1/2 oz Lime juice,0
 179,332,60.0,"2 oz Pineapple (diced fresh fruit, will be pureed)",0
 179,280,12.0,"2 oz Mint (by volume, packed, will be pureed)",0
-180,429,45.0,45 ml white rum,0
+180,428,45.0,45 ml white rum,0
 180,260,20.0,20 ml fresh lime juice,0
 180,280,6.0,6 sprigs of mint,0
-180,393,10.0,2 teaspoons white cane sugar (or 2 cl of sugar syr,0
-180,380,90.0,Soda water,0
+180,392,10.0,2 teaspoons white cane sugar (or 2 cl of sugar syr,0
+180,379,90.0,Soda water,0
 181,373,30.0,"1 oz Scotch, Laphroaig 10",0
 181,13,15.0,"1/2 oz Amaro, Cappelletti Sfumato Rabarbaro",0
 181,41,15.0,1/2 oz Averna,0
-181,400,30.0,"1 oz Sweet vermouth, Cinzano",0
-181,418,5.0,1 bsp Vanilla syrup,0
+181,399,30.0,"1 oz Sweet vermouth, Cinzano",0
+181,417,5.0,1 bsp Vanilla syrup,0
 181,199,1.0,1 twst Grapefruit peel,0
 182,180,30.0,1 oz Gin,0
 182,80,30.0,1 oz Campari,0
@@ -898,7 +898,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 183,80,22.5,3/4 oz Campari,0
 183,296,1.0,1 twst Orange peel,0
 184,180,60.0,"2 oz Gin, Beefeater",0
-184,400,22.5,"3/4 oz Sweet vermouth, Carpano Antica Formula",0
+184,399,22.5,"3/4 oz Sweet vermouth, Carpano Antica Formula",0
 184,143,15.0,1/2 oz Cynar,0
 184,80,15.0,1/2 oz Campari,0
 184,172,7.5,1/4 oz Fernet Branca,0
@@ -907,20 +907,20 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 184,296,1.0,1 twst Orange peel,0
 185,147,30.0,"1 oz Jamaican rum, Smith & Cross",0
 185,80,30.0,1 oz Campari,0
-185,400,30.0,"1 oz Sweet vermouth, Carpano Antica Formula",0
+185,399,30.0,"1 oz Sweet vermouth, Carpano Antica Formula",0
 185,296,1.0,1 twst Orange peel (as garnish),1
 186,180,30.0,1 oz Gin,0
 186,80,30.0,1 oz Campari,0
-186,400,30.0,1 oz Sweet vermouth,0
-186,378,22.5,3/4 oz Simple syrup,0
+186,399,30.0,1 oz Sweet vermouth,0
+186,377,22.5,3/4 oz Simple syrup,0
 186,294,60.0,2 oz Orange juice,0
 187,180,26.25,"7/8 oz Gin, No. 3",0
-187,400,26.25,"7/8 oz Sweet vermouth, Carpano Antica Formula",0
+187,399,26.25,"7/8 oz Sweet vermouth, Carpano Antica Formula",0
 187,19,20.0,2/3 oz Amaro Nonino,0
 187,80,10.0,2 t Campari,0
 188,285,37.5,"1 1/4 oz Old Tom Gin, Ransom",0
 188,192,30.0,1 oz Gran Classico,0
-188,400,30.0,"1 oz Sweet vermouth, Carpano Punt e Mes",0
+188,399,30.0,"1 oz Sweet vermouth, Carpano Punt e Mes",0
 188,296,1.0,1 twst Orange peel,0
 189,178,45.0,"1 1/2 oz Genever, Bols",0
 189,80,30.0,1 oz Campari,0
@@ -944,16 +944,16 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 193,24,3.0,"2 ds Bitters, Angostura + 1 ds Bitters, Bittermens",0
 193,296,1.0,1 twst Orange peel (as garnish),1
 194,72,60.0,"2 oz Bourbon, Kentucky XO (or Johnny Drum or Rowan",0
-194,436,15.0,1/2 oz Zucca,0
-194,395,1.0,1 Sugar cube,0
+194,435,15.0,1/2 oz Zucca,0
+194,394,1.0,1 Sugar cube,0
 194,296,1.0,1 Orange peel,0
 195,72,60.0,2 oz Bourbon,0
 195,150,7.5,1/4 oz Demerara syrup,0
 195,290,3.0,3 ds Orange bitters,0
-195,422,2.0,"1 rinse Walnut Liqueur, Nux Alpina",0
+195,421,2.0,"1 rinse Walnut Liqueur, Nux Alpina",0
 195,296,1.0,1 twst Orange peel (as garnish),1
 196,268,60.0,2 oz Manzanilla sherry,0
-196,418,7.5,1/4 oz Vanilla syrup,0
+196,417,7.5,1/4 oz Vanilla syrup,0
 196,90,2.0,2 ds Celery bitters,0
 196,296,1.0,1 twst Orange peel,0
 197,368,60.0,"2 oz Rye, Rittenhouse",0
@@ -964,32 +964,32 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 198,368,15.0,"1/2 oz Rye, Rittenhouse 100",0
 198,80,5.0,1 t Campari,0
 198,105,5.0,1 t Cinnamon syrup,0
-198,418,5.0,1 t Vanilla syrup,0
+198,417,5.0,1 t Vanilla syrup,0
 198,24,1.0,"1 ds Bitters, Fee Brothers Whiskey Barrel Aged",0
 198,296,1.0,1 twst Orange peel (as garnish),1
-199,406,60.0,2 oz Tequila,0
+199,405,60.0,2 oz Tequila,0
 199,260,30.0,1 oz Lime juice,0
 199,167,22.5,"3/4 oz Elderflower liqueur, St. Germain",0
-199,412,22.5,"3/4 oz Triple sec, Cointreau",0
+199,411,22.5,"3/4 oz Triple sec, Cointreau",0
 199,197,15.0,1/2 oz Grapefruit juice,0
 199,24,3.0,"3 ds Bitters, Angostura",0
-199,380,60.0,2 oz Club soda,0
+199,379,60.0,2 oz Club soda,0
 199,199,1.0,1 twst Grapefruit peel (as garnish),1
-200,406,60.0,2 oz Blanco tequila,0
+200,405,60.0,2 oz Blanco tequila,0
 200,196,30.0,1 oz Grapefruit cordial (see note),0
 200,260,22.5,3/4 oz Lime juice,0
 200,80,7.5,1/4 oz Campari,0
-200,380,120.0,4 oz Seltzer water (to top),0
+200,379,120.0,4 oz Seltzer water (to top),0
 201,278,30.0,"1 oz Mezcal, Del Maguey Vida",0
 201,40,45.0,"1 1/2 oz Aromatized wine, Cocchi Americano",0
 201,197,30.0,1 oz Grapefruit juice,0
 201,260,15.0,1/2 oz Lime juice,0
 201,219,15.0,1/2 oz Honey syrup (1:1),0
 201,372,0.5,1 pn Salt,0
-201,380,45.0,1 1/2 oz Seltzer water,0
+201,379,45.0,1 1/2 oz Seltzer water,0
 201,200,1.0,1 sli Grapefruit (thin wheel),0
 202,368,30.0,1 oz Rye (Bonded),0
-202,429,30.0,1 oz Rum (Cask-strength Barbados),0
+202,428,30.0,1 oz Rum (Cask-strength Barbados),0
 202,40,15.0,"1/2 oz Aromatized wine, Cocchi Vermouth di Torino",0
 202,244,15.0,1/2 oz Lemon juice,0
 202,260,15.0,1/2 oz Lime juice,0
@@ -1005,16 +1005,16 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 203,244,22.5,3/4 oz Lemon juice,0
 203,60,1.0,2 pn Black pepper,0
 203,48,2.0,2 spg Basil,0
-204,396,45.0,1 1/2 oz Suze,0
+204,395,45.0,1 1/2 oz Suze,0
 204,132,15.0,1/2 oz Creme de Framboise,0
 204,343,90.0,3 oz PInk grapefruit juice,0
-204,410,105.0,3 1/2 oz Tonic water,0
-205,406,30.0,"1 oz Tequila, Milagro",0
-205,379,30.0,"1 oz Sloe gin, Plymouth",0
-205,398,30.0,1 oz Swedish Punsch,0
+204,409,105.0,3 1/2 oz Tonic water,0
+205,405,30.0,"1 oz Tequila, Milagro",0
+205,378,30.0,"1 oz Sloe gin, Plymouth",0
+205,397,30.0,1 oz Swedish Punsch,0
 205,244,5.0,1 bsp Lemon juice,0
 205,24,2.0,"2 ds Bitters, Fee Brothers Rhubarb",0
-206,406,60.0,2 oz Tequila,0
+206,405,60.0,2 oz Tequila,0
 206,260,22.5,3/4 oz Lime juice,0
 206,5,15.0,1/2 oz Agave syrup,0
 206,187,3.0,3 sli Ginger (fresh),0
@@ -1022,10 +1022,10 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 207,180,75.0,"2 1/2 oz Gin, Martin Miller's Westbourne Strength",0
 207,1,7.5,"1/4 oz Absinthe, Pernod",0
 207,225,7.5,"1/4 oz Islay Scotch, Laphroaig",0
-207,378,7.5,1/4 oz Simple syrup (2:1),0
+207,377,7.5,1/4 oz Simple syrup (2:1),0
 207,24,7.5,"1/4 oz Bitters, Dutch's Colonial",0
 208,231,60.0,"2 oz Japanese Whisky, Yamazaki 12",0
-208,395,1.0,1 Sugar cube,0
+208,394,1.0,1 Sugar cube,0
 208,24,1.0,"1 ds Bitters, Angostura",0
 208,117,2.0,"1 rinse Coffee liqueur, Galliano Ristretto",0
 208,265,1.0,1 lf Makrut lime leaf,0
@@ -1051,30 +1051,30 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 210,10,5.0,"1 bsp Allspice Dram, St. Elizabeth",0
 211,118,37.5,"1 1/4 oz Cognac, Courvoisier (VS)",0
 211,79,15.0,1/2 oz Calvados,0
-211,412,15.0,"1/2 oz Triple sec, Cointreau",0
+211,411,15.0,"1/2 oz Triple sec, Cointreau",0
 211,244,15.0,1/2 oz Lemon juice,0
-211,378,15.0,1/2 oz Simple syrup,0
+211,377,15.0,1/2 oz Simple syrup,0
 211,335,7.5,1/4 oz Pineapple juice,0
 211,213,7.5,"1/4 oz Herbal liqueur, Green Chartreuse",0
 211,248,1.0,1 twst Lemon peel (expressed),0
-212,429,22.5,3/4 oz Light rum,0
+212,428,22.5,3/4 oz Light rum,0
 212,118,22.5,3/4 oz Cognac,0
-212,412,22.5,"3/4 oz Triple sec, Cointreau",0
+212,411,22.5,"3/4 oz Triple sec, Cointreau",0
 212,260,30.0,1 oz Lime juice,0
-213,406,60.0,"2 oz Tequila, Don Julio Anejo",0
-213,412,30.0,"1 oz Orange liqueur, Grand Marnier",0
+213,405,60.0,"2 oz Tequila, Don Julio Anejo",0
+213,411,30.0,"1 oz Orange liqueur, Grand Marnier",0
 213,260,30.0,1 oz Lime juice,0
 213,219,30.0,1 oz Honey syrup (1 part honey with 1 part warm wa,0
 213,280,2.0,2 lf Mint,0
 214,119,45.0,1 1/2 oz Cognac VSOP (Hine),0
 214,375,15.0,"1/2 oz Sherry, Lustau East India Solera",0
-214,412,7.5,"1/4 oz Orange liqueur, Grand Marnier",0
+214,411,7.5,"1/4 oz Orange liqueur, Grand Marnier",0
 214,12,7.5,"1/4 oz Amaretto, Lazzaroni",0
 214,244,15.0,1/2 oz Lemon juice,0
-214,378,7.5,1/4 oz Simple syrup,0
+214,377,7.5,1/4 oz Simple syrup,0
 215,180,45.0,1 1/2 oz Gin,0
 215,98,15.0,"1/2 oz Cherry Liqueur, Cherry Heering",0
-215,412,7.5,"1/4 oz Triple sec, Cointreau",0
+215,411,7.5,"1/4 oz Triple sec, Cointreau",0
 215,52,7.5,1/4 oz Benedictine,0
 215,335,120.0,4 oz Pineapple juice,0
 215,260,15.0,1/2 oz Lime juice,0
@@ -1089,10 +1089,10 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 216,24,1.0,"1 ds Bitters, Angostura",0
 217,351,90.0,9 cl Prosecco,0
 217,374,60.0,6 cl Select/Aperol/Campari/Cynar,0
-217,380,15.0,Splash of soda water,0
+217,379,15.0,Splash of soda water,0
 218,158,30.0,1 oz Dry vermouth,0
 218,84,30.0,1 oz Cappelletti Aperitivo,0
-218,424,30.0,1 oz Watermelon juice,0
+218,423,30.0,1 oz Watermelon juice,0
 218,372,0.5,1 pn Salt (generous pinch),0
 218,351,60.0,2 oz Prosecco (to top),0
 218,251,1.0,1 sli Lemon (as garnish),1
@@ -1106,10 +1106,10 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 220,56,60.0,"2 oz Bianco Vermouth, Torelli",0
 220,58,30.0,1 oz Bison grass vodka,0
 220,177,7.5,1/4 oz Galliano,0
-220,380,60.0,2 oz Soda water,0
+220,379,60.0,2 oz Soda water,0
 221,72,30.0,"1 oz Bourbon, Elijah Craig",0
 221,172,30.0,1 oz Fernet Branca,0
-221,378,22.5,3/4 oz Simple syrup,0
+221,377,22.5,3/4 oz Simple syrup,0
 221,244,22.5,3/4 oz Lemon juice,0
 221,280,1.0,1 spg Mint (as garnish),1
 222,80,30.0,1 oz Campari,0
@@ -1120,13 +1120,13 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 223,130,15.0,1/2 oz Creme de Cacao,0
 223,220,150.0,5 oz Hot chocolate (approximate; to fill),0
 223,280,1.0,1 spg Mint (as garnish),1
-224,406,45.0,1 1/2 oz Blanco tequila,0
+224,405,45.0,1 1/2 oz Blanco tequila,0
 224,244,45.0,1 1/2 oz Lemon juice,0
-224,378,30.0,1 oz Simple syrup,0
-224,380,60.0,2 oz Club soda,0
+224,377,30.0,1 oz Simple syrup,0
+224,379,60.0,2 oz Club soda,0
 224,87,15.0,1/2 oz Cassis,0
 224,205,7.5,1/4 oz Grenadine,0
-225,406,60.0,"2 oz Blanco tequila, Pueblo Viejo",0
+225,405,60.0,"2 oz Blanco tequila, Pueblo Viejo",0
 225,244,22.5,3/4 oz Lemon juice,0
 225,291,15.0,1/2 oz Orange cordial,0
 225,205,15.0,1/2 oz Grenadine (as float/sink),0
@@ -1136,20 +1136,20 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 226,365,15.0,1/2 oz Rich demerara syrup 2:1,0
 226,329,2.0,2 ds Peychaud's Bitters,0
 226,24,2.0,"2 ds Bitters, Fee Brothers",0
-226,388,60.0,"2 oz Stout, Guinness stout (as float)",0
+226,387,60.0,"2 oz Stout, Guinness stout (as float)",0
 227,285,30.0,1 oz Old Tom Gin,0
 227,158,30.0,1 oz Dry vermouth,0
 227,271,1.0,1 ds Maraschino Liqueur (or 2),0
 227,1,1.0,1 ds Absinthe,0
 227,290,2.0,2 ds Orange bitters (or 3),0
 228,180,45.0,45 ml gin,0
-228,421,15.0,15 ml vodka,0
+228,420,15.0,15 ml vodka,0
 228,256,7.5,7.5 ml Lillet Blanc,0
 229,34,45.0,1 1/2 oz Applejack,0
 229,337,22.5,"3/4 oz Pineapple rum, Plantation Stiggin's' Fancy",0
 229,147,22.5,3/4 oz Jamaican rum,0
 229,311,15.0,1/2 oz Passion fruit puree,0
-229,412,15.0,1/2 oz Orange liqueur,0
+229,411,15.0,1/2 oz Orange liqueur,0
 229,171,15.0,1/2 oz Falernum,0
 229,205,15.0,1/2 oz Grenadine,0
 229,260,15.0,1/2 oz Lime juice,0
@@ -1161,12 +1161,12 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 230,158,10.0,10 ml dry vermouth,0
 231,180,60.0,60 ml gin,0
 231,158,10.0,10 ml dry vermouth,0
-232,421,45.0,4.5 cl (3 parts) Vodka,0
+232,420,45.0,4.5 cl (3 parts) Vodka,0
 232,31,15.0,1.5 cl (1 part) Apple schnapps / Calvados,0
-232,412,15.0,1.5 cl (1 part) Cointreau,0
-233,421,60.0,6 cl (6 parts) vodka,0
+232,411,15.0,1.5 cl (1 part) Cointreau,0
+233,420,60.0,6 cl (6 parts) vodka,0
 233,158,10.0,1 cl (1 parts) dry vermouth,0
-234,421,60.0,"2 oz Vodka, 42Below",0
+234,420,60.0,"2 oz Vodka, 42Below",0
 234,225,15.0,"1/2 oz Islay Scotch, Laphroaig 10",0
 234,213,0.15,"3 dr Herbal liqueur, Pernod (2-3)",0
 234,248,1.0,1 twst Lemon peel,0
@@ -1181,23 +1181,23 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 236,280,1.0,1 spg Mint (as garnish),1
 237,147,45.0,4.5cl Jamaican rum,0
 237,260,15.0,1.5 cl fresh lime juice,0
-237,394,30.0,3 cl sugar cane juice,0
-238,386,1014.0,"33 4/5 oz Spiced Rum, Sailor Jerry",0
+237,393,30.0,3 cl sugar cane juice,0
+238,385,1014.0,"33 4/5 oz Spiced Rum, Sailor Jerry",0
 238,335,339.0,11 3/10 oz Pineapple juice,0
 238,244,339.0,11 3/10 oz Lemon juice,0
 238,186,339.0,"11 3/10 oz Ginger liqueur, Domaine de Canton",0
 238,150,167.5,5 7/12 oz Demerara syrup,0
 238,24,15.0,1/2 oz Bitters (Smeby's Buddah's Hand Lemon and Ka,0
 238,243,15.0,"1/2 oz Lemon bitters, Bitter Truth",0
-239,412,30.0,"1 oz Orange liqueur, Grand Marnier (or other brand",0
+239,411,30.0,"1 oz Orange liqueur, Grand Marnier (or other brand",0
 239,237,30.0,"1 oz Kummel, Gilka",0
-239,404,120.0,4 oz Tea,0
+239,403,120.0,4 oz Tea,0
 240,172,375.0,12 1/2 oz Fernet Branca,0
 240,92,375.0,12 1/2 oz Chambord,0
 240,244,375.0,12 1/2 oz Lemon juice,0
 240,88,750.0,"25 oz Cava, Segura Viudas (750-1500ml, to taste)",1
 241,368,60.0,"2 oz Rye, Bulleit",0
-241,378,10.0,1/3 oz Simple syrup,0
+241,377,10.0,1/3 oz Simple syrup,0
 241,244,10.0,1/3 oz Lemon juice,0
 241,260,10.0,1/3 oz Lime juice,0
 241,105,22.5,3/4 oz Cinnamon syrup,0
@@ -1206,7 +1206,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 242,115,90.0,3 oz Coffee (cold),0
 242,345,45.0,1 1/2 oz Pisco,0
 242,271,7.5,"1/4 oz Maraschino Liqueur, Marasca",0
-242,378,7.5,1/4 oz Simple syrup,0
+242,377,7.5,1/4 oz Simple syrup,0
 242,195,2.0,2 ds Grapefruit bitters,0
 242,199,1.0,1 twst Grapefruit peel (as garnish),1
 243,75,45.0,1 1/2 oz Brandy,0
@@ -1217,7 +1217,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 243,284,0.5,1 pn Nutmeg (as garnish),1
 244,353,270.0,9 oz Ramazzotti,0
 244,72,90.0,3 oz Bourbon (bonded),0
-244,378,90.0,3 oz Simple syrup,0
+244,377,90.0,3 oz Simple syrup,0
 244,244,90.0,3 oz Lemon juice,0
 244,24,6.0,"6 ds Bitters, Angostura",0
 244,289,1.0,1 Orange (to make cordial; see instructions),0
@@ -1229,33 +1229,33 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 245,24,2.0,"2 ds Bitters, Angostura",0
 245,251,1.0,"1 wdg Lemon (lemon wheel, as garnish)",1
 246,241,10.0,"10 Lemon (Peel 6 for oleo-saccharum, reserve for j",0
-246,393,30.0,2 T Sugar (for oleo-saccharum),0
+246,392,30.0,2 T Sugar (for oleo-saccharum),0
 246,279,60.0,2 q Milk (Whole),0
-246,378,420.0,"1 3/4 c Simple syrup (turbinado, see note)",0
+246,377,420.0,"1 3/4 c Simple syrup (turbinado, see note)",0
 246,118,480.0,"2 c Cognac, Pierre Ferrand 1840",0
 246,149,30.0,"1 q Demerara Rum, El Dorado 5",0
 246,284,1.0,"1 Nutmeg (grated, as garnish)",1
 247,144,50.0,5 cl (two parts) Cyprus brandy,0
 247,250,25.0,2.5 cl (one part) lemon squash,0
 247,24,0.15,2-4 drops of bitters,0
-247,380,90.0,Top with carbonated water,0
+247,379,90.0,Top with carbonated water,0
 248,72,22.5,3/4 oz Bourbon,0
 248,34,22.5,"3/4 oz Applejack, Lairds",0
 248,244,22.5,3/4 oz Lemon juice,0
 248,80,15.0,1/2 oz Campari,0
-248,412,15.0,"1/2 oz Triple sec, Cointreau",0
+248,411,15.0,"1/2 oz Triple sec, Cointreau",0
 249,224,45.0,"1 1/2 oz Irish whiskey, Kilbeggan",0
 249,158,22.5,3/4 oz Dry vermouth,0
 249,244,15.0,1/2 oz Lemon juice,0
 249,197,15.0,1/2 oz Grapefruit juice,0
-249,378,22.5,3/4 oz Simple syrup (1:1),0
+249,377,22.5,3/4 oz Simple syrup (1:1),0
 249,290,1.0,1 ds Orange bitters,0
-249,380,45.0,1 1/2 oz Soda water,0
+249,379,45.0,1 1/2 oz Soda water,0
 249,248,1.0,1 twst Lemon peel (as garnish; 2-3),1
 250,72,60.0,"2 oz Bourbon, Buffalo Trace",0
-250,427,30.0,1 oz White grapefruit juice,0
+250,426,30.0,1 oz White grapefruit juice,0
 250,171,15.0,"1/2 oz Falernum, Velvet Falernum",0
-250,378,7.5,1/4 oz Simple syrup,0
+250,377,7.5,1/4 oz Simple syrup,0
 250,260,15.0,1/2 oz Lime juice,0
 250,262,1.0,"1 sli Lime (wheel, as garnish)",1
 251,178,45.0,1 1/2 oz Genever,0
@@ -1265,20 +1265,20 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 251,9,22.5,"3/4 oz Ale, Brooklyn Hemispherical Bitters Local 2",0
 252,278,60.0,2 oz Mezcal,0
 252,244,22.5,3/4 oz Lemon juice,0
-252,378,22.5,3/4 oz Simple syrup (lapsang souchong tea infused),0
+252,377,22.5,3/4 oz Simple syrup (lapsang souchong tea infused),0
 252,163,1.0,1 Egg white,0
 253,368,60.0,"2 oz Rye, High West Double Rye",0
 253,244,22.5,3/4 oz Lemon juice,0
-253,378,22.5,3/4 oz Simple syrup,0
+253,377,22.5,3/4 oz Simple syrup,0
 253,157,15.0,1/2 oz Dry sherry,0
 253,163,1.0,1 Egg white,0
 253,24,0.15,"3 dr Bitters, Dutch's Colonial (as garnish)",1
 254,27,45.0,1 1/2 oz Apple brandy,0
 254,317,45.0,1 1/2 oz Peach liqueur,0
 254,260,15.0,1/2 oz Lime juice,0
-254,393,5.0,1 t Sugar (rounded),0
+254,392,5.0,1 t Sugar (rounded),0
 254,163,1.0,1 Egg white,0
-254,380,15.0,1/2 oz Soda water,0
+254,379,15.0,1/2 oz Soda water,0
 255,33,45.0,1 shot Apple Vodka,0
 255,29,120.0,1/2 cup Apple Juice,0
 255,252,120.0,1/2 cup Lemonade,0
@@ -1287,13 +1287,13 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 257,180,60.0,"2 oz Gin, Plymouth",0
 257,167,22.5,"3/4 oz Elderflower liqueur, St. Germain",0
 257,244,22.5,3/4 oz Lemon juice,0
-257,378,22.5,3/4 oz Simple syrup,0
+257,377,22.5,3/4 oz Simple syrup,0
 257,163,1.0,1 oz Egg white,0
-257,380,60.0,2 oz Club soda (to top),0
-258,406,30.0,1 oz Blanco tequila,0
+257,379,60.0,2 oz Club soda (to top),0
+258,405,30.0,1 oz Blanco tequila,0
 258,24,30.0,"1 oz Bitters, Angostura",0
 258,260,22.5,3/4 oz Lime juice,0
-258,378,22.5,3/4 oz Simple syrup,0
+258,377,22.5,3/4 oz Simple syrup,0
 258,163,1.0,1 Egg white,0
 258,247,60.0,"2 oz Lemon-lime soda, Sprite",0
 259,180,60.0,"2 oz Gin, Tanqueray",0
@@ -1301,79 +1301,79 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 259,260,30.0,1 oz Lime juice,0
 259,24,0.45,"9 dr Bitters, Angostura",0
 259,280,5.0,5 spg Mint,0
-259,410,60.0,"2 oz Tonic water, Q",0
+259,409,60.0,"2 oz Tonic water, Q",0
 260,197,30.0,1 oz Grapefruit juice,0
 260,167,30.0,"1 oz Elderflower liqueur, St. Germain",0
 260,345,45.0,1 1/2 oz Pisco,0
 260,244,15.0,1/2 oz Lemon juice,0
-260,380,90.0,3 oz Club soda (to top),0
+260,379,90.0,3 oz Club soda (to top),0
 261,180,45.0,1 1/2 oz Gin,0
 261,244,30.0,1 oz Lemon juice,0
 261,135,15.0,1/2 oz Creme de Violette,0
-261,393,2.5,1/2 t Sugar,0
-261,380,90.0,3 oz Soda water (to top),0
+261,392,2.5,1/2 t Sugar,0
+261,379,90.0,3 oz Soda water (to top),0
 262,171,30.0,1 oz Falernum,0
-262,400,30.0,"1 oz Sweet vermouth, Carpano Punt e Mes",0
+262,399,30.0,"1 oz Sweet vermouth, Carpano Punt e Mes",0
 262,260,22.5,3/4 oz Lime juice,0
 262,21,15.0,1/2 oz Amontillado Sherry,0
-262,380,90.0,3 oz Soda water (to top),0
+262,379,90.0,3 oz Soda water (to top),0
 262,280,1.0,1 spg Mint (as garnish),1
 262,262,1.0,"1 sli Lime (wheel, as garnish)",1
 263,180,45.0,1 1/2 oz Gin,0
 263,328,15.0,1/2 oz Pedro Ximenez Sherry,0
-263,378,15.0,1/2 oz Simple syrup,0
+263,377,15.0,1/2 oz Simple syrup,0
 263,244,22.5,3/4 oz Lemon juice,0
 263,163,1.0,1 Egg white,0
-263,380,60.0,2 oz Soda water,0
+263,379,60.0,2 oz Soda water,0
 263,248,1.0,1 twst Lemon peel (as garnish; optional),1
 264,285,45.0,4.5 cL (3 parts) Old Tom Gin,0
 264,244,30.0,3 cL (2 parts) freshly squeezed lemon juice,0
-264,378,15.0,1.5 cL (1 part) sugar syrup,0
-264,380,60.0,6 cL (4 parts) carbonated water to taste,1
+264,377,15.0,1.5 cL (1 part) sugar syrup,0
+264,379,60.0,6 cL (4 parts) carbonated water to taste,1
 265,285,45.0,4.5 cL (3 parts) Old Tom Gin,0
 265,244,30.0,3 cL (2 parts) freshly squeezed lemon juice,0
-265,378,15.0,1.5 cL (1 part) sugar syrup,0
-265,380,60.0,6 cL (4 parts) carbonated water to taste,1
+265,377,15.0,1.5 cL (1 part) sugar syrup,0
+265,379,60.0,6 cL (4 parts) carbonated water to taste,1
 266,140,7.0,7 sli Cucumber (Thinly Sliced),0
 266,244,75.0,2 1/2 oz Lemon juice (Fresh Squeezed),0
-266,378,45.0,1 1/2 oz Simple syrup,0
+266,377,45.0,1 1/2 oz Simple syrup,0
 266,180,90.0,"3 oz Gin, Hendrick's",0
-266,380,90.0,3 oz Club soda,0
+266,379,90.0,3 oz Club soda,0
 266,280,1.0,1 spg Mint (Garnish),1
-267,431,60.0,"2 oz Witbeer, Ommegang",0
+267,430,60.0,"2 oz Witbeer, Ommegang",0
 267,224,45.0,"1 1/2 oz Irish whiskey, Jameson",0
 267,156,15.0,"1/2 oz Drinking vinegar, PokPok Honey Som",0
-267,434,15.0,"1/2 oz Yuzu Sake, Ume no Yado Yuzu Shu",0
+267,433,15.0,"1/2 oz Yuzu Sake, Ume no Yado Yuzu Shu",0
 267,24,0.5,"10 dr Bitters, Dutch's Colonial",0
 267,376,1.0,1 lf Shiso (as garnish),1
-268,408,1.0,1 spg Thyme,0
+268,407,1.0,1 spg Thyme,0
 268,46,6.0,1 oz Basil,0
 268,180,60.0,2 oz Gin,0
 268,244,15.0,1/2 oz Lemon juice,0
-268,378,15.0,1/2 oz Simple syrup,0
+268,377,15.0,1/2 oz Simple syrup,0
 268,313,5.0,"1 bsp Pastis, Herbsaint",0
-268,380,60.0,2 oz Soda water (to top),0
+268,379,60.0,2 oz Soda water (to top),0
 269,24,30.0,"1 oz Bitters, Angostura",0
 269,244,30.0,1 oz Lemon juice,0
-269,378,30.0,1 oz Rich simple syrup 2:1,0
-269,380,30.0,1 oz Soda water (to top),0
+269,377,30.0,1 oz Rich simple syrup 2:1,0
+269,379,30.0,1 oz Soda water (to top),0
 269,248,1.0,1 twst Lemon peel (as garnish),1
 270,345,45.0,1 1/2 oz Pisco,0
 270,178,15.0,"1/2 oz Genever, Anchor (Genevieve)",0
 270,244,22.5,3/4 oz Lemon juice,0
-270,378,22.5,3/4 oz Simple syrup,0
+270,377,22.5,3/4 oz Simple syrup,0
 270,24,2.0,"2 ds Bitters, Angostura",0
 270,163,1.0,1 Egg white,0
 271,47,45.0,"1 1/2 oz Basil eau de vie, St. George Aqua Perfect",0
 271,244,22.5,3/4 oz Lemon juice,0
 271,219,15.0,1/2 oz Honey syrup (1:1),0
-271,380,90.0,3 oz Soda water,0
+271,379,90.0,3 oz Soda water,0
 272,278,37.5,"1 1/4 oz Mezcal, Del Maguey Vida",0
-272,379,22.5,"3/4 oz Sloe gin, Plymouth",0
+272,378,22.5,"3/4 oz Sloe gin, Plymouth",0
 272,271,15.0,1/2 oz Maraschino Liqueur,0
 272,244,15.0,1/2 oz Lemon juice,0
 272,290,1.0,"1 ds Orange bitters, Angostura orange",0
-272,380,60.0,2 oz Soda water,0
+272,379,60.0,2 oz Soda water,0
 272,248,1.0,1 twst Lemon peel (as garnish),1
 273,153,45.0,"1 1/2 oz Dominican Rum, Atlantico Reserva (or Atla",0
 273,172,7.5,1/4 oz Fernet Branca,0
@@ -1389,7 +1389,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 275,180,45.0,"1 1/2 oz Gin, Fords",0
 275,30,45.0,"1 1/2 oz Apple liqueur, Berentzen Apfelkorn",0
 275,244,22.5,3/4 oz Lemon juice,0
-275,393,7.5,1 1/2 t Sugar (superfine),0
+275,392,7.5,1 1/2 t Sugar (superfine),0
 275,123,10.0,10 Cranberry (9-10),0
 275,187,2.0,2 sli Ginger (thin),0
 276,368,45.0,"1 1/2 oz Rye, Bulleit",0
@@ -1397,13 +1397,13 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 276,61,4.0,4 Blackberry,0
 276,244,22.5,3/4 oz Lemon juice,0
 276,5,15.0,1/2 oz Agave syrup,0
-276,380,30.0,1 oz Club soda (optional),1
+276,379,30.0,1 oz Club soda (optional),1
 277,241,0.5,1/2 Lemon (cut into wedges),0
 277,369,6.0,6 lf Sage,0
 277,23,60.0,2 oz Anejo tequila,0
 277,219,22.5,3/4 oz Honey syrup,0
 278,19,30.0,1 oz Amaro Nonino,0
-278,412,30.0,"1 oz Orange liqueur, Grand Marnier",0
+278,411,30.0,"1 oz Orange liqueur, Grand Marnier",0
 278,267,90.0,3 oz Mango puree,0
 278,163,1.0,1 Egg white,0
 278,24,0.15,"3 dr Bitters, Angostura (as float)",0
@@ -1412,28 +1412,28 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 279,130,15.0,"1/2 oz Creme de Cacao, Tempus Fugit",0
 279,251,3.0,3 wdg Lemon,0
 279,280,8.0,8 lf Mint,0
-280,429,50.0,"1 2/3 oz Light rum, Bacardi",0
+280,428,50.0,"1 2/3 oz Light rum, Bacardi",0
 280,197,30.0,1 oz Grapefruit juice,0
 280,244,20.0,2/3 oz Lemon juice,0
-280,378,20.0,2/3 oz Simple syrup (Thyme infused),0
+280,377,20.0,2/3 oz Simple syrup (Thyme infused),0
 280,167,10.0,"2 t Elderflower liqueur, St. Germain",0
-280,407,4.0,4 lf Thyme,0
+280,406,4.0,4 lf Thyme,0
 280,187,1.0,1 sli Ginger,0
-281,406,45.0,1 1/2 oz Blanco tequila,0
-281,392,30.0,1 oz Strega,0
+281,405,45.0,1 1/2 oz Blanco tequila,0
+281,391,30.0,1 oz Strega,0
 281,244,15.0,1/2 oz Lemon juice,0
 281,354,7.0,7 ? Raspberry,0
 281,280,7.0,7 lf Mint,0
 282,180,60.0,2 oz Gin,0
-282,393,5.0,"1 t Sugar (superfine, or 1/4 oz 50 brix simple syr",0
+282,392,5.0,"1 t Sugar (superfine, or 1/4 oz 50 brix simple syr",0
 282,48,2.0,"2 spg Basil (slapped, one muddled and one as garni",1
 283,72,45.0,"1 1/2 oz Bourbon, Old Grand Dad 114",0
-283,429,22.5,"1/2 oz Rum, Diplomatico + 1/4 oz Rum, Smith & Cros",0
+283,428,22.5,"1/2 oz Rum, Diplomatico + 1/4 oz Rum, Smith & Cros",0
 283,317,5.0,"1 bsp Peach liqueur, Massenez",0
 283,150,5.0,1 bsp Demerara syrup,0
 283,24,4.0,"4 ds Bitters, Fee Brothers Whiskey Barrel Aged (as",1
 283,280,1.0,1 spg Mint (as garnish),1
-284,400,30.0,"1 oz Sweet vermouth, Carpano Antica Formula",0
+284,399,30.0,"1 oz Sweet vermouth, Carpano Antica Formula",0
 284,147,15.0,"1/2 oz Jamaican rum, Smith & Cross",0
 284,172,15.0,1/2 oz Fernet Branca,0
 284,150,15.0,1/2 oz Demerara syrup,0
@@ -1454,33 +1454,33 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 288,213,7.5,"1/4 oz Herbal liqueur, Yellow Chartreuse",0
 288,219,15.0,1/2 oz Honey syrup (2:1),0
 288,321,2.0,2 sli Peach (white peach),0
-289,429,45.0,"1 1/2 oz Rum, Matusalem Classico",0
+289,428,45.0,"1 1/2 oz Rum, Matusalem Classico",0
 289,143,30.0,1 oz Cynar,0
 289,73,15.0,1/2 oz Branca Menta,0
 289,150,15.0,1/2 oz Demerara syrup (scant),0
 289,24,1.0,"1 ds Bitters, Angostura",0
 289,262,1.0,"1 sli Lime (end slice, squeezed, turned inside out",0
-290,400,30.0,1 oz Sweet vermouth,0
+290,399,30.0,1 oz Sweet vermouth,0
 290,72,15.0,"1/2 oz Bourbon, Wild Turkey 101",0
 290,80,15.0,1/2 oz Campari,0
 290,105,22.5,3/4 oz Cinnamon syrup,0
-290,423,240.0,8 oz Water (Hot),0
+290,422,240.0,8 oz Water (Hot),0
 290,298,1.0,1 wdg Orange (as garnish),1
-291,437,45.0,1 1/2 oz Zwack Unicum Plum,0
+291,436,45.0,1 1/2 oz Zwack Unicum Plum,0
 291,24,1.0,"1 ds Bitters, Angostura",0
-291,423,150.0,"5 oz Water (hot, to fill)",0
+291,422,150.0,"5 oz Water (hot, to fill)",0
 291,104,1.0,1 Cinnamon stick (as garnish),1
 292,27,60.0,2 oz Apple brandy,0
-292,393,15.0,1 T Sugar,0
+292,392,15.0,1 T Sugar,0
 292,26,0.5,1/2 Apple (baked),0
 292,284,0.5,1 pn Nutmeg,0
-292,423,120.0,4 oz Water (hot),0
+292,422,120.0,4 oz Water (hot),0
 293,72,45.0,1 1/2 oz Bourbon,0
 293,188,30.0,1 oz Ginger syrup,0
 293,244,22.5,3/4 oz Lemon juice,0
 293,10,5.0,1 t Allspice Dram,0
-293,423,90.0,3 oz Water (very hot water),0
-294,399,30.0,"1 oz Sweet sherry (Dry Sack 15, a sweetened Oloros",0
+293,422,90.0,3 oz Water (very hot water),0
+294,398,30.0,"1 oz Sweet sherry (Dry Sack 15, a sweetened Oloros",0
 294,27,15.0,1/2 oz Apple brandy,0
 294,373,15.0,1/2 oz Scotch,0
 294,191,15.0,1/2 oz Grade B maple syrup,0
@@ -1493,27 +1493,27 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 295,372,0.5,1 pn Salt,0
 296,373,45.0,"1 1/2 oz Scotch, Macallan Cask Strength",0
 296,264,30.0,1 oz Madeira (Malmsey),0
-296,378,15.0,1/2 oz Simple syrup,0
+296,377,15.0,1/2 oz Simple syrup,0
 296,162,1.0,1 Whole egg,0
-297,400,45.0,"1 1/2 oz Sweet vermouth, Carpano Punt e Mes",0
+297,399,45.0,"1 1/2 oz Sweet vermouth, Carpano Punt e Mes",0
 297,52,22.5,3/4 oz Benedictine,0
-297,412,15.0,"1/2 oz Curacao, Pierre Ferrand Dry Curacao",0
+297,411,15.0,"1/2 oz Curacao, Pierre Ferrand Dry Curacao",0
 297,147,7.5,"1/4 oz Jamaican rum, Smith & Cross",0
 297,162,1.0,1 Whole egg,0
 297,296,0.17,"1 pn Orange peel (grated, as garnish)",1
-298,429,45.0,"1 1/2 oz Rum, Angostura (Angostura 1919)",0
+298,428,45.0,"1 1/2 oz Rum, Angostura (Angostura 1919)",0
 298,105,20.0,2/3 oz Cinnamon syrup (Smoked),0
 298,349,20.0,2/3 oz Port (Andresen Colheita 1968),0
 298,164,1.0,1 ? Egg yolk,0
 298,24,5.0,"5 ds Bitters, Angostura",0
 298,284,1.0,1 ? Nutmeg (as garnish),1
-299,406,30.0,1 oz Blanco tequila,0
+299,405,30.0,1 oz Blanco tequila,0
 299,213,15.0,"1/2 oz Herbal liqueur, Yellow Chartreuse",0
 299,228,15.0,1/2 oz Jagermeister,0
-299,378,1.0,1 ds Simple syrup,0
+299,377,1.0,1 ds Simple syrup,0
 299,162,1.0,1 Whole egg,0
 299,284,0.5,"1 pn Nutmeg (grated, as garnish)",1
-300,420,60.0,"2 oz Venezuelan rum, Santa Teresa 1796",0
+300,419,60.0,"2 oz Venezuelan rum, Santa Teresa 1796",0
 300,98,15.0,"1/2 oz Cherry Liqueur, Cherry Heering",0
 300,365,7.5,1/4 oz Rich demerara syrup 2:1,0
 300,164,1.0,1 Egg yolk,0
@@ -1527,7 +1527,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 301,162,1.0,1 Whole egg,0
 302,25,30.0,1 oz Aperol,0
 302,244,15.0,1/2 oz Lemon juice (juice of half a lemon),0
-302,378,15.0,1/2 oz Simple syrup,0
+302,377,15.0,1/2 oz Simple syrup,0
 302,163,1.0,1 Egg white,0
 302,94,60.0,2 oz Brut Champagne,0
 302,296,1.0,1 twst Orange peel (as garnish),1
@@ -1562,7 +1562,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 308,260,15.0,1/2 oz Lime juice,0
 308,183,90.0,3 oz Ginger beer (3-4 oz),0
 309,180,52.5,"1 3/4 oz Gin, Tanqueray",0
-309,378,30.0,1 oz Simple syrup,0
+309,377,30.0,1 oz Simple syrup,0
 309,260,22.5,3/4 oz Lime juice,0
 309,280,9.0,8 lf Mint + 1 spg Mint (as garnish),0
 309,183,30.0,1 oz Ginger beer (homemade),0
@@ -1574,18 +1574,18 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 310,260,22.5,3/4 oz Lime juice,0
 310,188,15.0,1/2 oz Ginger syrup,0
 310,24,1.0,"1 ds Bitters, Bittermens Hopped Grapefruit",0
-310,380,15.0,1 spl Soda water,0
+310,379,15.0,1 spl Soda water,0
 310,296,1.0,1 twst Orange peel (as garnish),1
-311,406,45.0,4.5 cl (3 parts) tequila,0
+311,405,45.0,4.5 cl (3 parts) tequila,0
 311,294,90.0,9 cl (6 parts) orange juice,0
 311,205,15.0,1.5 cl (1 part) grenadine syrup,0
-312,406,45.0,4.5 cl (3 parts) tequila,0
+312,405,45.0,4.5 cl (3 parts) tequila,0
 312,294,90.0,9 cl (6 parts) orange juice,0
 312,205,15.0,1.5 cl (1 part) grenadine syrup,0
-313,406,45.0,4.5 cl (3 parts) tequila,0
+313,405,45.0,4.5 cl (3 parts) tequila,0
 313,294,90.0,9 cl (6 parts) orange juice,0
 313,205,15.0,1.5 cl (1 part) grenadine syrup,0
-314,406,45.0,4.5 cl (3 parts) tequila,0
+314,405,45.0,4.5 cl (3 parts) tequila,0
 314,294,90.0,9 cl (6 parts) orange juice,0
 314,205,15.0,1.5 cl (1 part) grenadine syrup,0
 315,111,15.0,1/2 oz Coconut cream,0
@@ -1605,7 +1605,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 317,260,10.0,1/3 oz Lime juice,0
 317,338,0.5,1/2 sli Pineapple (0.5 to 1 inch),0
 317,372,0.5,1 pn Salt,0
-318,388,60.0,"2 oz Stout, Left Hand Milk Stout",0
+318,387,60.0,"2 oz Stout, Left Hand Milk Stout",0
 318,111,22.5,3/4 oz Coconut cream (3 parts Coco Lopez : 1 part ,0
 318,335,22.5,3/4 oz Pineapple juice,0
 318,149,15.0,"1/2 oz Demerara Rum, El Dorado 5",0
@@ -1626,7 +1626,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 320,260,7.5,1/4 oz Lime juice,0
 320,284,0.5,"1 pn Nutmeg (garnish, fresh grated)",1
 321,24,45.0,"1 1/2 oz Bitters, Angostura",0
-321,429,15.0,"1/2 oz Rum, Smith & Cross",0
+321,428,15.0,"1/2 oz Rum, Smith & Cross",0
 321,335,60.0,2 oz Pineapple juice,0
 321,111,45.0,1 1/2 oz Coconut cream,0
 321,260,30.0,1 oz Lime juice,0
@@ -1634,24 +1634,24 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 321,336,1.0,1 lf Pineapple (Garnish),1
 321,284,0.5,1 pn Nutmeg (Garnish),1
 322,278,30.0,"1 oz Mezcal, Mal Bien (Espadin)",0
-322,396,15.0,1/2 oz Suze,0
+322,395,15.0,1/2 oz Suze,0
 322,112,15.0,"1/2 oz Coconut liqueur, Clement Mahina Coco",0
 322,244,15.0,1/2 oz Lemon juice,0
 322,335,22.5,3/4 oz Pineapple juice,0
-322,378,7.5,1/4 oz Simple syrup (1:1),0
+322,377,7.5,1/4 oz Simple syrup (1:1),0
 322,24,4.0,"4 ds Bitters, Angostura (as garnish)",1
 322,336,1.0,1 lf Pineapple (frond as garnish),1
-323,421,30.0,"1 part (1 oz, 3 cl) vodka",0
+323,420,30.0,"1 part (1 oz, 3 cl) vodka",0
 323,97,30.0,"1 part (1 oz, 3 cl) Cherry Heering",0
-324,421,50.0,5 cl (5 parts) vodka,0
+324,420,50.0,5 cl (5 parts) vodka,0
 324,117,20.0,2 cl (2 parts) coffee liqueur,0
 324,127,30.0,3 cl (3 parts) fresh cream,0
 325,226,37.5,1+1/4 oz Jack Daniel's,0
-325,412,22.5,3/4 oz triple sec,0
-325,383,60.0,2 oz sour mix,0
+325,411,22.5,3/4 oz triple sec,0
+325,382,60.0,2 oz sour mix,0
 325,246,\N,lemon-lime,0
 326,359,120.0,4 oz Red wine,0
-326,378,30.0,1 oz Simple syrup,0
+326,377,30.0,1 oz Simple syrup,0
 326,244,15.0,1/2 oz Lemon juice,0
 326,251,1.0,1 sli Lemon (for garnish),1
 326,354,2.0,"2 Raspberry (a couple for garnish, optional)",1
@@ -1661,47 +1661,47 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 327,209,750.0,"25 oz Hard cider, Martinelli's",0
 327,185,10.0,2 t Ginger juice (pressed),0
 327,323,240.0,1 c Pear (Sliced),0
-328,421,50.0,5 cl (1 part) vodka,0
+328,420,50.0,5 cl (1 part) vodka,0
 328,294,100.0,10 cl (2 parts) orange juice,0
 329,147,30.0,One part dark rum,0
-329,429,30.0,One part white rum,0
+329,428,30.0,One part white rum,0
 329,301,15.0,Half part over proofed rum,0
 329,312,\N,Passion fruit syrup,0
 329,244,\N,Lemon juice,0
 330,180,60.0,"2 oz Gin, Tanqueray",0
 330,259,20.0,"2/3 oz Lime cordial, Rose's",0
 331,180,90.0,Two to four parts gin,0
-331,401,30.0,One part sweetened lime juice,0
+331,400,30.0,One part sweetened lime juice,0
 332,180,30.0,"1 oz Gin, Plymouth Navy Strength",0
 332,259,30.0,"1 oz Lime cordial, Rose's (or homemade - see notes",0
 333,180,60.0,"2 oz Gin, Bombay Sapphire",0
 333,260,22.5,3/4 oz Lime juice,0
-333,378,22.5,3/4 oz Simple syrup,0
+333,377,22.5,3/4 oz Simple syrup,0
 333,24,2.0,"2 ds Bitters, Bittercube Jamaican #1",0
 334,180,60.0,"2 oz Gin, Plymouth",0
 334,167,30.0,"1 oz Elderflower liqueur, St. Germain",0
 334,260,15.0,1/2 oz Lime juice,0
 335,180,30.0,"1 oz Gin, Letherbee (tea-infused, see note)",0
-335,435,30.0,1 oz Zirbenz Stone Pine Liqueur,0
+335,434,30.0,1 oz Zirbenz Stone Pine Liqueur,0
 335,260,30.0,1 oz Lime juice,0
-335,378,7.5,1/4 oz Simple syrup (2:1),0
+335,377,7.5,1/4 oz Simple syrup (2:1),0
 336,180,60.0,2 oz Gin,0
 336,260,22.5,3/4 oz Lime juice,0
-336,378,30.0,1 oz Simple syrup,0
+336,377,30.0,1 oz Simple syrup,0
 337,180,60.0,"2 oz Gin, Finger Lakes Distilling (Seneca Drums Gi",0
 337,260,30.0,1 oz Lime juice,0
 337,240,15.0,1/2 oz Lavender syrup,0
 337,219,7.5,1/4 oz Honey syrup,0
-338,397,50.0,1 2/3 oz Suze Agrumes,0
+338,396,50.0,1 2/3 oz Suze Agrumes,0
 338,260,20.0,2/3 oz Lime juice,0
-338,378,5.0,1 t Simple syrup,0
+338,377,5.0,1 t Simple syrup,0
 338,261,1.0,1 twst Lime peel,0
 339,180,90.0,"3 part Gin, Art in the Age Sage",0
-339,378,22.5,3/4 part Simple syrup,0
+339,377,22.5,3/4 part Simple syrup,0
 339,260,45.0,1 1/2 oz Lime juice,0
 340,324,45.0,1 1/2 oz Pear eau de vie,0
 340,260,15.0,1/2 oz Lime juice,0
-340,380,90.0,3 oz Soda water,0
+340,379,90.0,3 oz Soda water,0
 340,327,2.0,2 wdg Pear (as garnish),1
 341,40,60.0,"2 oz Aromatized wine, Cocchi Americano",0
 341,21,22.5,3/4 oz Amontillado Sherry,0
@@ -1713,12 +1713,12 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 342,244,15.0,1/2 oz Lemon juice,0
 342,24,3.0,"3 ds Bitters, Angostura",0
 342,341,1.0,1 wdg Pineapple (as garnish),1
-343,378,5.0,1 t Simple syrup,0
+343,377,5.0,1 t Simple syrup,0
 343,271,5.0,"1 t Maraschino Liqueur, Luxardo",0
 343,248,2.0,2 twst Lemon peel,0
-343,389,1.5,1 ? Strawberry + 1/2 ? Strawberry (Garnish),0
-343,395,1.0,1 ? Sugar cube,0
-343,406,60.0,"1 1/2 oz Tequila, Siembra Azul Blanco + 1/2 oz Teq",0
+343,388,1.5,1 ? Strawberry + 1/2 ? Strawberry (Garnish),0
+343,394,1.0,1 ? Sugar cube,0
+343,405,60.0,"1 1/2 oz Tequila, Siembra Azul Blanco + 1/2 oz Teq",0
 343,375,15.0,"1/2 oz Sherry, Lustau East India Solera",0
 344,373,45.0,1 1/2 oz Scotch,0
 344,184,30.0,1 oz Ginger-Honey Syrup,0
@@ -1729,41 +1729,41 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 345,342,90.0,3 oz Pineau des Charentes,0
 345,83,4.0,"4 cube Cantaloupe (1"" each)",0
 345,298,0.5,1/2 wdg Orange (1/2 orange wheel),0
-346,406,60.0,"2 oz Tequila, Siete Leguas Blanco",0
+346,405,60.0,"2 oz Tequila, Siete Leguas Blanco",0
 346,143,15.0,1/2 oz Cynar,0
-346,395,1.0,1 ? Sugar cube (White),0
+346,394,1.0,1 ? Sugar cube (White),0
 346,24,1.0,"1 ds Bitters, Bittermens Xocolatl Mole",0
 346,74,3.0,3 ? Brandied cherry,0
 346,289,1.0,"1 ? Orange (Wheel, as garnish)",1
 347,366,45.0,"1 1/2 oz Rosato Vermouth, Martini & Rossi",0
 347,25,15.0,1/2 oz Aperol,0
 347,362,7.5,1/4 oz Rhubarb Shrub,0
-347,391,15.0,1/2 oz Strawberry puree,0
+347,390,15.0,1/2 oz Strawberry puree,0
 347,244,5.0,1 bsp Lemon juice,0
 347,361,5.0,5 ds Rhubarb bitters,0
 348,368,37.5,"1 1/4 oz Rye, Rittenhouse 100",0
-348,400,22.5,"3/4 oz Sweet vermouth, Carpano Punt e Mes",0
+348,399,22.5,"3/4 oz Sweet vermouth, Carpano Punt e Mes",0
 348,167,7.5,"1/4 oz Elderflower liqueur, St. Germain",0
 348,329,1.0,1 ds Peychaud's Bitters,0
 348,1,2.0,1 rinse Absinthe,0
 348,74,1.0,1 Brandied cherry (as garnish),1
 349,172,60.0,2 oz Fernet Branca,0
-349,400,22.5,"3/4 oz Sweet vermouth, Carpano Antica Formula",0
+349,399,22.5,"3/4 oz Sweet vermouth, Carpano Antica Formula",0
 349,244,15.0,1/2 oz Lemon juice,0
 349,365,7.5,1/4 oz Rich demerara syrup 2:1,0
-349,380,30.0,1 oz Soda water,0
+349,379,30.0,1 oz Soda water,0
 349,296,1.0,1 twst Orange peel,0
 350,34,60.0,2 oz Applejack,0
-350,379,30.0,1 oz Sloe gin,0
+350,378,30.0,1 oz Sloe gin,0
 350,244,15.0,1/2 oz Lemon juice,0
-350,378,22.5,3/4 oz Simple syrup,0
+350,377,22.5,3/4 oz Simple syrup,0
 350,24,2.0,"2 ds Bitters, Angostura",0
 351,24,20.0,"2/3 oz Bitters, Angostura",0
 351,98,20.0,"2/3 oz Cherry Liqueur, Cherry Heering",0
 351,52,20.0,2/3 oz Benedictine,0
 351,260,20.0,2/3 oz Lime juice,0
 351,300,12.5,2 1/2 t Orgeat,0
-351,429,12.5,2 1/2 t Rum (of your choice; as float),0
+351,428,12.5,2 1/2 t Rum (of your choice; as float),0
 351,262,1.0,1 sli Lime (as garnish),1
 351,270,1.0,1 Cherry (as garnish),1
 352,98,30.0,"1 oz Cherry Liqueur, Cherry Heering",0
@@ -1784,11 +1784,11 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 353,270,3.0,"3 Cherry, Luxardo",0
 354,78,90.0,3 oz Cachaca,0
 354,260,30.0,1 oz Lime juice,0
-354,378,30.0,1 oz Rich simple syrup 2:1,0
+354,377,30.0,1 oz Rich simple syrup 2:1,0
 354,98,15.0,"1/2 oz Cherry Liqueur, Cherry Heering",0
 354,24,2.0,"2 ds Bitters, Angostura",0
 354,270,3.0,3 Cherry (muddled),0
-354,380,30.0,1 oz Soda water (to top),0
+354,379,30.0,1 oz Soda water (to top),0
 355,351,\N,1 ? Prosecco,0
 355,180,30.0,1 oz Gin,0
 355,136,15.0,1/2 oz Creme Yvette,0
@@ -1804,78 +1804,78 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 357,297,1.0,1 sli Orange,0
 357,341,1.0,1 wdg Pineapple,0
 358,89,1.0,1 Celery stalk (chopped),0
-358,393,15.0,1 T Sugar,0
+358,392,15.0,1 T Sugar,0
 358,244,30.0,1 oz Lemon juice,0
 358,180,60.0,2 oz Gin,0
 358,248,1.0,1 twst Lemon peel (as garnish),1
 359,53,50.0,"1 2/3 oz Bergamot liqueur, Italicus",0
-359,410,100.0,3 1/3 oz Tonic water,0
+359,409,100.0,3 1/3 oz Tonic water,0
 359,115,5.0,"1/6 oz Coffee (Iced, as float)",0
 360,180,45.0,"1 1/2 oz Gin, Brooklyn (preferable)",0
-360,396,15.0,1/2 oz Suze,0
+360,395,15.0,1/2 oz Suze,0
 360,259,7.5,1/4 oz Lime cordial (or lime juice),0
 360,24,1.0,"1 ds Bitters, Angostura",0
-360,410,120.0,"4 oz Tonic water, Q (preferable)",0
+360,409,120.0,"4 oz Tonic water, Q (preferable)",0
 361,180,60.0,"2 oz Gin, Beefeater",0
-361,413,22.5,3/4 oz Turmeric syrup,0
-361,404,0.15,"3 dr Tea, Lapsang Souchong (tincture; 3-4 drops)",0
-361,410,120.0,"4 oz Tonic water, Fever Tree",0
+361,412,22.5,3/4 oz Turmeric syrup,0
+361,403,0.15,"3 dr Tea, Lapsang Souchong (tincture; 3-4 drops)",0
+361,409,120.0,"4 oz Tonic water, Fever Tree",0
 361,293,2.0,"2 ds Orange flower water (sprays, as garnish)",1
 361,296,1.0,1 twst Orange peel (as garnish),1
 362,180,45.0,1 1/2 oz Gin (navy strength),0
 362,158,15.0,1/2 oz Dry vermouth,0
 362,59,90.0,3 oz Bitter lemon soda,0
 362,248,1.0,1 twst Lemon peel (as garnish),1
-363,396,45.0,1 1/2 oz Suze,0
+363,395,45.0,1 1/2 oz Suze,0
 363,244,30.0,1 oz Lemon juice,0
-363,410,120.0,4 oz Tonic water,0
+363,409,120.0,4 oz Tonic water,0
 363,24,3.0,"3 ds Bitters, Angostura",0
 363,251,1.0,1 wdg Lemon (as garnish),1
 364,180,30.0,1 oz Gin,0
 364,172,30.0,1 oz Fernet Branca,0
-364,410,60.0,"2 oz Tonic water, Boylan Cascade Tonic water",0
+364,409,60.0,"2 oz Tonic water, Boylan Cascade Tonic water",0
 364,251,1.0,1 wdg Lemon (squeezed and dropped in),0
 365,22,45.0,1 1/2 oz Anejo rum,0
 365,262,1.0,1 sli Lime,0
 365,280,3.0,3 spg Mint (1 as garnish),1
-365,410,150.0,"5 oz Tonic water, Boylan Heritage Tonic water",0
+365,409,150.0,"5 oz Tonic water, Boylan Heritage Tonic water",0
 366,107,30.0,3 cl vodka citron,0
-366,412,20.0,2 cl triple sec,0
+366,411,20.0,2 cl triple sec,0
 366,244,15.0,1.5 cl lemon juice,0
 367,118,30.0,1 part cognac,0
 367,52,30.0,1 part Benedictine,0
-368,421,50.0,50 ml (1.7 US fl oz) Vodka,0
+368,420,50.0,50 ml (1.7 US fl oz) Vodka,0
 368,69,20.0,20 ml (0.68 US fl oz) Blue Curacao,0
 368,252,100.0,100 ml (3.4 US fl oz) Lemonade,0
 368,297,1.0,1 orange slice,0
-369,421,30.0,3 cl vodka,0
-369,412,30.0,3 cl triple sec,0
+369,420,30.0,3 cl vodka,0
+369,411,30.0,3 cl triple sec,0
 369,260,30.0,3 cl lime juice,0
 370,180,50.0,5 cl (1 parts) gin,0
 370,197,200.0,20 cl (4 parts) Grapefruit juice,0
-371,400,60.0,"2 oz Sweet vermouth, Carpano Punt e Mes",0
+371,399,60.0,"2 oz Sweet vermouth, Carpano Punt e Mes",0
 371,197,60.0,2 oz Grapefruit juice,0
 371,372,0.5,1 pn Salt (for rim),0
 372,180,60.0,2 oz gin or vodka,0
 372,197,120.0,4 oz grapefruit juice,0
-373,393,120.0,"1/2 c Sugar (plus more, to taste)",1
+373,392,120.0,"1/2 c Sugar (plus more, to taste)",1
 373,162,12.0,12 Whole egg (Separated into yolks and whites),0
 373,75,750.0,25 oz Brandy (Cognac is nice here),0
 373,127,30.0,1 pt Heavy cream,0
 373,208,30.0,1 q Half-and-half,0
 373,279,1892.5,1/2 gal Milk (Whole),0
-373,415,30.0,2 T Vanilla extract,0
-373,416,1892.5,1/2 gal Vanilla ice cream,0
+373,414,30.0,2 T Vanilla extract,0
+373,415,1892.5,1/2 gal Vanilla ice cream,0
 373,284,1.0,"1 Nutmeg (whole, to grate as garnish)",1
 374,75,20.0,2/3 oz Brandy,0
 374,147,20.0,"2/3 oz Jamaican rum (or other pot still, full-bodi",0
 374,264,20.0,2/3 oz Madeira (verdelho),0
-374,378,22.5,3/4 oz Simple syrup (1:1),0
+374,377,22.5,3/4 oz Simple syrup (1:1),0
 374,103,5.0,"1 bsp Cinnamon (powder, shaken)",0
 374,127,30.0,1 oz Heavy cream,0
 374,162,1.0,1 Whole egg,0
 374,284,0.5,1 pn Nutmeg (as garnish),1
-375,421,45.0,"1 1/2 oz Vodka, Vikingsfjord",0
+375,420,45.0,"1 1/2 oz Vodka, Vikingsfjord",0
 375,10,15.0,"1/2 oz Allspice Dram, St. Elizabeth",0
 375,244,15.0,1/2 oz Lemon juice,0
 375,28,45.0,1 1/2 oz Apple cider,0
@@ -1884,11 +1884,11 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 376,345,45.0,"1 1/2 oz Pisco, La Diablada",0
 376,101,60.0,"2 oz Cider, Knudsen Cider & Spice",0
 376,244,30.0,1 oz Lemon juice,0
-376,378,15.0,1/2 oz Simple syrup,0
+376,377,15.0,1/2 oz Simple syrup,0
 376,24,2.0,"2 ds Bitters, Bar Keep Chinese Bitters",0
 377,72,360.0,"12 oz Bourbon, Buffalo Trace",0
 377,101,180.0,6 oz Cider (boiled),0
-377,404,540.0,"18 oz Tea (rooibos, strong)",0
+377,403,540.0,"18 oz Tea (rooibos, strong)",0
 377,290,12.0,12 ds Orange bitters,0
 377,24,12.0,"12 ds Bitters, Fee Brothers Whiskey Barrel Aged",0
 377,296,24.0,"24 twst Orange peel (2"" each)",0
@@ -1899,20 +1899,20 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 378,7,150.0,"5 oz Agua Fresca (Watermelon, see note)",0
 378,248,1.0,1 twst Lemon peel,0
 378,242,1.0,1 spg Lemon balm,0
-379,406,45.0,1 1/2 oz Tequila (100% Agave),0
+379,405,45.0,1 1/2 oz Tequila (100% Agave),0
 379,335,60.0,2 oz Pineapple juice (Fresh if possible),0
 379,5,15.0,1/2 oz Agave syrup,0
 379,229,2.0,2 sli Jalapeno,0
 379,369,2.0,2 lf Sage,0
 379,257,0.5,1/2 Lime,0
-379,380,15.0,1 spl Club soda (Optional),1
+379,379,15.0,1 spl Club soda (Optional),1
 380,368,60.0,"2 oz Rye, Old Overholt",0
 380,277,15.0,1/2 oz Maurin Quina,0
 380,188,15.0,1/2 oz Ginger syrup,0
 380,244,1.0,1 ds Lemon juice,0
 380,183,60.0,"2 oz Ginger beer, Barritt's",0
 380,74,2.0,2 Brandied cherry (as garnish),1
-381,404,90.0,"3 oz Tea, Lapsang Souchong (brewed then chilled)",0
+381,403,90.0,"3 oz Tea, Lapsang Souchong (brewed then chilled)",0
 381,244,30.0,1 oz Lemon juice,0
 381,186,30.0,"1 oz Ginger liqueur, Domaine de Canton",0
 381,368,30.0,1 oz Rye,0
@@ -1921,7 +1921,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 382,149,15.0,"1/2 oz Demerara Rum, Lemon Hart 151",0
 382,10,7.5,"1/4 oz Allspice Dram, St. Elizabeth",0
 382,213,7.5,"1/4 oz Herbal liqueur, Green Chartreuse",0
-382,427,30.0,1 oz White grapefruit juice,0
+382,426,30.0,1 oz White grapefruit juice,0
 382,244,15.0,1/2 oz Lemon juice,0
 382,171,15.0,"1/2 oz Falernum, B.G. Reynolds",0
 382,219,7.5,1/4 oz Honey syrup,0
@@ -1929,7 +1929,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 383,147,30.0,1 oz Jamaican rum (gold),0
 383,352,30.0,1 oz Puerto Rican Rum (white),0
 383,149,15.0,1/2 oz Demerara Rum,0
-383,380,30.0,1 oz Club soda,0
+383,379,30.0,1 oz Club soda,0
 383,294,30.0,1 oz Orange juice,0
 383,260,15.0,1/2 oz Lime juice,0
 383,219,15.0,1/2 oz Honey syrup (see notes),0
@@ -1943,25 +1943,25 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 384,140,2.0,"2 sli Cucumber (or more, as garnish)",1
 385,107,60.0,"2 oz Citrus vodka, St. George",0
 385,244,30.0,1 oz Lemon juice,0
-385,378,30.0,1 oz Simple syrup,0
+385,377,30.0,1 oz Simple syrup,0
 385,236,0.25,1/4 wdg Kiwi (peeled),0
 386,180,30.0,"1 oz Gin, Plymouth (or Hendricks)",0
 386,167,22.5,"3/4 oz Elderflower liqueur, St. Germain",0
 386,244,22.5,3/4 oz Lemon juice,0
-386,378,7.5,1/4 oz Simple syrup,0
-386,389,1.0,1/2 Strawberry (muddled) + 1/2 Strawberry (as garn,0
+386,377,7.5,1/4 oz Simple syrup,0
+386,388,1.0,1/2 Strawberry (muddled) + 1/2 Strawberry (as garn,0
 386,280,1.0,1 spg Mint (as garnish),1
 387,345,45.0,"1 1/2 oz Pisco, Kappa",0
 387,260,22.5,3/4 oz Lime juice,0
 387,188,22.5,3/4 oz Ginger syrup,0
 387,177,15.0,1 spl Galliano,0
-387,380,30.0,1 oz Club soda,0
+387,379,30.0,1 oz Club soda,0
 388,27,60.0,2 oz Apple brandy,0
 388,244,22.5,3/4 oz Lemon juice (or lime juice),0
-388,378,15.0,1/2 oz Simple syrup,0
-388,380,60.0,2 oz Club soda,0
+388,377,15.0,1/2 oz Simple syrup,0
+388,379,60.0,2 oz Club soda,0
 389,180,180.0,6 oz Gin,0
-389,378,150.0,"5 oz Simple syrup (strawberry infused, see note)",0
+389,377,150.0,"5 oz Simple syrup (strawberry infused, see note)",0
 389,260,90.0,3 oz Lime juice,0
 389,80,60.0,2 oz Campari,0
 389,46,4.0,4 lf Basil (as garnish),1
@@ -1970,49 +1970,49 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 390,325,15.0,"1/2 oz Pear liqueur, Clear Creek",0
 390,161,7.5,1/4 oz Eau de vie of Douglas Fir,0
 390,244,30.0,1 oz Lemon juice,0
-390,378,30.0,1 oz Simple syrup,0
+390,377,30.0,1 oz Simple syrup,0
 390,280,6.0,6 lf Mint (Oregon spearmint),0
 391,368,15.0,"1/2 oz Rye, Rittenhouse 100",0
-391,411,15.0,"1/2 oz Trinidad rum, Zaya",0
+391,410,15.0,"1/2 oz Trinidad rum, Zaya",0
 391,172,15.0,1/2 oz Fernet Branca,0
-391,412,15.0,"1/2 oz Triple sec, Combier L'Original Liqueur D'Or",0
+391,411,15.0,"1/2 oz Triple sec, Combier L'Original Liqueur D'Or",0
 391,244,15.0,1/2 oz Lemon juice,0
 391,150,15.0,1/2 oz Demerara syrup,0
 391,120,15.0,1 spl Cola (not in the original; Frederic Yarm's s,0
 391,251,1.0,1 wdg Lemon,0
-392,429,20.0,2 cl light rum,0
-392,421,20.0,2 cl vodka,0
+392,428,20.0,2 cl light rum,0
+392,420,20.0,2 cl vodka,0
 392,69,15.0,1.5 cl Blue Curacao,0
 392,335,90.0,"9 cl pineapple juice, unsweetened",0
-392,383,30.0,3 cl Sour mix,0
+392,382,30.0,3 cl Sour mix,0
 393,147,30.0,One part dark rum,0
-393,421,30.0,One part vodka,0
+393,420,30.0,One part vodka,0
 393,294,30.0,One part orange juice,0
-394,421,45.0,4.5 cl (3 parts) vodka,0
-394,409,90.0,9 cl (6 parts) Tomato juice,0
+394,420,45.0,4.5 cl (3 parts) vodka,0
+394,408,90.0,9 cl (6 parts) Tomato juice,0
 394,244,15.0,1.5 cl (1 part) Lemon juice,0
-394,432,2.5,2 to 3 dashes of Worcestershire Sauce,0
-394,403,\N,Tabasco sauce,0
+394,431,2.5,2 to 3 dashes of Worcestershire Sauce,0
+394,402,\N,Tabasco sauce,0
 394,91,\N,Celery salt,0
 394,60,\N,Black pepper,0
-395,406,15.0,15 ml Tequila,0
-395,421,15.0,15 ml Vodka,0
-395,429,15.0,15 ml White rum,0
-395,412,15.0,15 ml Cointreau,0
+395,405,15.0,15 ml Tequila,0
+395,420,15.0,15 ml Vodka,0
+395,428,15.0,15 ml White rum,0
+395,411,15.0,15 ml Cointreau,0
 395,180,15.0,15 ml Gin,0
 395,244,30.0,30 ml Lemon juice,0
-395,378,20.0,20 ml simple syrup,0
+395,377,20.0,20 ml simple syrup,0
 395,120,90.0,Top with Cola,0
 396,180,45.0,4.5 cl Gin,0
 396,234,20.0,2 cl Kina Lillet,0
 396,254,15.0,1.5 cl light creme de cacao,0
 396,244,20.0,2cl fresh lemon juice,0
-397,429,45.0,4.5 cl white rum,0
+397,428,45.0,4.5 cl white rum,0
 397,260,20.0,2 cl lime juice,0
 397,205,10.0,1 cl grenadine syrup,0
-398,429,60.0,2 ounces rum,0
-398,423,30.0,1 ounce water,0
-398,395,2.0,2 sugar cubes,0
+398,428,60.0,2 ounces rum,0
+398,422,30.0,1 ounce water,0
+398,394,2.0,2 sugar cubes,0
 398,103,1.25,Sprinkle 1/4 teaspoon to taste cinnamon,1
 398,284,1.25,Sprinkle 1/4 teaspoon to taste nutmeg,1
 399,147,30.0,1 ounce Dark Rum,0
@@ -2020,51 +2020,51 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 399,146,30.0,1 ounce Dark Creme de Cacao,0
 399,111,60.0,2 ounces Cream of Coconut,0
 399,279,60.0,2 ounces Milk or Half & Half,0
-400,429,15.0,15ml of white rum,0
+400,428,15.0,15ml of white rum,0
 400,266,5.0,5ml Malibu,0
 400,260,5.0,5ml lime juice,0
 400,280,\N,Mint leaves,0
 401,147,\N,dark rum,0
-401,393,\N,sugar,0
+401,392,\N,sugar,0
 401,248,\N,lemon peel,0
 401,103,\N,cinnamon,0
 401,116,\N,coffee beans,0
-402,406,45.0,4.5 cl (3 parts) tequila,0
+402,405,45.0,4.5 cl (3 parts) tequila,0
 402,294,90.0,9 cl (6 parts) orange juice,0
 402,205,15.0,1.5 cl (1 part) grenadine syrup,0
-403,406,45.0,1 1/2 oz Tequila,0
+403,405,45.0,1 1/2 oz Tequila,0
 403,28,30.0,1 oz apple cider,0
 403,244,7.5,1/4 oz lemon juice,0
 403,131,7.5,1/4 oz creme de cassis,0
-404,377,37.5,1 to 1.5 parts silver or blanco tequila,0
+404,405,37.5,1 to 1.5 parts silver or blanco tequila,0
 404,335,75.0,2 to 3 parts pineapple juice,0
 404,260,15.0,Juice of half a lime,0
-405,379,60.0,2 oz sloe gin,0
+405,378,60.0,2 oz sloe gin,0
 405,158,30.0,1 oz dry vermouth,0
 405,24,2.0,dash Angostura bitters + dash Angostura bitters,0
 405,1,2.0,dash Absinthe + dash Absinthe,0
 405,224,60.0,2 oz Irish whiskey,0
-405,400,30.0,1 oz. sweet vermouth,0
+405,399,30.0,1 oz. sweet vermouth,0
 406,72,60.0,6 cL Bourbon whiskey,0
 406,280,4.0,4 mint leaves,0
-406,393,5.0,1 teaspoon powdered sugar,0
-406,423,10.0,2 teaspoons water,0
-407,425,90.0,3 US fluid ounces (89 ml) whiskey or vodka,0
+406,392,5.0,1 teaspoon powdered sugar,0
+406,422,10.0,2 teaspoons water,0
+407,424,90.0,3 US fluid ounces (89 ml) whiskey or vodka,0
 407,162,1.0,1 raw egg,0
-407,403,1.0,"Tabasco sauce, to taste",1
+407,402,1.0,"Tabasco sauce, to taste",1
 408,227,30.0,1 part Jack Daniel's Tennessee Whiskey,0
 408,252,90.0,3 parts lemonade,0
 408,262,1.0,1 slice of lime,0
 408,280,1.0,1 sprig of fresh mint,0
-409,425,45.0,"1 1/2 oz Whiskey, Rieger's Kansas City Whiskey",0
+409,424,45.0,"1 1/2 oz Whiskey, Rieger's Kansas City Whiskey",0
 409,183,120.0,4 oz Ginger beer,0
 409,24,4.0,"4 ds Bitters, Angostura",0
 409,251,1.0,1 wdg Lemon,0
 410,227,30.0,1 part Jack Daniel's Tennessee whiskey,0
 410,120,120.0,3-5 parts Coca-Cola (strength dependent),0
 411,72,30.0,1 oz Bourbon,0
-411,400,15.0,1/2 oz Sweet vermouth,0
-411,412,15.0,1/2 oz Curacao,0
+411,399,15.0,1/2 oz Sweet vermouth,0
+411,411,15.0,1/2 oz Curacao,0
 411,260,22.5,3/4 oz Lime juice,0
 411,280,1.0,1 lf Mint (as garnish),1
 411,262,1.0,1 wdg Lime (as garnish),1
@@ -2072,36 +2072,36 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 412,94,480.0,16 parts Champagne,0
 412,24,3.0,3 dashes Angostura bitters,0
 413,72,75.0,2 1/2 oz Bourbon,0
-413,378,7.5,1/4 oz Simple syrup,0
+413,377,7.5,1/4 oz Simple syrup,0
 413,1,1.0,1 ds Absinthe,0
 413,329,2.0,2 ds Peychaud's Bitters,0
 413,290,1.0,1 ds Orange bitters,0
 414,75,30.0,1 oz Brandy,0
 414,52,30.0,1 oz Benedictine,0
 415,75,45.0,1 1/2 ounces brandy,0
-415,433,22.5,3/4 ounce yellow Chartreuse,0
+415,432,22.5,3/4 ounce yellow Chartreuse,0
 415,244,22.5,3/4 ounce lemon juice,0
 416,75,\N,Brandy,0
-416,412,\N,Triple sec,0
+416,411,\N,Triple sec,0
 416,24,\N,Bitters,0
 416,94,1.0,Champagne (optional),1
 417,75,90.0,3 parts Brandy,0
-417,433,60.0,2 parts Yellow Chartreuse,0
+417,432,60.0,2 parts Yellow Chartreuse,0
 417,255,30.0,1 part Lillet,0
 417,294,30.0,1 part Orange Juice,0
 417,160,30.0,1 part Dubonnet,0
 418,75,90.0,3 parts Brandy,0
-418,433,60.0,2 parts Yellow Chartreuse,0
+418,432,60.0,2 parts Yellow Chartreuse,0
 418,255,30.0,1 part Lillet,0
 418,294,30.0,1 part Orange Juice,0
 418,160,30.0,1 part Dubonnet,0
 419,75,90.0,3 parts Brandy,0
-419,433,60.0,2 parts Yellow Chartreuse,0
+419,432,60.0,2 parts Yellow Chartreuse,0
 419,255,30.0,1 part Lillet,0
 419,294,30.0,1 part Orange Juice,0
 419,160,30.0,1 part Dubonnet,0
 420,75,90.0,3 parts Brandy,0
-420,433,60.0,2 parts Yellow Chartreuse,0
+420,432,60.0,2 parts Yellow Chartreuse,0
 420,255,30.0,1 part Lillet,0
 420,294,30.0,1 part Orange Juice,0
 420,160,30.0,1 part Dubonnet,0
@@ -2116,22 +2116,22 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 425,278,30.0,1 oz Mezcal,0
 425,14,30.0,"1 oz Amaro Abano, Luxardo",0
 425,244,22.5,3/4 oz Lemon juice,0
-425,378,22.5,3/4 oz Simple syrup,0
+425,377,22.5,3/4 oz Simple syrup,0
 425,24,2.0,"2 ds Bitters, Angostura",0
 425,329,2.0,2 ds Peychaud's Bitters,0
-425,389,1.0,"1 Strawberry (quartered, muddled)",0
+425,388,1.0,"1 Strawberry (quartered, muddled)",0
 426,24,22.5,"3/4 oz Bitters, Angostura",0
 426,186,22.5,"3/4 oz Ginger liqueur, Canton",0
 426,278,22.5,3/4 oz Mezcal (joven),0
 426,335,22.5,3/4 oz Pineapple juice,0
 426,248,1.0,1 twst Lemon peel,0
 427,278,45.0,1 1/2 oz Mezcal,0
-427,400,22.5,"3/4 oz Sweet vermouth, Carpano Punt e Mes",0
+427,399,22.5,"3/4 oz Sweet vermouth, Carpano Punt e Mes",0
 427,117,15.0,"1/2 oz Coffee liqueur, Galliano Ristretto",0
 427,100,1.0,1 ds Chocolate bitters,0
 428,360,45.0,1 1/2 oz Reposado Tequila,0
 428,278,15.0,"1/2 oz Mezcal, Del Maguey Vida",0
-428,400,15.0,"1/2 oz Sweet vermouth, Carpano Punt e Mes",0
+428,399,15.0,"1/2 oz Sweet vermouth, Carpano Punt e Mes",0
 428,18,15.0,1/2 oz Amaro Nardini,0
 428,283,5.0,1 t Nocino,0
 428,24,2.0,"2 ds Bitters, Bittermens Xocolatl Mole",0
@@ -2152,8 +2152,8 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 431,188,15.0,1/2 oz Ginger syrup (2:1 evaporated cane sugar to ,0
 432,72,22.5,"3/4 oz Bourbon, Buffalo Trace",0
 432,79,22.5,"3/4 oz Calvados, Berneroy (Fine)",0
-432,429,22.5,"3/4 oz Rum, Zacapa 23",0
-432,398,22.5,3/4 oz Swedish Punsch,0
+432,428,22.5,"3/4 oz Rum, Zacapa 23",0
+432,397,22.5,3/4 oz Swedish Punsch,0
 432,278,2.0,1 rinse Mezcal,0
 432,24,1.0,"1 ds Bitters, Bitter Truth Jerry Thomas' Own Decan",0
 432,248,1.0,"1 Lemon peel (garnish, flamed)",1
@@ -2161,32 +2161,32 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 433,21,22.5,3/4 oz Amontillado Sherry,0
 433,117,22.5,"3/4 oz Coffee liqueur, Galliano Ristretto",0
 433,72,15.0,"1/2 oz Bourbon, Elijah Craig",0
-433,425,15.0,"1/2 oz Whiskey, Laphroaig",0
+433,424,15.0,"1/2 oz Whiskey, Laphroaig",0
 433,248,1.0,1 twst Lemon peel,0
 434,373,35.0,3.5 cl (1 oz) Scotch whisky,0
 434,12,35.0,3.5 cl (1 oz) amaretto,0
 435,373,45.0,4.5 cl Scotch whisky,0
-435,400,45.0,4.5 cl red vermouth,0
+435,399,45.0,4.5 cl red vermouth,0
 435,52,3.0,3 dashes Benedictine,0
 435,248,\N,Lemon peel,0
 436,65,45.0,"1 1/2 oz Blended Scotch, Johnnie Walker",0
-436,412,15.0,"1/2 oz Orange liqueur, Grand Marnier",0
-436,400,15.0,1/2 oz Sweet vermouth,0
+436,411,15.0,"1/2 oz Orange liqueur, Grand Marnier",0
+436,399,15.0,1/2 oz Sweet vermouth,0
 436,260,15.0,1/2 oz Lime juice,0
 437,373,60.0,2 oz Scotch,0
-437,400,30.0,1 oz Sweet vermouth,0
+437,399,30.0,1 oz Sweet vermouth,0
 437,24,1.0,"1 ds Bitters, Angostura (or Peychaud's)",0
 437,270,1.0,1 Maraschino cherry (as garnish or),1
 437,248,1.0,1 twst Lemon peel (as garnish),1
 438,368,30.0,"1 oz Rye, Rittenhouse",0
-438,387,30.0,"1 oz St. Lucian Rum, Chairman's Reserve",0
+438,386,30.0,"1 oz St. Lucian Rum, Chairman's Reserve",0
 438,40,7.5,"1/4 oz Aromatized wine, Lillet Rouge",0
 438,3,2.0,2 ds Acid phosphate,0
 438,24,2.0,"2 ds Bitters, Angostura (original recipe called fo",0
-438,378,5.0,1 bsp Simple syrup,0
+438,377,5.0,1 bsp Simple syrup,0
 438,225,2.0,1 rinse Islay Scotch (This is not part of the orig,0
 439,65,45.0,1 1/2 oz Blended Scotch,0
-439,400,30.0,"1 oz Sweet vermouth, Martini & Rossi",0
+439,399,30.0,"1 oz Sweet vermouth, Martini & Rossi",0
 439,147,15.0,1/2 oz Jamaican rum,0
 439,290,2.0,2 ds Orange bitters,0
 440,217,37.5,1 1/4 oz Highland Scotch,0
@@ -2194,40 +2194,40 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 440,155,15.0,1/2 oz Drambuie,0
 440,24,3.0,"3 ds Bitters, Angostura",0
 441,180,30.0,1 measure gin,0
-441,400,15.0,1/2 measure sweet vermouth,0
+441,399,15.0,1/2 measure sweet vermouth,0
 441,294,15.0,1/2 measure orange juice,0
-441,412,7.5,1/4 measure orange curacao or triple sec,0
+441,411,7.5,1/4 measure orange curacao or triple sec,0
 442,22,45.0,1 1/2 oz Anejo rum,0
 442,158,22.5,3/4 oz Dry vermouth,0
-442,412,22.5,"3/4 oz Triple sec, Cointreau",0
+442,411,22.5,"3/4 oz Triple sec, Cointreau",0
 442,205,2.5,1/2 bsp Grenadine,0
 442,296,1.0,1 twst Orange peel (as garnish),1
-443,429,30.0,3 cl white rum,0
+443,428,30.0,3 cl white rum,0
 443,177,15.0,1.5 cl Galliano,0
-443,412,15.0,1.5 cl triple sec,0
+443,411,15.0,1.5 cl triple sec,0
 443,260,15.0,1.5 cl lime juice,0
 444,180,30.0,1 oz Gin,0
-444,400,30.0,1 oz Sweet vermouth,0
+444,399,30.0,1 oz Sweet vermouth,0
 444,213,30.0,"1 oz Herbal liqueur, Green Chartreuse",0
 444,290,1.0,1 ds Orange bitters,0
 444,270,1.0,1 Maraschino cherry (as garnish),1
 445,180,30.0,3 cl (6 parts) Gin,0
-445,400,15.0,1.5 cl (3 parts) Sweet Red Vermouth,0
+445,399,15.0,1.5 cl (3 parts) Sweet Red Vermouth,0
 445,158,10.0,1 cl (2 parts) Dry Vermouth,0
 445,294,15.0,1.5 cl (3 parts) Orange juice,0
 446,180,30.0,1 oz. Gin,0
 446,158,15.0,.5 oz. Dry vermouth,0
-446,400,15.0,.5 oz. Sweet vermouth,0
+446,399,15.0,.5 oz. Sweet vermouth,0
 446,280,\N,Mint sprig,0
 447,368,30.0,One part rye whiskey,0
 447,158,30.0,One part dry vermouth,0
 447,80,30.0,One part Campari,0
 448,78,30.0,1 oz Cachaca,0
-448,379,22.5,"3/4 oz Sloe gin, Plymouth",0
+448,378,22.5,"3/4 oz Sloe gin, Plymouth",0
 448,244,15.0,1/2 oz Lemon juice,0
 448,163,0.5,1/2 oz Egg white,0
 448,80,10.0,1/3 oz Campari,0
-448,378,10.0,1/3 oz Simple syrup,0
+448,377,10.0,1/3 oz Simple syrup,0
 448,195,2.0,2 ds Grapefruit bitters,0
 449,149,30.0,"1 oz Demerara Rum, El Dorado 5",0
 449,80,30.0,1 oz Campari,0
@@ -2237,14 +2237,14 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 449,32,1.0,1 sli Apple (as garnish),1
 450,368,20.0,"2/3 oz Rye, James E. Pepper",0
 450,118,20.0,2/3 oz Cognac,0
-450,400,15.0,"1/2 oz Sweet vermouth, Mancino Rosso Amaranto",0
+450,399,15.0,"1/2 oz Sweet vermouth, Mancino Rosso Amaranto",0
 450,80,10.0,1/3 oz Campari,0
 450,271,10.0,"1/3 oz Maraschino Liqueur, Luxardo",0
 450,41,10.0,1/3 oz Averna,0
 450,213,5.0,"1 t Herbal liqueur, Green Chartreuse",0
 450,248,1.0,1 twst Lemon peel (as garnish),1
 451,80,60.0,2 oz Campari,0
-451,400,30.0,"1 oz Sweet vermouth, Carpano Punt e Mes",0
+451,399,30.0,"1 oz Sweet vermouth, Carpano Punt e Mes",0
 451,271,5.0,"1 bsp Maraschino Liqueur, Luxardo",0
 451,225,5.0,"1 bsp Islay Scotch, Laphroaig",0
 451,372,0.5,1 pn Salt,0
@@ -2267,7 +2267,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 455,170,7.5,1/4 oz Espresso,0
 455,117,15.0,"1/2 oz Coffee liqueur, Tia maria",0
 455,12,7.5,"1/4 oz Amaretto, Disaronno",0
-455,400,7.5,"1/4 oz Sweet vermouth, Carpano Antica Formula",0
+455,399,7.5,"1/4 oz Sweet vermouth, Carpano Antica Formula",0
 455,296,1.0,1 twst Orange peel (as garnish),1
 456,12,15.0,"1/2 oz Amaretto, Disaronno",0
 456,98,15.0,1/2 oz Cherry Liqueur,0
@@ -2280,7 +2280,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 457,12,15.0,1/2 oz Amaretto,0
 457,24,5.0,"3 ds Bitters, Bogart's Bitters (or chocolate bitte",0
 457,248,1.0,1 Lemon peel,0
-458,406,60.0,"2 oz Tequila, Siete Leguas Reposado",0
+458,405,60.0,"2 oz Tequila, Siete Leguas Reposado",0
 458,12,7.5,1/4 oz Amaretto,0
 458,36,5.0,"1 t Apricot liqueur, Rothman & Winter Orchard Apri",0
 458,260,22.5,3/4 oz Lime juice,0
@@ -2298,13 +2298,13 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 459,248,1.0,1 twst Lemon zest,0
 460,49,22.5,"3/4 oz Batavia Arrack, Van Oosten",0
 460,147,22.5,"3/4 oz Jamaican rum, Smith & Cross",0
-460,412,22.5,"3/4 oz Triple sec, Combier L'Original Liqueur D'Or",0
+460,411,22.5,"3/4 oz Triple sec, Combier L'Original Liqueur D'Or",0
 460,12,22.5,3/4 oz Amaretto,0
 460,260,22.5,3/4 oz Lime juice,0
 460,24,2.0,"2 ds Bitters, Fee Brothers Whiskey Barrel Aged (as",0
 461,360,30.0,1 oz Reposado Tequila,0
 461,52,15.0,1/2 oz Benedictine,0
-461,400,15.0,1/2 oz Sweet vermouth,0
+461,399,15.0,1/2 oz Sweet vermouth,0
 461,329,1.0,1 ds Peychaud's Bitters,0
 461,117,2.0,"1 rinse Coffee liqueur, Galliano Ristretto",0
 461,296,1.0,1 twst Orange peel (as garnish),1
@@ -2316,11 +2316,11 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 462,296,1.0,1 twst Orange peel (express oil),0
 463,368,30.0,1 oz Rye,0
 463,118,30.0,1 oz Cognac,0
-463,400,30.0,1 oz Sweet vermouth,0
+463,399,30.0,1 oz Sweet vermouth,0
 463,117,15.0,"1/2 oz Coffee liqueur, Bittermens New Orleans Coff",0
 463,329,2.0,2 ds Peychaud's Bitters,0
 463,24,0.3,"6 dr Bitters, Bittermens Xocolatl Mole",0
-464,384,60.0,2 oz Spanish brandy,0
+464,383,60.0,2 oz Spanish brandy,0
 464,172,7.5,1/4 oz Fernet Branca,0
 464,117,7.5,1/4 oz Coffee liqueur,0
 464,82,5.0,1 bsp Cane syrup,0
@@ -2329,7 +2329,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 465,94,90.0,9cl Champagne,0
 465,118,10.0,1cl Cognac,0
 465,24,2.0,2 dashes Angostura bitters,0
-465,395,1.0,1 Sugar cube,0
+465,394,1.0,1 Sugar cube,0
 466,119,30.0,1 oz Cognac VSOP,0
 466,219,15.0,1/2 oz Honey syrup,0
 466,244,15.0,1/2 oz Lemon juice,0
@@ -2339,14 +2339,14 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 467,188,15.0,1/2 oz Ginger syrup,0
 467,260,15.0,1/2 oz Lime juice,0
 467,94,90.0,3 oz Champagne,0
-467,389,1.0,1 Strawberry (as garnish),1
+467,388,1.0,1 Strawberry (as garnish),1
 468,1,45.0,1 1/2 oz Absinthe,0
 468,94,135.0,4 1/2 oz Champagne (Very cold),0
 469,351,\N,prosecco,0
 469,165,\N,elderflower or lemon balm syrup,0
-469,380,90.0,seltzer or sparkling water,0
+469,379,90.0,seltzer or sparkling water,0
 470,249,80.0,1/3 c Lemon sorbet,0
-470,421,30.0,1 oz Vodka,0
+470,420,30.0,1 oz Vodka,0
 470,351,90.0,3 oz Prosecco,0
 471,285,180.0,"6 oz Old Tom Gin, Ransom",0
 471,118,180.0,6 oz Cognac,0
@@ -2364,13 +2364,13 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 472,110,0.5,1 pn Cocoa powder (as garnish),1
 473,351,90.0,3 oz Prosecco,0
 473,143,37.5,1 1/4 oz Cynar,0
-473,400,37.5,"1 1/4 oz Sweet vermouth, Martini & Rossi",0
+473,399,37.5,"1 1/4 oz Sweet vermouth, Martini & Rossi",0
 473,271,7.5,"1/4 oz Maraschino Liqueur, Luxardo",0
 473,297,1.0,1 sli Orange,0
 474,351,60.0,2 oz Prosecco,0
 474,143,30.0,1 oz Cynar,0
 474,25,10.0,2 t Aperol,0
-474,380,15.0,1 spl Soda water,0
+474,379,15.0,1 spl Soda water,0
 474,251,1.0,1 sli Lemon,0
 475,72,30.0,"1 oz Bourbon, Bulleit",0
 475,171,22.5,"3/4 oz Falernum, Velvet Falernum",0
@@ -2381,32 +2381,32 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 476,359,30.0,One part red wine,0
 476,120,30.0,One part cola or another carbonated soft drink,0
 477,359,30.0,One part red wine,0
-477,381,30.0,One part soft drink,0
-478,385,75.0,"2 1/2 oz Sparkling Sake, Zipang",0
+477,380,30.0,One part soft drink,0
+478,384,75.0,"2 1/2 oz Sparkling Sake, Zipang",0
 478,311,30.0,1 oz Passion fruit puree,0
 478,186,15.0,1/2 oz Ginger liqueur,0
 478,348,15.0,"1/2 oz Plum wine, Gekkeikan",0
 479,368,45.0,"1 1/2 oz Rye, Dad's Hat",0
 479,40,30.0,"1 oz Aromatized wine, Lillet Rose",0
-479,422,15.0,"1/2 oz Walnut Liqueur, Nux Alpina",0
+479,421,15.0,"1/2 oz Walnut Liqueur, Nux Alpina",0
 479,210,5.0,1 bsp Hazelnut orgeat,0
 479,24,1.0,"1 ds Bitters, Urban Moonshine original",0
-480,429,45.0,"1 1/2 oz Light rum, Banks 5 Island",0
+480,428,45.0,"1 1/2 oz Light rum, Banks 5 Island",0
 480,40,15.0,"1/2 oz Aromatized wine, Lillet Blanc",0
 480,197,15.0,1/2 oz Grapefruit juice,0
 480,244,15.0,1/2 oz Lemon juice,0
 480,295,5.0,1 bsp Orange marmalade,0
 480,1,2.0,"1 rinse Absinthe, Kubler",0
-481,430,360.0,"12 oz White wine (Rhine, Dry)",0
+481,429,360.0,"12 oz White wine (Rhine, Dry)",0
 481,235,45.0,1 1/2 oz Kirschwasser,0
-481,389,3.75,"3 T Strawberry (sugared, crushed and chilled)",0
+481,388,3.75,"3 T Strawberry (sugared, crushed and chilled)",0
 481,280,1.0,1 spg Mint,0
 482,189,\N,Glass of beer,0
 482,205,1.0,Grenadine (to taste),1
 483,51,473.0,1 pint (~16 parts) beer,0
 483,371,45.0,1 shot (1.5 parts) sake,0
 484,51,300.0,10 parts beer,0
-484,421,30.0,1 part vodka (Ratio varies according to taste.),1
+484,420,30.0,1 part vodka (Ratio varies according to taste.),1
 485,180,30.0,1 oz Gin (Hendrick's preferred),0
 485,167,15.0,"1 spl Elderflower liqueur, St. Germain",0
 485,183,90.0,3 oz Ginger beer (Gosling's preferred),0
@@ -2419,24 +2419,24 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 487,241,0.36,1 part lemon or lime juice,0
 487,205,15.0,1/2 part grenadine,0
 488,180,45.0,1 1/2 ounces gin[1],0
-488,412,22.5,3/4 ounce orange curacao,0
+488,411,22.5,3/4 ounce orange curacao,0
 488,260,5.0,1 teaspoon lime juice,0
 488,24,1.0,Dash bitters,0
 488,290,1.0,Dash orange bitters,0
 489,180,45.0,1.5 oz gin (6 parts),0
 489,197,10.0,2 tsp grapefruit juice (2 parts),0
 489,244,5.0,1 tsp lemon juice (1 part),0
-489,433,5.0,1 tsp yellow chartreuse (1 part)[1],0
+489,432,5.0,1 tsp yellow chartreuse (1 part)[1],0
 490,75,90.0,3 parts Brandy,0
-490,433,60.0,2 parts Yellow Chartreuse,0
+490,432,60.0,2 parts Yellow Chartreuse,0
 490,255,30.0,1 part Lillet,0
 490,294,30.0,1 part Orange Juice,0
 490,160,30.0,1 part Dubonnet,0
 491,180,180.0,6 parts Gin,0
-491,400,90.0,3 parts Sweet Red Vermouth,0
+491,399,90.0,3 parts Sweet Red Vermouth,0
 491,158,90.0,3 parts Dry Vermouth,0
 491,335,120.0,4 parts Pineapple juice,0
-492,429,60.0,"1 oz Rum, Pusser's (British Navy) + 1 oz Rum, Puss",0
+492,428,60.0,"1 oz Rum, Pusser's (British Navy) + 1 oz Rum, Puss",0
 492,335,60.0,2 oz Pineapple juice,0
 492,294,60.0,2 oz Orange juice,0
 492,111,15.0,"1/2 oz Coconut cream, Coco Lopez",0
@@ -2448,16 +2448,16 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 493,294,150.0,5oz orange juice,0
 493,54,60.0,2oz. Bermuda falernum,0
 493,24,6.0,6 dashes Angostura Bitters,0
-494,429,150.0,5 parts white rum,0
+494,428,150.0,5 parts white rum,0
 494,111,90.0,3 parts coconut cream,0
 494,335,150.0,5 parts fresh pineapple juice,0
 495,335,1000.0,1 liter pineapple juice,0
 495,88,750.0,"1 bottle, 0.75 liter of Cava",0
-495,425,240.0,1 cup whiskey,0
-495,412,240.0,1 cup cointreau (triplesec),0
-496,421,\N,Vodka,0
+495,424,240.0,1 cup whiskey,0
+495,411,240.0,1 cup cointreau (triplesec),0
+496,420,\N,Vodka,0
 496,125,\N,Cranberry juice,0
-497,421,60.0,2 parts (1 oz) Vodka,0
+497,420,60.0,2 parts (1 oz) Vodka,0
 497,320,30.0,1 part (.5 oz) Peach Schnapps,0
 497,125,120.0,4 parts (2 oz) Cranberry juice,0
 498,345,45.0,"1 1/2 oz Pisco, Kappa",0
@@ -2465,39 +2465,39 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 498,244,15.0,1/2 oz Lemon juice,0
 498,150,22.5,3/4 oz Demerara syrup (2:1),0
 498,369,3.0,3 lf Sage,0
-498,380,60.0,"2 oz Club soda, Fever Tree",0
+498,379,60.0,"2 oz Club soda, Fever Tree",0
 498,370,1.0,1 spg Sage (as garnish),1
 499,80,30.0,1 oz Campari,0
 499,172,15.0,1/2 oz Fernet Branca,0
 499,125,15.0,1/2 oz Cranberry juice,0
 499,197,22.5,3/4 oz Grapefruit juice,0
-499,378,7.5,1/4 oz Simple syrup,0
+499,377,7.5,1/4 oz Simple syrup,0
 499,94,60.0,2 oz Champagne,0
-500,412,45.0,"1 1/2 oz Orange liqueur, Grand Marnier",0
+500,411,45.0,"1 1/2 oz Orange liqueur, Grand Marnier",0
 500,125,45.0,1 1/2 oz Cranberry juice,0
 500,244,15.0,1/2 oz Lemon juice,0
-500,378,15.0,1/2 oz Simple syrup,0
+500,377,15.0,1/2 oz Simple syrup,0
 500,367,2.0,"2 spg Rosemary (one muddled, one as garnish)",1
-501,429,45.0,"1 1/2 oz Rum, Appleton Reserve",0
+501,428,45.0,"1 1/2 oz Rum, Appleton Reserve",0
 501,36,15.0,"1/2 oz Apricot liqueur, Rothman & Winter",0
 501,188,15.0,1/2 oz Ginger syrup,0
 501,260,15.0,1/2 oz Lime juice,0
 501,123,6.0,6 Cranberry,0
 501,296,1.0,1 twst Orange peel (Garnish),1
 501,125,15.0,1/2 oz Cranberry juice (Optional),1
-502,421,30.0,1 oz vodka,0
+502,420,30.0,1 oz vodka,0
 502,213,15.0,1/2 oz herbal liqueur (traditionally elderflower c,0
 502,197,15.0,1/2 oz grapefruit juice,0
 502,244,15.0,1/2 oz lemon juice,0
-502,378,15.0,1/2 oz Simple syrup,0
+502,377,15.0,1/2 oz Simple syrup,0
 503,39,45.0,"1 1/2 oz Armagnac, Tariquet Bas Armagnac VS",0
-503,414,30.0,"1 oz Umeshu, Kamoizumi Ume Shu",0
+503,413,30.0,"1 oz Umeshu, Kamoizumi Ume Shu",0
 503,25,15.0,1/2 oz Aperol,0
 503,197,5.0,1 bsp Grapefruit juice,0
 503,296,1.0,1 twst Orange peel (as garnish),1
 504,180,45.0,"1 1/2 oz Gin, Tanqueray 10",0
 504,40,22.5,"3/4 oz Aromatized wine, Lillet Rose",0
-504,412,15.0,1/2 oz Curacao,0
+504,411,15.0,1/2 oz Curacao,0
 504,197,30.0,1 oz Grapefruit juice,0
 504,260,15.0,1/2 oz Lime juice,0
 504,199,1.0,1 twst Grapefruit peel (as garnish),1
@@ -2519,7 +2519,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 507,171,15.0,1/2 oz Falernum,0
 507,16,15.0,1/2 oz Amaro Meletti,0
 507,280,1.0,1 spg Mint (as garnish),1
-508,429,45.0,"1 1/2 oz Rum, St. Teresa",0
+508,428,45.0,"1 1/2 oz Rum, St. Teresa",0
 508,143,15.0,1/2 oz Cynar,0
 508,10,15.0,1/2 oz Allspice Dram,0
 508,260,15.0,1/2 oz Lime juice,0
@@ -2527,7 +2527,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 508,183,60.0,2 oz Ginger beer,0
 509,172,15.0,1/2 oz Fernet Branca,0
 509,260,30.0,1 oz Lime juice,0
-509,378,15.0,1/2 oz Simple syrup (sage-peppercorn infused),0
+509,377,15.0,1/2 oz Simple syrup (sage-peppercorn infused),0
 509,183,30.0,1 oz Ginger beer (Reed's),0
 509,285,45.0,1 1/2 oz Old Tom Gin,0
 510,368,60.0,2 oz Rye,0
@@ -2535,13 +2535,13 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 510,260,22.5,3/4 oz Lime juice,0
 510,183,90.0,3 oz Ginger beer (top with),0
 510,24,2.0,"2 ds Bitters, Angostura (as float)",0
-511,406,30.0,One part tequila,0
+511,405,30.0,One part tequila,0
 511,247,30.0,"One part 7 Up, ginger ale, Sprite, or Mountain Dew",0
 512,180,45.0,1 1/2 oz Gin (earl grey infused),0
 512,40,30.0,"1 oz Aromatized wine, Lillet Blanc",0
 512,244,15.0,1/2 oz Lemon juice,0
 512,182,30.0,1 oz Ginger ale (to top),0
-513,406,30.0,1 oz Blanco tequila,0
+513,405,30.0,1 oz Blanco tequila,0
 513,260,15.0,1/2 oz Lime juice (from 1/2 a lime),0
 513,87,15.0,1/2 oz Cassis,0
 513,182,120.0,4 oz Ginger ale,0
@@ -2549,7 +2549,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 514,80,15.0,1/2 oz Campari,0
 514,260,15.0,1/2 oz Lime juice,0
 514,197,15.0,1/2 oz Grapefruit juice,0
-514,378,15.0,1/2 oz Simple syrup,0
+514,377,15.0,1/2 oz Simple syrup,0
 514,182,60.0,2 oz Ginger ale,0
 514,187,1.0,"1 sli Ginger (crystallized, as garnish)",1
 515,345,60.0,2 oz Pisco (Peruvian),0
@@ -2569,15 +2569,15 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 517,284,1.0,1 ds Nutmeg (Garnish),1
 518,368,60.0,"2 oz Rye, Old Overholt",0
 518,244,30.0,1 oz Lemon juice,0
-518,393,5.0,1 t Sugar,0
+518,392,5.0,1 t Sugar,0
 518,1,7.5,"1/4 oz Absinthe, Kubler",0
 518,163,1.0,1 oz Egg white,0
 518,182,60.0,2 oz Ginger ale,0
 518,24,0.25,"5 dr Bitters, Angostura",0
-519,421,60.0,2 oz Vodka,0
+519,420,60.0,2 oz Vodka,0
 519,260,15.0,1/2 oz Lime juice,0
 519,171,7.5,"1/4 oz Falernum, B.G. Reynolds",0
-519,378,7.5,1/4 oz Simple syrup,0
+519,377,7.5,1/4 oz Simple syrup,0
 519,182,22.5,3/4 oz Ginger ale,0
 519,4,1.25,1/4 t Activated Charcoal (food grade),0
 519,262,1.0,"1 sli Lime (wheel, as garnish)",1
@@ -2586,69 +2586,69 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 520,167,30.0,"1 oz Elderflower liqueur, St. Germain",0
 520,244,15.0,1/2 oz Lemon juice,0
 520,243,2.0,2 ds Lemon bitters (optional),1
-520,410,120.0,"4 oz Tonic water (Thomas Henry, to top)",0
+520,409,120.0,"4 oz Tonic water (Thomas Henry, to top)",0
 520,248,1.0,1 twst Lemon zest (for garnish),1
 521,180,45.0,"1 1/2 oz Gin, Oxley",0
 521,325,15.0,1/2 oz Pear liqueur,0
 521,260,15.0,1/2 oz Lime juice,0
 521,10,7.5,"1/4 oz Allspice Dram, St. Elizabeth",0
-521,410,90.0,"3 oz Tonic water, Fever Tree",0
+521,409,90.0,"3 oz Tonic water, Fever Tree",0
 521,298,1.0,1 wdg Orange (as garnish),1
 522,180,26.25,"7/8 oz Gin, Beefeater 24",0
 522,50,26.25,7/8 oz Becherovka,0
 522,24,3.0,"3 ds Bitters, Dr Adam Elmegirab's Teapot Bitters",0
-522,410,101.25,3 3/8 oz Tonic water,0
+522,409,101.25,3 3/8 oz Tonic water,0
 522,248,1.0,1 twst Lemon peel,0
 523,38,30.0,"1 oz Aquavit, Aalborg (Taffel)",0
 523,328,20.0,2/3 oz Pedro Ximenez Sherry (Coffee infused),0
 523,290,1.0,1 ds Orange bitters,0
-523,410,50.0,"1 2/3 oz Tonic water, Fever Tree",0
+523,409,50.0,"1 2/3 oz Tonic water, Fever Tree",0
 523,296,1.0,1 twst Orange peel,0
-524,400,45.0,1 1/2 oz Sweet vermouth,0
+524,399,45.0,1 1/2 oz Sweet vermouth,0
 524,65,30.0,"1 oz Blended Scotch, Famous Grouse",0
-524,412,15.0,1/2 oz Curacao,0
-524,410,60.0,2 oz Tonic water,0
-525,406,45.0,1 1/2 oz Tequila,0
+524,411,15.0,1/2 oz Curacao,0
+524,409,60.0,2 oz Tonic water,0
+525,405,45.0,1 1/2 oz Tequila,0
 525,244,15.0,1/2 oz Lemon juice,0
-525,393,1.25,1/4 t Sugar,0
+525,392,1.25,1/4 t Sugar,0
 525,24,1.0,1 ds Bitters,0
-525,410,120.0,4 oz Tonic water,0
+525,409,120.0,4 oz Tonic water,0
 525,262,1.0,1 sli Lime (for garnish),1
 526,86,45.0,1 1/2 oz Cardamaro,0
 526,40,22.5,"3/4 oz Aromatized wine, Cocchi Americano",0
 526,20,7.5,1/4 oz Amaro Sibilla,0
-526,410,60.0,2 oz Tonic water,0
+526,409,60.0,2 oz Tonic water,0
 526,296,1.0,1 twst Orange peel,0
 527,331,45.0,1 1/2 oz Pimm's No. 1 Cup,0
 527,143,15.0,1/2 oz Cynar,0
-527,410,90.0,3 oz Tonic water,0
+527,409,90.0,3 oz Tonic water,0
 527,140,2.0,"2 sli Cucumber (1 crosswise for muddling, one cut ",1
 527,251,1.0,1 sli Lemon (as garnish),1
 527,262,1.0,1 sli Lime (as garnish),1
-528,428,30.0,1 oz White port,0
-528,396,30.0,1 oz Suze,0
+528,427,30.0,1 oz White port,0
+528,395,30.0,1 oz Suze,0
 528,244,30.0,1 oz Lemon juice,0
-528,378,22.5,3/4 oz Simple syrup,0
+528,377,22.5,3/4 oz Simple syrup,0
 528,329,2.0,2 ds Peychaud's Bitters,0
-528,410,60.0,2 oz Tonic water,0
+528,409,60.0,2 oz Tonic water,0
 528,200,0.5,1/2 sli Grapefruit (as garnish),1
 529,214,30.0,One part Herbsaint,0
-529,380,30.0,One part soda water,0
-529,378,2.5,Half teaspoon simple syrup or sugar,0
+529,379,30.0,One part soda water,0
+529,377,2.5,Half teaspoon simple syrup or sugar,0
 530,214,30.0,One part Herbsaint,0
-530,380,30.0,One part soda water,0
-530,378,2.5,Half teaspoon simple syrup or sugar,0
+530,379,30.0,One part soda water,0
+530,377,2.5,Half teaspoon simple syrup or sugar,0
 531,41,45.0,1 1/2 oz Averna,0
 531,143,15.0,1/2 oz Cynar,0
-531,412,22.5,"3/4 oz Triple sec, Cointreau",0
+531,411,22.5,"3/4 oz Triple sec, Cointreau",0
 531,260,22.5,3/4 oz Lime juice,0
-531,380,60.0,2 oz Soda water (to top),0
+531,379,60.0,2 oz Soda water (to top),0
 531,297,1.0,"1 sli Orange (wheel, as garnish)",1
 532,80,45.0,1 1/2 oz Campari,0
-532,429,22.5,"3/4 oz Light rum (white, Cuban-style)",0
+532,428,22.5,"3/4 oz Light rum (white, Cuban-style)",0
 532,260,22.5,3/4 oz Lime juice,0
-532,412,7.5,"1/4 oz Triple sec, Cointreau",0
-532,380,30.0,1 oz Soda water (to top),0
+532,411,7.5,"1/4 oz Triple sec, Cointreau",0
+532,379,30.0,1 oz Soda water (to top),0
 533,180,45.0,1 1/2 oz Gin,0
 533,40,22.5,"3/4 oz Aromatized wine, Lillet Rouge",0
 533,62,15.0,1/2 oz Blackberry syrup (blackberry-lime syrup),0
@@ -2656,19 +2656,19 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 533,376,3.0,3 lf Shiso,0
 533,61,3.0,3 Blackberry,0
 533,258,2.0,2 ds Lime bitters,0
-533,380,30.0,1 oz Soda water,0
-534,406,45.0,"1 1/2 oz Tequila, Milagro Silver",0
-534,412,30.0,"1 oz Orange liqueur, Combier L'Original Liqueur D'",0
+533,379,30.0,1 oz Soda water,0
+534,405,45.0,"1 1/2 oz Tequila, Milagro Silver",0
+534,411,30.0,"1 oz Orange liqueur, Combier L'Original Liqueur D'",0
 534,25,15.0,1/2 oz Aperol,0
 534,260,22.5,3/4 oz Lime juice,0
 534,199,1.0,1 twst Grapefruit peel,0
-534,380,60.0,2 oz Soda water,0
+534,379,60.0,2 oz Soda water,0
 535,23,60.0,"2 oz Anejo tequila, Don Julio Anejo",0
 535,21,15.0,1/2 oz Amontillado Sherry,0
 535,300,15.0,1/2 oz Orgeat,0
 535,260,7.5,1/4 oz Lime juice,0
 535,24,2.0,"1 ds Bitters, Boker's + 1 ds Bitters, Bittermens X",0
-536,420,60.0,"2 oz Venezuelan rum, Santa Teresa 1796",0
+536,419,60.0,"2 oz Venezuelan rum, Santa Teresa 1796",0
 536,38,22.5,"3/4 oz Aquavit, Krogstad",0
 536,328,22.5,3/4 oz Pedro Ximenez Sherry,0
 536,24,2.0,"2 ds Bitters, Bittermens Xocolatl Mole",0
@@ -2676,7 +2676,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 537,180,30.0,3 cl. gin,0
 537,205,4.0,4 dashes grenadine,0
 537,163,1.0,1 egg white,0
-538,429,45.0,4.5 cl (3 parts) rum (preferably white rum),0
+538,428,45.0,4.5 cl (3 parts) rum (preferably white rum),0
 538,85,90.0,9 cl (6 parts) carbonated lime soda,0
 538,252,40.0,4 cl (2 parts) lemonade,0
 538,207,40.0,4 cl (2 parts) guava nectar,0
@@ -2685,17 +2685,17 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 539,162,1.0,One raw egg (or egg yolk only),0
 539,371,180.0,3/4 cup (200 cc) sake,0
 539,218,1.0,Honey or sugar to taste,1
-540,406,50.0,5 cl tequila,0
-540,409,70.0,7 cl tomato juice,0
+540,405,50.0,5 cl tequila,0
+540,408,70.0,7 cl tomato juice,0
 540,294,30.0,3 cl fresh orange juice,0
 540,260,10.0,1 cl fresh lime juice,0
 540,108,5.0,1 teaspoon clear honey,0
 540,288,0.5,Half slice onion finely chopped,0
 540,358,2.0,Few slices fresh red hot chili pepper,0
-540,432,0.1,Few drops of Worcestershire Sauce,0
+540,431,0.1,Few drops of Worcestershire Sauce,0
 540,372,\N,Salt,0
 541,368,22.5,3/4 oz Rye,0
-541,396,22.5,3/4 oz Suze,0
+541,395,22.5,3/4 oz Suze,0
 541,244,22.5,3/4 oz Lemon juice,0
 541,219,15.0,1/2 oz Honey syrup (2:1),0
 542,180,45.0,1 1/2 oz Gin,0
@@ -2727,19 +2727,19 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 547,147,37.5,"1 oz Jamaican rum, Appleton 12 + 1/4 oz Jamaican r",0
 547,335,22.5,3/4 oz Pineapple juice,0
 547,80,22.5,3/4 oz Campari,0
-547,400,22.5,"3/4 oz Sweet vermouth, Cinzano",0
+547,399,22.5,"3/4 oz Sweet vermouth, Cinzano",0
 547,111,22.5,3/4 oz Coconut cream,0
 548,297,1.0,1 sli Orange (half wheel),0
-548,389,0.5,1/2 Strawberry,0
+548,388,0.5,1/2 Strawberry,0
 548,21,45.0,"1 1/2 oz Amontillado Sherry, Lustau",0
 548,13,15.0,"1/2 oz Amaro, Amaro di Angostura",0
 548,363,7.5,"1/4 oz Rhum Agricole, La Favorite Ambre",0
-548,412,5.0,"1 t Curacao, Pierre Ferrand Dry Curacao",0
+548,411,5.0,"1 t Curacao, Pierre Ferrand Dry Curacao",0
 548,111,15.0,"1/2 oz Coconut cream, Coco Lopez",0
 548,24,1.0,"1 ds Bitters, Angostura",0
-549,429,60.0,"2 oz Rum, Bacardi",0
+549,428,60.0,"2 oz Rum, Bacardi",0
 549,129,45.0,1 1/2 oz Creme de Banane,0
-549,436,22.5,3/4 oz Zucca,0
+549,435,22.5,3/4 oz Zucca,0
 549,300,30.0,1 oz Orgeat,0
 549,150,22.5,3/4 oz Demerara syrup,0
 549,111,90.0,3 oz Coconut cream,0
@@ -2751,13 +2751,13 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 550,244,10.0,2 t Lemon juice,0
 550,163,0.5,1/2 Egg white,0
 550,102,8.0,8 lf Cilantro,0
-551,429,22.5,"3/4 oz Rum, Smith & Cross",0
+551,428,22.5,"3/4 oz Rum, Smith & Cross",0
 551,213,22.5,"3/4 oz Herbal liqueur, Green Chartreuse",0
 551,300,22.5,3/4 oz Orgeat,0
 551,260,22.5,3/4 oz Lime juice,0
 551,163,1.0,1 ? Egg white,0
 551,329,2.0,2 ds Peychaud's Bitters,0
-552,405,60.0,"2 oz Tennessee whiskey, Gentleman Jack",0
+552,404,60.0,"2 oz Tennessee whiskey, Gentleman Jack",0
 552,37,5.0,1 t Apricot preserves,0
 552,244,22.5,3/4 oz Lemon juice,0
 552,294,15.0,1/2 oz Orange juice (Cara Cara),0
@@ -2767,15 +2767,15 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 552,270,3.0,3 Cherry (as garnsh),0
 553,368,45.0,1 1/2 oz Rye,0
 553,79,15.0,1/2 oz Calvados,0
-553,382,15.0,1/2 oz Sorel liqueur,0
+553,381,15.0,1/2 oz Sorel liqueur,0
 553,244,15.0,1/2 oz Lemon juice,0
 553,269,5.0,1 t Maple syrup (heaped),0
 553,163,1.0,1 Egg white,0
 553,24,0.15,"3 dr Bitters, Brooklyn Hemispherical Bitters Black",0
 553,74,2.0,2 Brandied cherry (as garnish; 2-3),1
-554,389,2.0,2 Strawberry (2 or 3 strawberries),0
+554,388,2.0,2 Strawberry (2 or 3 strawberries),0
 554,180,30.0,1 oz Gin,0
-554,400,30.0,1 oz Sweet vermouth,0
+554,399,30.0,1 oz Sweet vermouth,0
 554,158,30.0,1 oz Dry vermouth,0
 554,271,15.0,1/2 oz Maraschino Liqueur,0
 555,285,52.5,"1 3/4 oz Old Tom Gin, Hayman's",0
@@ -2784,43 +2784,43 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 555,47,7.5,"1/4 oz Basil eau de vie, St. George Aqua Perfecta",0
 555,315,2.0,"2 ds Peach bitters, Fee Brothers Peach",0
 555,248,1.0,1 twst Lemon peel (expressed and discarded),0
-556,389,2.0,2 Strawberry,0
+556,388,2.0,2 Strawberry,0
 556,188,15.0,1/2 oz Ginger syrup,0
 556,218,7.5,1/4 oz Honey,0
 556,368,60.0,2 oz Rye,0
 556,260,30.0,1 oz Lime juice,0
 556,361,2.0,2 ds Rhubarb bitters,0
-556,380,30.0,1 oz Soda water (to top),0
+556,379,30.0,1 oz Soda water (to top),0
 556,46,1.0,1 lf Basil (as garnish),1
 557,213,41.25,"1 3/8 oz Herbal liqueur, Green Chartreuse",0
 557,167,15.0,"1/2 oz Elderflower liqueur, St. Germain",0
 557,260,26.25,7/8 oz Lime juice,0
-557,378,5.0,1 t Simple syrup,0
+557,377,5.0,1 t Simple syrup,0
 557,1,2.0,2 ds Absinthe,0
 557,46,3.0,3 lf Basil,0
 557,163,0.5,1/2 ? Egg white,0
-558,429,90.0,3 oz Rum,0
+558,428,90.0,3 oz Rum,0
 558,280,4.0,4 lf Mint,0
 558,46,4.0,4 lf Basil,0
 558,262,5.0,5 sli Lime,0
-558,393,15.0,1 T Sugar,0
-559,423,120.0,1/2 c Water,0
+558,392,15.0,1 T Sugar,0
+559,422,120.0,1/2 c Water,0
 559,46,72.0,1 1/2 c Basil,0
 559,76,10.0,2 t Brown sugar (light),0
 559,260,20.0,1 t Lime juice + 1/2 oz Lime juice,0
-559,429,60.0,2 oz Light rum,0
+559,428,60.0,2 oz Light rum,0
 559,48,1.0,1 spg Basil (as garnish),1
 559,262,1.0,1 wdg Lime (as garnish),1
 560,1,30.0,"1 oz Absinthe, Pernod",0
-560,378,30.0,1 oz Simple syrup,0
+560,377,30.0,1 oz Simple syrup,0
 560,260,30.0,1 oz Lime juice,0
-560,423,120.0,4 oz Water (chilled),0
+560,422,120.0,4 oz Water (chilled),0
 560,140,3.0,3 sli Cucumber,0
 561,338,2.0,2 sli Pineapple,0
 561,229,1.0,"1 sli Jalapeno (1-3, including seeds, to taste)",1
 561,180,60.0,"2 oz Gin, Fords",0
 561,260,15.0,1/2 oz Lime juice,0
-561,378,7.5,1/4 oz Simple syrup,0
+561,377,7.5,1/4 oz Simple syrup,0
 561,183,30.0,"1 oz Ginger beer, Barritt's (to top)",0
 561,140,1.0,1 sli Cucumber (as garnish),1
 562,174,135.0,4 1/2 oz Fino sherry (or Manzanilla),0
@@ -2835,7 +2835,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 564,118,45.0,"1 1/2 oz Cognac, Hine",0
 564,183,30.0,1 oz Ginger beer,0
 564,260,22.5,3/4 oz Lime juice,0
-564,378,22.5,3/4 oz Simple syrup,0
+564,377,22.5,3/4 oz Simple syrup,0
 564,171,7.5,"1/4 oz Falernum, Velvet Falernum",0
 564,140,4.0,4 sli Cucumber,0
 564,280,9.0,8 lf Mint (6-8) + 1 spg Mint (as garnish),0
@@ -2843,7 +2843,7 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 565,25,22.5,3/4 oz Aperol,0
 565,140,2.0,2 sli Cucumber,0
 565,248,1.0,1 twst Lemon peel (as garnish),1
-566,406,50.0,"1 2/3 oz Tequila, El Jimador (Chile del arbol infu",0
+566,405,50.0,"1 2/3 oz Tequila, El Jimador (Chile del arbol infu",0
 566,260,20.0,2/3 oz Lime juice,0
 566,5,20.0,2/3 oz Agave syrup,0
 566,121,15.0,15 lf Coriander,0
@@ -2859,9 +2859,9 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 568,260,22.5,3/4 oz Lime juice,0
 568,329,3.0,3 ds Peychaud's Bitters,0
 569,180,37.5,"1 1/4 oz Gin, North Shore #6",0
-569,412,22.5,"3/4 oz Orange liqueur, Grand Marnier",0
+569,411,22.5,"3/4 oz Orange liqueur, Grand Marnier",0
 569,244,20.0,2/3 oz Lemon juice,0
-569,378,10.0,1/3 oz Simple syrup,0
+569,377,10.0,1/3 oz Simple syrup,0
 569,319,22.5,3/4 oz Peach puree,0
 569,9,45.0,1 1/2 oz Ale (Medium bodied),0
 570,64,45.0,"1 1/2 oz Blended rum, Denizen",0
@@ -2877,9 +2877,9 @@ drink_id,ingredient_id,quantity,display_measure,is_optional
 571,317,30.0,1 oz Peach liqueur,0
 571,244,30.0,1 oz Lemon juice,0
 571,269,22.5,3/4 oz Maple syrup,0
-571,404,60.0,"2 oz Tea, Lapsang Souchong (2-3 oz, chilled)",0
+571,403,60.0,"2 oz Tea, Lapsang Souchong (2-3 oz, chilled)",0
 571,314,1.0,1 Peach,0
-571,415,0.1,2 dr Vanilla extract,0
+571,414,0.1,2 dr Vanilla extract,0
 572,34,45.0,1 1/2 oz Applejack,0
 572,244,15.0,1/2 oz Lemon juice,0
 572,317,30.0,1 oz Peach liqueur,0

@@ -78,21 +78,21 @@ ingredient_id,product_barcode,product_name,kcal_per_100,sugar_g_per_100,carbs_g_
 343,5053947928697,Pink grapefruit juice,38.0,7.6,8.5,4,2026-12-07 22:52:42
 356,5900397737594,Raspberry Syrup,311.0,78.0,78.0,4,2026-12-07 22:52:55
 363,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
-383,20304096,sour Mix,342.0,53.2,78.7,4,2026-12-07 22:53:07
-391,5060107330368,Strawberry apples puree,45.0,9.8,10.2,4,2026-12-07 22:53:19
-392,8001975070908,Panettone Strega,403.0,23.0,58.0,4,2026-12-07 23:35:33
-394,0016229106102,Sugar Cane Juice,12.41,3.02,3.02,4,2026-12-07 22:53:19
-396,3047100055421,Suze,137.0,14.0,14.0,4,2026-12-07 23:35:33
-401,0071017048910,Sweetened lime juice,150.0,36.67,36.67,4,2026-12-07 22:53:20
-404,6923818812082,Green Tea,0.5,0.2,0.5,4,2026-12-07 22:50:35
-409,4056489602873,Tomato juice,23.0,3.6,4.0,4,2026-12-07 22:53:57
-410,5060108450546,MEDITERRANEAN TONIC WATER,34.0,7.9,7.9,4,2026-12-07 22:53:58
-415,5000254020323,Madagascan Vanilla Extract,280.0,48.0,70.0,4,2026-12-07 22:50:08
-416,3415581101928,Vanilla Ice Cream,251.0,18.8,20.0,4,2026-12-07 22:53:59
-418,0089036242806,Vanilla Syrup,0.0,0.0,0.0,4,2026-12-07 22:53:56
-424,0025000102110,Simply Watermelon Juice,37.5,8.75,9.58,4,2026-12-07 23:35:34
-427,0041268112210,White Grapefruit Juice,16.2,2.99,3.7,4,2026-12-07 22:54:10
-432,0051600000013,Worcestershire Sauce,31.45,6.92,6.92,4,2026-12-07 22:54:10
+382,20304096,sour Mix,342.0,53.2,78.7,4,2026-12-07 22:53:07
+390,5060107330368,Strawberry apples puree,45.0,9.8,10.2,4,2026-12-07 22:53:19
+391,8001975070908,Panettone Strega,403.0,23.0,58.0,4,2026-12-07 23:35:33
+393,0016229106102,Sugar Cane Juice,12.41,3.02,3.02,4,2026-12-07 22:53:19
+395,3047100055421,Suze,137.0,14.0,14.0,4,2026-12-07 23:35:33
+400,0071017048910,Sweetened lime juice,150.0,36.67,36.67,4,2026-12-07 22:53:20
+403,6923818812082,Green Tea,0.5,0.2,0.5,4,2026-12-07 22:50:35
+408,4056489602873,Tomato juice,23.0,3.6,4.0,4,2026-12-07 22:53:57
+409,5060108450546,MEDITERRANEAN TONIC WATER,34.0,7.9,7.9,4,2026-12-07 22:53:58
+414,5000254020323,Madagascan Vanilla Extract,280.0,48.0,70.0,4,2026-12-07 22:50:08
+415,3415581101928,Vanilla Ice Cream,251.0,18.8,20.0,4,2026-12-07 22:53:59
+417,0089036242806,Vanilla Syrup,0.0,0.0,0.0,4,2026-12-07 22:53:56
+423,0025000102110,Simply Watermelon Juice,37.5,8.75,9.58,4,2026-12-07 23:35:34
+426,0041268112210,White Grapefruit Juice,16.2,2.99,3.7,4,2026-12-07 22:54:10
+431,0051600000013,Worcestershire Sauce,31.45,6.92,6.92,4,2026-12-07 22:54:10
 1,\N,"USDA 173664: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 100 proof",295.0,\N,0.0,13,2026-12-07 23:53:47
 2,\N,"USDA 171920: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 90 proof",263.0,0.0,0.0,13,2026-12-07 23:53:47
 6,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
@@ -358,48 +358,47 @@ ingredient_id,product_barcode,product_name,kcal_per_100,sugar_g_per_100,carbs_g_
 373,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
 374,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
 375,\N,"USDA 175112: Alcoholic beverage, wine, dessert, dry",152.0,1.09,11.67,13,2026-12-07 23:53:47
-377,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
-378,\N,USDA 2710278: Simple syrup,184.0,45.68,45.58,13,2026-12-07 23:53:47
-379,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
-381,\N,"USDA 2710541: Soft drink, cola",42.0,9.94,10.36,13,2026-12-07 23:53:47
-382,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
-384,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
-385,\N,"USDA 167723: Alcoholic beverage, rice (sake)",134.0,0.0,5.0,13,2026-12-07 23:53:47
+377,\N,USDA 2710278: Simple syrup,184.0,45.68,45.58,13,2026-12-07 23:53:47
+378,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
+380,\N,"USDA 2710541: Soft drink, cola",42.0,9.94,10.36,13,2026-12-07 23:53:47
+381,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
+383,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
+384,\N,"USDA 167723: Alcoholic beverage, rice (sake)",134.0,0.0,5.0,13,2026-12-07 23:53:47
+385,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
 386,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
-387,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
-388,\N,"USDA 168746: Alcoholic beverage, beer, regular, all",43.0,0.0,3.55,13,2026-12-07 23:53:47
-389,\N,"USDA 167762: Strawberries, raw",384.0,58.68,92.16,13,2026-12-07 23:53:47
-390,\N,USDA 169641: Jams and preserves,278.0,48.5,68.86,13,2026-12-07 23:53:47
-393,\N,"USDA 2710258: Sugar, white, granulated or lump",401.0,99.8,99.6,13,2026-12-07 23:53:47
-395,\N,"USDA 2710258: Sugar, white, granulated or lump",1604.0,399.2,398.4,13,2026-12-07 23:53:47
+387,\N,"USDA 168746: Alcoholic beverage, beer, regular, all",43.0,0.0,3.55,13,2026-12-07 23:53:47
+388,\N,"USDA 167762: Strawberries, raw",384.0,58.68,92.16,13,2026-12-07 23:53:47
+389,\N,USDA 169641: Jams and preserves,278.0,48.5,68.86,13,2026-12-07 23:53:47
+392,\N,"USDA 2710258: Sugar, white, granulated or lump",401.0,99.8,99.6,13,2026-12-07 23:53:47
+394,\N,"USDA 2710258: Sugar, white, granulated or lump",1604.0,399.2,398.4,13,2026-12-07 23:53:47
+396,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
 397,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
-398,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
+398,\N,"USDA 2710692: Wine, dessert, sweet",160.0,7.78,13.69,13,2026-12-07 23:53:47
 399,\N,"USDA 2710692: Wine, dessert, sweet",160.0,7.78,13.69,13,2026-12-07 23:53:47
-400,\N,"USDA 2710692: Wine, dessert, sweet",160.0,7.78,13.69,13,2026-12-07 23:53:47
+401,\N,"USDA 174528: Sauce, ready-to-serve, pepper, TABASCO",12.0,0.13,0.8,13,2026-12-07 23:53:47
 402,\N,"USDA 174528: Sauce, ready-to-serve, pepper, TABASCO",12.0,0.13,0.8,13,2026-12-07 23:53:47
-403,\N,"USDA 174528: Sauce, ready-to-serve, pepper, TABASCO",12.0,0.13,0.8,13,2026-12-07 23:53:47
+404,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
 405,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
-406,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
-408,\N,"USDA 170938: Spices, thyme, dried",138.0,0.85,31.97,13,2026-12-07 23:53:47
-411,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
-412,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
-413,\N,USDA 2710278: Simple syrup,184.0,45.68,45.58,13,2026-12-07 23:53:47
-414,\N,"USDA 2710692: Wine, dessert, sweet",160.0,7.78,13.69,13,2026-12-07 23:53:47
-417,\N,"USDA 2710258: Sugar, white, granulated or lump",401.0,99.8,99.6,13,2026-12-07 23:53:47
+407,\N,"USDA 170938: Spices, thyme, dried",138.0,0.85,31.97,13,2026-12-07 23:53:47
+410,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
+411,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
+412,\N,USDA 2710278: Simple syrup,184.0,45.68,45.58,13,2026-12-07 23:53:47
+413,\N,"USDA 2710692: Wine, dessert, sweet",160.0,7.78,13.69,13,2026-12-07 23:53:47
+416,\N,"USDA 2710258: Sugar, white, granulated or lump",401.0,99.8,99.6,13,2026-12-07 23:53:47
+418,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
 419,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
 420,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
-421,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
-422,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
-425,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
-426,\N,"USDA 173168: Alcoholic beverage, creme de menthe, 72 proof",371.0,41.6,41.6,13,2026-12-07 23:53:47
-428,\N,"USDA 2710692: Wine, dessert, sweet",160.0,7.78,13.69,13,2026-12-07 23:53:47
-429,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
-430,\N,"USDA 2710689: Wine, white",82.0,0.96,2.6,13,2026-12-07 23:53:47
-431,\N,"USDA 168746: Alcoholic beverage, beer, regular, all",43.0,0.0,3.55,13,2026-12-07 23:53:47
-433,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
-434,\N,"USDA 167723: Alcoholic beverage, rice (sake)",134.0,0.0,5.0,13,2026-12-07 23:53:47
+421,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
+424,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
+425,\N,"USDA 173168: Alcoholic beverage, creme de menthe, 72 proof",371.0,41.6,41.6,13,2026-12-07 23:53:47
+427,\N,"USDA 2710692: Wine, dessert, sweet",160.0,7.78,13.69,13,2026-12-07 23:53:47
+428,\N,"USDA 174815: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",231.0,0.0,0.0,13,2026-12-07 23:53:47
+429,\N,"USDA 2710689: Wine, white",82.0,0.96,2.6,13,2026-12-07 23:53:47
+430,\N,"USDA 168746: Alcoholic beverage, beer, regular, all",43.0,0.0,3.55,13,2026-12-07 23:53:47
+432,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
+433,\N,"USDA 167723: Alcoholic beverage, rice (sake)",134.0,0.0,5.0,13,2026-12-07 23:53:47
+434,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
 435,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
 436,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
-437,\N,USDA 2710623: Liqueur,279.0,33.27,33.2,13,2026-12-07 23:53:47
-423,\N,Plain water,0.0,0.0,0.0,11,2026-12-07 23:58:09
-380,\N,Unsweetened carbonated water,0.0,0.0,0.0,11,2026-12-07 23:58:09
+422,\N,Plain water,0.0,0.0,0.0,11,2026-12-08 16:03:52
+379,\N,Unsweetened carbonated water,0.0,0.0,0.0,11,2026-12-08 16:03:52

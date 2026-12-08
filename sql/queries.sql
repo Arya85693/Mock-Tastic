@@ -1,6 +1,6 @@
 -- Mock-Tastic | queries.sql
 -- Prerequisites: scripts 01-06 and committed data import.
--- MySQL 8.0.16+. Run in one connection; CRUD examples roll back.
+-- MySQL 8.0.16+. Run in one connection; the delete example rolls back.
 USE mocktastic;
 
 -- Choose a demo user with inventory, preferring alex.
@@ -160,23 +160,7 @@ FROM Ingredients i LEFT JOIN IngredientNutrition n USING (ingredient_id)
 WHERE n.ingredient_id IS NULL OR n.kcal_per_100 IS NULL OR n.sugar_g_per_100 IS NULL
 ORDER BY name, issue;
 
--- 15. Price history: For a drink with logged price changes, how have its
--- ingredient package prices and estimated line costs changed over time?
--- Uses current recipe quantity and package size; not a historical total cost.
-SET @history_drink = (SELECT MIN(r.drink_id) FROM PriceHistory h
- JOIN IngredientPrices p USING (price_id) JOIN Recipes r USING (ingredient_id)
- WHERE p.currency = 'USD');
-SELECT d.name AS drink, i.name AS ingredient, h.changed_at, p.currency,
-       h.old_price, h.new_price,
-       ROUND(r.quantity * h.old_price / p.package_amount, 4) AS old_line_cost,
-       ROUND(r.quantity * h.new_price / p.package_amount, 4) AS new_line_cost
-FROM PriceHistory h JOIN IngredientPrices p USING (price_id)
-JOIN Ingredients i USING (ingredient_id) JOIN Recipes r USING (ingredient_id)
-JOIN Drinks d USING (drink_id)
-WHERE d.drink_id = @history_drink AND p.currency = 'USD'
-ORDER BY h.changed_at, h.history_id;
-
--- 16. Virgin alternatives: How do cocktails and their Virgin versions
+-- 15. Virgin alternatives: How do cocktails and their Virgin versions
 -- compare in estimated cost and sugar content?
 SELECT c.name AS cocktail, v.name AS virgin_mocktail,
        cc.estimated_cost AS cocktail_cost, vc.estimated_cost AS mocktail_cost,
@@ -188,7 +172,7 @@ LEFT JOIN DrinkNutrition cn ON cn.drink_id = c.drink_id
 LEFT JOIN DrinkNutrition vn ON vn.drink_id = v.drink_id
 WHERE c.is_alcoholic = TRUE AND v.is_alcoholic = FALSE ORDER BY c.name;
 
--- 17. Inventory value: What is the total current USD value of the selected
+-- 16. Inventory value: What is the total current USD value of the selected
 -- user's inventory? Report priced subtotal separately when prices are missing.
 SELECT u.user_id, u.username,
        CASE WHEN SUM(ui.quantity > 0 AND p.price_id IS NULL) > 0 THEN NULL
@@ -199,29 +183,12 @@ FROM Users u JOIN UserInventory ui USING (user_id)
 LEFT JOIN CurrentIngredientPrice p USING (ingredient_id)
 WHERE u.user_id = @u GROUP BY u.user_id, u.username;
 
--- CRUD examples: run on committed data, in the same connection.
--- All changes below are rolled back. No stored procedure with internal COMMIT is called.
+-- Delete example: run on committed data, in the same connection.
+-- The change below is rolled back. No stored procedure with internal COMMIT is called.
 START TRANSACTION;
-SET @fav_drink = (SELECT MIN(d.drink_id) FROM Drinks d WHERE @u IS NOT NULL
- AND NOT EXISTS (SELECT 1 FROM Favorites f WHERE f.user_id = @u AND f.drink_id = d.drink_id));
-SET @inv = (SELECT MIN(ingredient_id) FROM UserInventory WHERE user_id = @u);
 SET @review = (SELECT MIN(review_id) FROM Reviews WHERE user_id = @u);
 
--- 18. Create: How can a user add a drink to favorites?
-INSERT INTO Favorites (user_id, drink_id)
-SELECT @u, @fav_drink WHERE @u IS NOT NULL AND @fav_drink IS NOT NULL;
-
--- 19. Read: Which drinks has the user saved as favorites?
-SELECT d.drink_id, d.name, f.date_saved FROM Favorites f JOIN Drinks d USING (drink_id)
-WHERE f.user_id = @u ORDER BY f.date_saved DESC, d.name;
-
--- 20. Update: How can a user increase an inventory quantity by ten base units?
-UPDATE UserInventory SET quantity = quantity + 10 WHERE user_id = @u AND ingredient_id = @inv;
-
--- 21. Delete: How can a user remove a saved favorite?
-DELETE FROM Favorites WHERE user_id = @u AND drink_id = @fav_drink;
-
--- 22. Delete: How can a user remove a review and activate the rating trigger?
+-- 17. Delete: How can a user remove a review and activate the rating trigger?
 DELETE FROM Reviews WHERE review_id = @review AND user_id = @u;
 
 ROLLBACK;

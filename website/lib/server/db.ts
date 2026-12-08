@@ -41,6 +41,11 @@ function pool(): mysql.Pool {
     // safe when nobody can sit between us and the server, so allow it for this computer only.
     allowPublicKeyRetrieval: LOCAL_HOSTS.has(host),
   };
+  // A hosted MySQL server (for the Vercel deployment) needs an encrypted connection.
+  // DB_SSL_CA holds the provider's CA certificate (PEM text); DB_SSL=true uses the usual public CAs.
+  const ca = process.env.DB_SSL_CA?.replace(/\\n/g, "\n");
+  if (ca) options.ssl = { ca, rejectUnauthorized: true };
+  else if (process.env.DB_SSL === "true") options.ssl = { rejectUnauthorized: true };
   // Rebuild the pool if .env.local changed since it was made.
   const settings = JSON.stringify(options);
   if (globalThis.mocktasticDb?.settings !== settings) {

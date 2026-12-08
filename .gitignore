@@ -1,0 +1,22 @@
+# Course and planning documents (proposal, TA feedback, guides): kept locally, not part of running the project
+docs/
+
+# API keys and local secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Website build output and packages
+node_modules/
+.next/
+
+# ETL download cache (re-created by running the fetch scripts)
+etl/data/raw_downloads/
+
+# Claude Code's local session files
+.claude/

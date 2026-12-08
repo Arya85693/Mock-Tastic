@@ -1,145 +1,67 @@
 # Mock-Tastic
 
-**CS3200 Introduction to Databases — group project**
+**Cocktail and mocktail discovery and recipe management.** CS3200 Introduction to Databases group project by Aryamaan Roy Choudhury and Rishab Madhugiri.
 
-**Status: proposal reviewed by the TA; plan updated to address the feedback.** No application code, schema, or ETL scripts exist yet. The design below is the current plan and can still change. The full reasoning and example SQL for every change are in [TA-Feedback-Changes.md](TA-Feedback-Changes.md).
+Find drinks by what's in your cabinet, your budget and your diet. Save favorites, review recipes, and share your own. Every drink has a non-alcoholic alternative close by. Built on a MySQL database filled from several real data sources.
 
-| | |
-|---|---|
-| Course | CS3200 Introduction to Databases |
-| Members | Aryamaan Roy Choudhury, Rishab Madhugiri |
-| Project name | Mock-Tastic — Cocktail and Mocktail Discovery and Recipe Management System |
+---
 
-## What the app is
+## What's where
 
-A web app for discovering, creating, organizing, and reviewing cocktail and mocktail recipes. It holds drinks, ingredients, preparation steps, ratings, and estimated costs in one place. It includes nonalcoholic drinks so the app works for people under the legal drinking age.
+```
+mock-tastic/
+├── website/   Next.js + TypeScript app: the pages people use
+├── etl/       Python data pipeline: collects drinks, users, nutrition and prices, outputs one CSV per table
+├── sql/       MySQL scripts: tables, functions, views, triggers, procedures, data load, tests, queries
+└── docs/      Proposal, TA feedback and planning guides (local only, not committed)
+```
 
-Users can find drinks by preference, by the ingredients they already have, and by budget, instead of jumping between recipe sites.
+| Folder | Read first | In one sentence |
+|---|---|---|
+| [website/](website/) | [website/README.md](website/README.md) | The app: browse, filter, recipes, reviews, favorites, inventory, "what can I make", compare |
+| [etl/](etl/) | [etl/README.md](etl/README.md) | `fetch_*.py` download from each source, then `build_mysql_csvs.py` cleans and combines everything into `etl/data/csv_for_mysql/` |
+| [sql/](sql/) | [sql/README.md](sql/README.md) | The numbered scripts that build and fill the `mocktastic` database, run in order 01 → 07, plus `queries.sql` |
+
+## Data sources
+
+| Source | Gives us | Script |
+|---|---|---|
+| International Bartenders Association (iba-world.com) | 102 official cocktails with categories | `etl/fetch_iba_cocktails.py` |
+| API Ninjas Cocktail API | More cocktail recipes | `etl/fetch_api_ninjas_cocktails.py` |
+| Hand-curated CSV | Mocktails | `etl/data/hand_edited/curated_mocktails.csv` |
+| Open Food Facts API | Nutrition (calories, sugar) for mixers | `etl/fetch_openfoodfacts_nutrition.py` |
+| USDA FoodData Central (bulk download) | Generic nutrition for spirits, liqueurs, wine, juices, syrups and fruit | `etl/fetch_usda_nutrition.py` |
+| Nutrition entered by hand | Water and soda water (0 calories) | `etl/data/hand_edited/nutrition_by_hand.csv` |
+| Kroger Products API | US grocery prices (juices, syrups, sodas, fruit) | `etl/fetch_kroger_prices.py` |
+| Open Prices API (Open Food Facts) | Crowd-sourced store prices by barcode | `etl/fetch_openprices_prices.py` |
+| Prices collected by hand | Spirits and anything the price APIs miss | `etl/data/hand_edited/prices_by_hand.csv` |
+| randomuser.me API | Sample users | `etl/fetch_random_users.py` |
+| Google Form | Real reviews from classmates | `etl/data/hand_edited/google_form_reviews.csv` |
+| Synthetic (fixed random seed) | Extra reviews, favorites and inventory | `etl/build_mysql_csvs.py` |
+
+## How to run
+
+**1. Data pipeline** (needs Python 3.11+, plus the API Ninjas key and Kroger keys in `etl/.env`; see [etl/README.md](etl/README.md))
+
+```bash
+cd etl
+pip install -r requirements.txt
+python run_pipeline.py
+```
+
+**2. Database** (needs MySQL 8): run `sql/01_schema.sql` to `sql/07_tests.sql` in order in MySQL Workbench. See [sql/README.md](sql/README.md).
+
+**3. Website** (needs Node.js 20+ and the loaded database)
+
+```bash
+cd website
+npm install
+cp .env.example .env.local   # then put your MySQL password in .env.local
+npm run dev
+```
+
+Then open http://localhost:3000. The site reads and writes the MySQL database. Every SQL statement it runs is in [website/lib/sql.ts](website/lib/sql.ts). Sample logins: `alex`, `jordan`, `sam`, all with password `password`. See [website/README.md](website/README.md).
 
 ## Stack
 
-- **App:** Next.js and TypeScript (API routes / server actions; the browser never queries the database directly)
-- **Database:** **MySQL 8 (InnoDB)**, accessed through `mysql2` with a connection pool and parameterized queries only
-- **Data load:** Python ETL pipeline using Pandas
-
-Supabase/PostgreSQL, which the proposal left as an option, is **not** being used.
-
-## TA feedback and how we address it
-
-| TA feedback | Our change |
-|---|---|
-| Use more complex queries: **triggers** and **transactions** | 4 triggers, 3 transactional workflows (2 as stored procedures), views, and window functions |
-| The main challenge is **connecting the database to the UI** | Every page mapped to its queries, a dedicated data-access layer, and handling of MySQL↔TypeScript type differences |
-| **Expand data sources** beyond TheCocktailDB (e.g., for reviews) | 4 more sources, each tracked in a `Sources` table |
-| **Store ingredient pricing** in the database for cost estimates | `IngredientPrices` table, `CurrentIngredientPrice` view, normalized recipe units |
-
-Age handling stays simple: drinks are labeled alcoholic or non-alcoholic and users filter with a dropdown, relying on what the user says. The TA said this is acceptable.
-
-## Database design
-
-### Tables
-
-**Core (from the proposal):**
-
-| Table | Purpose / key additions |
-|---|---|
-| `Users` | Accounts |
-| `Drinks` | `is_alcoholic`, `created_by` (null for imported drinks), `source_id`, `avg_rating` and `review_count` (maintained by triggers) |
-| `Ingredients` | Canonical ingredient list |
-| `Recipes` | Drink↔ingredient junction: `quantity`, `unit` (ml / g / each), `is_optional` (garnishes), `display_measure` (original text, e.g. "1 1/2 oz") |
-| `Reviews` | Rating 1–5 (CHECK), one review per user per drink (UNIQUE), `source_id` |
-| `Favorites` | User↔drink junction |
-| `UserInventory` | Ingredients a user has, with `quantity` and `unit` |
-
-**New (from the TA feedback):**
-
-| Table | Purpose |
-|---|---|
-| `Sources` | Where each row came from (API, CSV, manual, synthetic, user) |
-| `IngredientAliases` | Maps messy raw names ("fresh lime juice", "Lime Juice") to one ingredient |
-| `IngredientPrices` | Package price and size per ingredient, with a computed price per unit |
-| `PriceHistory` | Price changes, filled by a trigger |
-| `DeletedDrinksLog` | Deleted user-created recipes, filled by a trigger |
-
-**View:** `CurrentIngredientPrice`, which picks the latest price per ingredient using `ROW_NUMBER()`.
-
-All tables use InnoDB, `utf8mb4` (for names like "Piña Colada"), and primary and foreign keys throughout.
-
-### Triggers
-
-1. **Rating sync:** after a review is inserted, updated, or deleted, recompute `Drinks.avg_rating` and `review_count`.
-2. **No self-reviews:** before a review is inserted, reject it with `SIGNAL` if the reviewer created the drink.
-3. **Price history:** after a price is updated, log the old and new price in `PriceHistory`.
-4. **Deleted recipe log:** before a user-created drink is deleted, archive it in `DeletedDrinksLog`.
-
-### Transactions
-
-1. **Create or edit a recipe:** the drink row and all its ingredient rows are saved together or not at all.
-2. **`make_drink` stored procedure:** locks the user's inventory rows (`SELECT ... FOR UPDATE`), checks every required ingredient, deducts the quantities, and rolls back if anything is short.
-3. **Merge duplicate ingredients:** repoints every reference to the surviving ingredient, then deletes the duplicate, all in one transaction.
-
-### Key queries
-
-- **What can I make?** Drinks where the user is missing 0 required ingredients.
-- **Almost there:** drinks missing only 1–2 ingredients, listing which ones are missing.
-- **Budget search:** estimated cost per drink from stored prices, filtered by a cost limit.
-- Cheapest mocktail alternative to each cocktail in the same category.
-- Top-rated drinks per category (window functions).
-- Per-ingredient cost breakdown for a drink.
-- Ingredients that would unlock the most new drinks for a user.
-- Drink cost trend over time (from `PriceHistory`).
-- Full CRUD on recipes, reviews, inventory, and favorites.
-
-## Data sources and ETL
-
-| Source | Provides |
-|---|---|
-| TheCocktailDB API | Main cocktail recipes, ingredients, images |
-| Second recipe dataset (e.g., a Kaggle cocktail CSV; check its license) | More recipes, plus overlap with TheCocktailDB that we have to resolve |
-| Hand-curated mocktail CSV | Non-alcoholic recipes |
-| Ingredient price CSV (collected from store websites, or a grocery API) | Ingredient prices |
-| Open Food Facts API (optional) | Sugar and calories for mixers and juices |
-| Reviews: synthetic (Python `Faker`) and/or real reviews from classmates via a Google Form | Ratings and review text |
-
-**Pipeline:** extract each source into its own DataFrame. Then clean it: normalize names through the alias map, convert free-text measures to quantity plus unit, and mark garnishes as optional. Dedupe drinks across sources. Load in foreign-key order with one transaction per source. Finally, report row counts and any ingredients that have no price.
-
-## App pages
-
-| Page | Database work |
-|---|---|
-| Browse / filter | Filters on category, alcoholic or not, ingredient, difficulty; sort by rating |
-| Drink detail | Joins of drink, recipe, ingredients, cost breakdown, reviews |
-| What can I make? | Missing-ingredient queries |
-| Budget search | Cost-limit query |
-| My inventory | CRUD on `UserInventory` |
-| Create / edit recipe | Transaction 1 |
-| "I made this" | `make_drink` stored procedure |
-| Reviews | CRUD; triggers 1 and 2 fire, and the UI shows the trigger's error message |
-| Favorites | Add / remove |
-| Admin / data (optional) | Source counts, price history, deleted-recipe log (to show the triggers working in the demo) |
-
-TypeScript has one interface per table. Note: `mysql2` returns `DECIMAL` as a string and `BOOLEAN` as `0`/`1`. Store times in UTC.
-
-## Planned repository layout
-
-```
-schema.sql          tables, constraints, views
-triggers.sql        all triggers
-procedures.sql      stored procedures (transactions)
-etl/                Python ETL scripts and source CSVs
-app/                Next.js app
-lib/db.ts           mysql2 connection pool
-lib/queries/        SQL grouped by feature
-```
-
-## Next steps
-
-1. Finalize the schema and write `schema.sql`, with an updated ER diagram.
-2. Build the ETL in this order: TheCocktailDB → mocktail CSV → prices → second recipe source → reviews.
-3. Write the triggers and stored procedures and test them in MySQL Workbench.
-4. Build `lib/db.ts` and the query files, then the pages.
-5. Prepare demo scripts showing each trigger firing and a transaction rolling back.
-
-## Repository right now
-
-Planning documents only: this README, [TA-Feedback-Changes.md](TA-Feedback-Changes.md), the TA feedback, and the proposal PDF.
+Next.js and TypeScript · MySQL 8 (InnoDB) · Python (requests, pandas, BeautifulSoup)
